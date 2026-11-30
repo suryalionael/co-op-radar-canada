@@ -140,6 +140,47 @@
  },
  {
   "badge": "open",
+  "basis": "from 4 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
+  "name": "Kensington Tours",
+  "open_count": 6,
+  "posting_ids": [
+   "984596a920fa3d99",
+   "23c8d52d0c8850f8",
+   "38cb5b33966f7259",
+   "6a2aaa09ca3f180b",
+   "d90bf112d3ae6718",
+   "eb912b2c61ff47c4"
+  ],
+  "program_ids": [],
+  "sector": "travel",
+  "slug": "kensington_tours",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "n_dates": 4,
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
   "basis": "from 3 postings, 2026",
   "board_url": "https://job-boards.greenhouse.io/stripe",
   "name": "Stripe",
@@ -215,46 +256,6 @@
   "sector": "ml_ai",
   "slug": "cresta",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 3 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "name": "Kensington Tours",
-  "open_count": 5,
-  "posting_ids": [
-   "23c8d52d0c8850f8",
-   "38cb5b33966f7259",
-   "6a2aaa09ca3f180b",
-   "d90bf112d3ae6718",
-   "eb912b2c61ff47c4"
-  ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0
-   ],
-   "n_dates": 3,
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
