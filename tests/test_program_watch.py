@@ -168,6 +168,36 @@ def test_fetch_program_failure() -> None:
     assert not r["ok"] and r["error"] == "HTTP 503"
 
 
+def test_fetch_program_retries_a_dropped_connection_once() -> None:
+    calls: list[httpx.URL] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        calls.append(request.url)
+        if len(calls) == 1:
+            raise httpx.RemoteProtocolError("Server disconnected without sending a response.")
+        return httpx.Response(200, text=page())
+
+    client = PoliteClient(min_interval=0, client=httpx.Client(transport=httpx.MockTransport(handler)))
+    r = fetch_program(client, PROGRAMS[0], dt.datetime(2026, 11, 1, tzinfo=dt.UTC), retry_pause=0)
+    assert r["ok"] and len(calls) == 2
+
+
+def test_fetch_program_does_not_retry_an_http_status() -> None:
+    calls: list[httpx.URL] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        calls.append(request.url)
+        return httpx.Response(202)
+
+    client = PoliteClient(min_interval=0, client=httpx.Client(transport=httpx.MockTransport(handler)))
+    r = fetch_program(client, PROGRAMS[0], dt.datetime(2026, 11, 1, tzinfo=dt.UTC), retry_pause=0)
+    assert not r["ok"] and r["error"] == "HTTP 202" and len(calls) == 1
+
+
 def test_config_loads_and_skips_unverified(tmp_path: Path) -> None:
     from pipeline.program_watch import load_programs
 

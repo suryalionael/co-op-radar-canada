@@ -22,4 +22,4 @@ Every source the project reads, its terms, its status, and what is stored. A sou
 
 **Out of scope** (ADR 0003): Workday career sites.
 
-**Politeness:** every request sends `User-Agent: co-op-radar-canada/0.1 (student project; +https://github.com/suryalionael/co-op-radar-canada)` and waits at least 1 second between requests to the same host (2 seconds for program pages).
+**Politeness:** every request sends `User-Agent: co-op-radar-canada/0.1 (student project; +https://github.com/suryalionael/co-op-radar-canada)` and waits at least 1 second between requests to the same host (2 seconds for program pages). A program page whose connection drops or times out is fetched once more after 15 seconds; an HTTP error status is not retried, and no request tries to pass a bot challenge.
