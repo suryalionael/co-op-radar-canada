@@ -39,11 +39,16 @@ programs:
     name: "Health Canada and PHAC student and graduate programs"
     url: https://www.canada.ca/en/health-canada/campaigns/jobs-health-canada-public-health-agency-canada/student-graduate-employment-programs.html
     verified: 2026-10-30
-  - id: nrcan_students
-    employer_id: nrcan
-    name: "Natural Resources Canada programs for post-secondary students"
-    url: https://natural-resources.canada.ca/corporate/careers/programs-post-secondary-students-youth
-    verified: 2026-10-30
+  # Replaces nrcan_students (removed 2026-11-30): since 2026-11-24 every request to
+  # natural-resources.canada.ca, robots.txt included, gets an AWS WAF browser
+  # challenge (HTTP 202, empty body), which the pipeline does not try to pass.
+  # The student programs are one section of StatCan's general job-opportunities
+  # page, so a change elsewhere on that page also shows up as a change here.
+  - id: statcan_students
+    employer_id: statcan
+    name: "Statistics Canada jobs for students (co-op/internship, FSWEP, RAP)"
+    url: https://www.statcan.gc.ca/en/job-opportunities
+    verified: 2026-11-30
   - id: justice_coop
     employer_id: justice_canada
     name: "Department of Justice Canada co-op/internship program"
@@ -66,6 +71,8 @@ programs:
     name: "Ontario Public Service Summer Employment Opportunities"
     url: https://www.ontario.ca/page/careers-summer-employment-opportunities
     verified: 2026-10-30
+  # The two BC pages are right, but www2.gov.bc.ca drops about one request in four
+  # from GitHub runners ("Server disconnected"); fetch_program retries once.
   - id: bcps_coop
     employer_id: bc_public_service
     name: "BC Public Service Co-op Employment Program"

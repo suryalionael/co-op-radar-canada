@@ -23,10 +23,12 @@ from __future__ import annotations
 import datetime as dt
 import difflib
 import re
+import time
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 
+import httpx
 import pyarrow as pa
 import pyarrow.parquet as pq
 import yaml
@@ -134,13 +136,34 @@ def load_programs(path: Path) -> list[dict[str, Any]]:
     return [p for p in programs if p.get("verified")]
 
 
-def fetch_program(client: PoliteClient, program: dict[str, Any], now: dt.datetime) -> dict[str, Any]:
+RETRY_PAUSE = 15.0  # seconds before the one retry of a dropped connection or timeout
+
+
+def _get_with_retry(client: PoliteClient, url: str, retry_pause: float) -> httpx.Response:
+    """Fetch once, and once more after a pause if the connection failed.
+
+    Some government servers drop a share of requests from cloud runners (the BC
+    Public Service pages failed about one day in four in November 2026 with
+    "Server disconnected"). An HTTP status is the server's answer, so it is not retried.
+    """
+    try:
+        return client.get(url)
+    except FetchError as e:
+        if str(e).startswith("HTTP "):
+            raise
+        time.sleep(retry_pause)
+        return client.get(url)
+
+
+def fetch_program(
+    client: PoliteClient, program: dict[str, Any], now: dt.datetime, retry_pause: float = RETRY_PAUSE
+) -> dict[str, Any]:
     """One raw program-watch record for the data branch. Never raises for page problems."""
     record: dict[str, Any] = {"program_id": program["id"], "url": program["url"], "fetched_at": now.isoformat()}
     if not client.allowed_by_robots(program["url"]):
         return record | {"ok": False, "error": "disallowed by robots.txt", "text": None, "hash": None}
     try:
-        text = main_text(client.get(program["url"]).text)
+        text = main_text(_get_with_retry(client, program["url"], retry_pause).text)
     except FetchError as e:
         return record | {"ok": False, "error": str(e), "text": None, "hash": None}
     if not text:

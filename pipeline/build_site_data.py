@@ -193,13 +193,13 @@ PROGRAM_EMPLOYER_NAMES = {
     "justice_canada": "Justice Canada",
     "kpmg_canada": "KPMG Canada",
     "manitoba_hydro": "Manitoba Hydro",
-    "nrcan": "Natural Resources Canada",
     "omers": "OMERS",
     "ontario_public_service": "Ontario Public Service",
     "pwc_canada": "PwC Canada",
     "quebec_public_service": "Québec Public Service",
     "rbc": "RBC",
     "scotiabank": "Scotiabank",
+    "statcan": "Statistics Canada",
     "ttc": "TTC",
 }
 
