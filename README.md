@@ -34,7 +34,7 @@ A scheduled job runs once a day:
 
 1. **Postings.** For each employer in `config/employers.yaml`, fetch open jobs from that employer's public Greenhouse, Lever or Ashby job-board API. Keep Canadian and remote postings and save a dated snapshot.
 2. **Extraction.** Rule-based extractors find the term, duration, province and role track in each posting, storing the matching text span as evidence.
-3. **Program watch.** Fetch about 30 student-program pages, fingerprint their main text, and record the date whenever it changes.
+3. **Program watch.** Fetch about 50 student-program pages, fingerprint their main text, and record the date whenever it changes.
 4. **News (v2).** Search public news APIs and RSS feeds for student-opportunity headlines. Store only the headline, outlet, date and link, never article text.
 5. **Build.** DuckDB combines everything into small JSON files, and a static Next.js site lets visitors search and filter in their own browser.
 
