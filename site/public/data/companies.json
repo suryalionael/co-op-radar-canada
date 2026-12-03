@@ -96,27 +96,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "name": "Equitable Bank",
-  "open_count": 8,
-  "posting_ids": [
-   "cb7ff9a8aeb568ad",
-   "ef9520e4045d092a",
-   "026629a2c64243e6",
-   "243e127c8983cb06",
-   "360fd8dfa9b44611",
-   "b35c53178c0e1acb",
-   "f077b2ad2d0f7900",
-   "f1302c4f73e00a3a"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
   "name": "Tenstorrent",
@@ -137,6 +116,25 @@
  },
  {
   "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "name": "Equitable Bank",
+  "open_count": 6,
+  "posting_ids": [
+   "cb7ff9a8aeb568ad",
+   "ef9520e4045d092a",
+   "243e127c8983cb06",
+   "360fd8dfa9b44611",
+   "b35c53178c0e1acb",
+   "f077b2ad2d0f7900"
+  ],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
   "name": "Human Computer Lab",
@@ -153,47 +151,6 @@
   "sector": "hardware",
   "slug": "human_computer_lab",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 4 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "name": "Kensington Tours",
-  "open_count": 6,
-  "posting_ids": [
-   "984596a920fa3d99",
-   "23c8d52d0c8850f8",
-   "38cb5b33966f7259",
-   "6a2aaa09ca3f180b",
-   "d90bf112d3ae6718",
-   "eb912b2c61ff47c4"
-  ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    0
-   ],
-   "n_dates": 4,
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -253,6 +210,46 @@
   "sector": "ml_ai",
   "slug": "cresta",
   "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 4 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
+  "name": "Kensington Tours",
+  "open_count": 5,
+  "posting_ids": [
+   "984596a920fa3d99",
+   "23c8d52d0c8850f8",
+   "6a2aaa09ca3f180b",
+   "d90bf112d3ae6718",
+   "eb912b2c61ff47c4"
+  ],
+  "program_ids": [],
+  "sector": "travel",
+  "slug": "kensington_tours",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "n_dates": 4,
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -354,21 +351,6 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "waabi",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://jobs.lever.co/bhvr",
-  "name": "Behaviour Interactive",
-  "open_count": 2,
-  "posting_ids": [
-   "34b686ea4e806da6",
-   "9660e4b12b6bdfbf"
-  ],
-  "program_ids": [],
-  "sector": "gaming",
-  "slug": "behaviour_interactive",
   "window": null
  },
  {
@@ -630,6 +612,20 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "roblox",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/snowflake",
+  "name": "Snowflake",
+  "open_count": 1,
+  "posting_ids": [
+   "72ee84aee6b7d193"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "snowflake",
   "window": null
  },
  {
@@ -957,6 +953,18 @@
   ],
   "sector": null,
   "slug": "bc_public_service",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
+  "board_url": "https://jobs.lever.co/bhvr",
+  "name": "Behaviour Interactive",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "gaming",
+  "slug": "behaviour_interactive",
   "window": null
  },
  {
@@ -2357,18 +2365,6 @@
   "program_ids": [],
   "sector": "software",
   "slug": "sentry",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/snowflake",
-  "name": "Snowflake",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "snowflake",
   "window": null
  },
  {
