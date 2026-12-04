@@ -3,6 +3,40 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Moment Energy",
+  "employer_id": "moment_energy",
+  "evidence": {
+   "term": "January 2027",
+   "term_context": "…and motivated Accounting Co-op Student to join our growing team in January 2027 and gain hands-on experience supporting our day-to-day financial…",
+   "term_dates": "January 2027"
+  },
+  "first_seen": "2026-12-04",
+  "flag_term_in_past": false,
+  "id": "c16d14b8128cf751",
+  "last_seen": "2026-12-04",
+  "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
+  "province": "BC",
+  "provinces": [
+   "BC"
+  ],
+  "remote": "unknown",
+  "sector": "energy",
+  "source": "greenhouse",
+  "term": "Winter 2027",
+  "term_end": null,
+  "term_start": "2027-01-01",
+  "term_status": "stated",
+  "terms": [
+   "Winter 2027"
+  ],
+  "title": "Accounting Co-op",
+  "track": "business_ops",
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4533557009"
+ },
+ {
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Snowflake",
   "employer_id": "snowflake",
   "evidence": {
@@ -12,7 +46,7 @@
   "first_seen": "2026-12-03",
   "flag_term_in_past": false,
   "id": "72ee84aee6b7d193",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "CA-Ontario-Toronto / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -70,7 +104,7 @@
   "first_seen": "2026-11-30",
   "flag_term_in_past": false,
   "id": "984596a920fa3d99",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON, Canada / Kensington Back Office",
   "province": "ON",
   "provinces": [
@@ -98,7 +132,7 @@
   "first_seen": "2026-11-23",
   "flag_term_in_past": false,
   "id": "1e281f7cc752cf22",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Canada",
   "province": "UNKNOWN",
   "provinces": [],
@@ -124,7 +158,7 @@
   "first_seen": "2026-11-23",
   "flag_term_in_past": false,
   "id": "a41a8a68899cdec1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Canada",
   "province": "UNKNOWN",
   "provinces": [],
@@ -142,44 +176,6 @@
  },
  {
   "duration_is_range": false,
-  "duration_options_months": [
-   4.0
-  ],
-  "duration_status": "stated",
-  "employer": "Kabam",
-  "employer_id": "kabam",
-  "evidence": {
-   "duration": "4-month",
-   "duration_context": "…month-end reconciliations, and updating company records. This is a 4-month position from January to April 2027. This role is a full-time,…",
-   "term": "January to April 2027",
-   "term_context": "…and updating company records. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
-   "term_dates": "January to April 2027"
-  },
-  "first_seen": "2026-11-20",
-  "flag_term_in_past": false,
-  "id": "38161ab5ffd5a53e",
-  "last_seen": "2026-12-02",
-  "location_raw": "Vancouver / Canada",
-  "province": "BC",
-  "provinces": [
-   "BC"
-  ],
-  "remote": "onsite",
-  "sector": "gaming",
-  "source": "lever",
-  "term": "Winter 2027",
-  "term_end": "2027-04-30",
-  "term_start": "2027-01-01",
-  "term_status": "stated",
-  "terms": [
-   "Winter 2027"
-  ],
-  "title": "Accounting Co-Op",
-  "track": "business_ops",
-  "url": "https://jobs.lever.co/kabam/7bbe12bc-6df4-4a29-b1f9-ce0ef67519a4"
- },
- {
-  "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Georgian",
@@ -188,7 +184,7 @@
   "first_seen": "2026-11-19",
   "flag_term_in_past": false,
   "id": "2a899d5017d4a804",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto Headquarters / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -219,7 +215,7 @@
   "first_seen": "2026-11-19",
   "flag_term_in_past": false,
   "id": "a0202c608ce5b886",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver, British Columbia, Canada / Vancouver, Canada",
   "province": "BC",
   "provinces": [
@@ -257,7 +253,7 @@
   "first_seen": "2026-11-18",
   "flag_term_in_past": false,
   "id": "b73241e9df65d10e",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / Canada",
   "province": "BC",
   "provinces": [
@@ -295,7 +291,7 @@
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "31001d1585f23b7a",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / Canada",
   "province": "BC",
   "provinces": [
@@ -333,7 +329,7 @@
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "68450690ae6f7ebc",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal / Canada",
   "province": "QC",
   "provinces": [
@@ -371,7 +367,7 @@
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "a75410f57d5b1a29",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal / Canada",
   "province": "QC",
   "provinces": [
@@ -409,7 +405,7 @@
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "a8966d4a48e9e903",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / Canada",
   "province": "BC",
   "provinces": [
@@ -447,7 +443,7 @@
   "first_seen": "2026-11-11",
   "flag_term_in_past": false,
   "id": "4fbfbafe034245ad",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / Canada",
   "province": "BC",
   "provinces": [
@@ -518,7 +514,7 @@
   "first_seen": "2026-11-10",
   "flag_term_in_past": false,
   "id": "cb7ff9a8aeb568ad",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -548,7 +544,7 @@
   "first_seen": "2026-11-07",
   "flag_term_in_past": false,
   "id": "429a113b7331a298",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Canada / Brave Canada",
   "province": "UNKNOWN",
   "provinces": [],
@@ -582,7 +578,7 @@
   "first_seen": "2026-11-06",
   "flag_term_in_past": false,
   "id": "ad8c9ef8544d2187",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -620,7 +616,7 @@
   "first_seen": "2026-11-05",
   "flag_term_in_past": false,
   "id": "ef9520e4045d092a",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -658,7 +654,7 @@
   "first_seen": "2026-11-04",
   "flag_term_in_past": false,
   "id": "cfe9d23f48448d61",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / Canada",
   "province": "BC",
   "provinces": [
@@ -729,7 +725,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "00b96890ed191aa4",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montréal",
   "province": "QC",
   "provinces": [
@@ -759,7 +755,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "046e6b40a5b015be",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -787,7 +783,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "053caea8f3fc1f13",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Santa Clara, California, United States; Toronto, Ontario, Canada / Santa Clara, California, United States / Toronto, Ontario, Canada / Santa Clara / Toronto",
   "province": "ON",
   "provinces": [
@@ -820,7 +816,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "0b5bd27afd7274ff",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Kitchener / Canada",
   "province": "ON",
   "provinces": [
@@ -848,7 +844,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "0d9587679215bcee",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -880,7 +876,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "12697a76f70befcb",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
   "province": "BC",
   "provinces": [
@@ -910,7 +906,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "13dc3f42b10f8bc1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Francisco / Toronto / California / United States",
   "province": "ON",
   "provinces": [
@@ -938,7 +934,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1512773c8a526b1d",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -966,7 +962,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1ce824468c334008",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada",
   "province": "ON",
   "provinces": [
@@ -994,7 +990,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1e6c17afb91b2e2b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver, British Columbia, Canada / Canada / Vancouver",
   "province": "BC",
   "provinces": [
@@ -1022,7 +1018,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "211636b44b4441fb",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Francisco / Toronto / California / United States",
   "province": "ON",
   "provinces": [
@@ -1055,7 +1051,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "22840d509d44154c",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Jose, CA / Canada / Vancouver",
   "province": "BC",
   "provinces": [
@@ -1083,7 +1079,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "22897e327e16feaf",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada / Toronto, Ontario, Canada / Vancouver, British Columbia, Canada / Toronto / Vancouver",
   "province": "ON",
   "provinces": [
@@ -1148,7 +1144,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "243e127c8983cb06",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -1186,7 +1182,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "2c2da8b0d3265204",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -1216,7 +1212,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "338eb528a18d4d9c",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON / Pittsburgh, PA / San Francisco, CA / Canada",
   "province": "ON",
   "provinces": [
@@ -1247,7 +1243,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "360fd8dfa9b44611",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -1277,7 +1273,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "37abea2df8d42c3f",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Ottawa, Canada / Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -1305,7 +1301,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "3d886b28f1efe98d",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -1333,7 +1329,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "45949c51e86b1b4d",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada / Toronto, Ontario, Canada / Santa Clara, California, United States / Toronto / United States",
   "province": "ON",
   "provinces": [
@@ -1361,7 +1357,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "46ad1a7a752ef380",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Zürich / Seattle / California / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -1389,7 +1385,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "47f2c902bff5202e",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
   "province": "BC",
   "provinces": [
@@ -1421,7 +1417,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "4d669df24ba1f6e8",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON / Pittsburgh, PA / San Francisco, CA / Canada",
   "province": "ON",
   "provinces": [
@@ -1452,7 +1448,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "50abc28bc7d803d4",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada (Hybrid)",
   "province": "ON",
   "provinces": [
@@ -1480,7 +1476,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "574af7346c16d8d8",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver, BC, Canada / Canada / Vancouver",
   "province": "BC",
   "provinces": [
@@ -1508,7 +1504,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "58faf2dfd0d430c6",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Francisco / Toronto / California / United States",
   "province": "ON",
   "provinces": [
@@ -1536,7 +1532,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "5ba8676e49855a2e",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON / San Francisco, CA / Remote US / Canada",
   "province": "ON",
   "provinces": [
@@ -1603,7 +1599,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "64604f13369444b0",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -1639,7 +1635,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "677df86842e11342",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal, QC / Canada",
   "province": "QC",
   "provinces": [
@@ -1669,7 +1665,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "6a2aaa09ca3f180b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON, Canada / Kensington Tours",
   "province": "ON",
   "provinces": [
@@ -1697,7 +1693,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "720d0843c25ad062",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montréal",
   "province": "QC",
   "provinces": [
@@ -1725,7 +1721,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "73d79f67f880ae9d",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -1756,7 +1752,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "75d20dbaf5e6f769",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver / British Columbia / Canada",
   "province": "BC",
   "provinces": [
@@ -1786,7 +1782,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "886f834a1e242806",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Vancouver. BC, Canada / Canada / Vancouver",
   "province": "BC",
   "provinces": [
@@ -1814,7 +1810,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "99818f1d4c42e611",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Francisco / Toronto / California / United States",
   "province": "ON",
   "provinces": [
@@ -1842,7 +1838,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9e3ef444d22b16fc",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -1870,7 +1866,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9efb00d401390612",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "United States / Hong Kong / Canada / Singapore",
   "province": "REMOTE_CA",
   "provinces": [
@@ -1898,7 +1894,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9f5a2e68b3fea647",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "San Francisco / Toronto / California / United States",
   "province": "ON",
   "provinces": [
@@ -1926,7 +1922,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a54586870245b7f1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -1959,7 +1955,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a65997a6286cf931",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Kitchener / Canada",
   "province": "ON",
   "provinces": [
@@ -1987,7 +1983,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a867a65904068ed4",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario",
   "province": "ON",
   "provinces": [
@@ -2015,7 +2011,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a91f67903167b2ab",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Ottawa, Ontario, Canada; Toronto, Ontario, Canada / Ottawa, Ontario, Canada / Toronto, Ontario, Canada / Ottawa / Toronto",
   "province": "ON",
   "provinces": [
@@ -2047,7 +2043,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "af681646938ed56b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
   "province": "BC",
   "provinces": [
@@ -2085,7 +2081,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b35c53178c0e1acb",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Canada",
   "province": "ON",
   "provinces": [
@@ -2115,7 +2111,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b3fd0d193980ceb6",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / San Francisco / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -2143,7 +2139,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b80f83425ff7bae6",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada (Hybrid)",
   "province": "ON",
   "provinces": [
@@ -2174,7 +2170,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b91a251cf63771d2",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -2204,7 +2200,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "bca5aedeac980293",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Canada",
   "province": "ON",
   "provinces": [
@@ -2232,7 +2228,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c1ac8a9b13a11759",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada",
   "province": "ON",
   "provinces": [
@@ -2268,7 +2264,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c975acc509358f66",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario , Canada / CA - ON - Toronto - Remote",
   "province": "ON",
   "provinces": [
@@ -2305,7 +2301,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c9c454b4688b79cc",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal,Quebec,Canada / Manchester, England, United Kingdom / Manchester",
   "province": "QC",
   "provinces": [
@@ -2333,7 +2329,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "cc27e70d3f364e9e",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -2369,7 +2365,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d426584e1fb9b986",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Bay Area, CA, United States of America / CA - ON - Toronto - Remote",
   "province": "ON",
   "provinces": [
@@ -2403,7 +2399,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d6bcea7e3a6d9458",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -2471,7 +2467,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d81b6d01c375ab8f",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto Headquarters / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -2532,7 +2528,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "e6f27645f4410c7d",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Kitchener / Canada",
   "province": "ON",
   "provinces": [
@@ -2596,7 +2592,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "f077b2ad2d0f7900",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Saskatoon / Canada",
   "province": "ON",
   "provinces": [
@@ -2627,7 +2623,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fb92bf0fa7ab65d8",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto Canada",
   "province": "ON",
   "provinces": [
@@ -2655,7 +2651,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fba32629c509357b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
   "province": "ON",
   "provinces": [
@@ -2691,7 +2687,7 @@
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fbb23206b786d9db",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON / Toronto",
   "province": "ON",
   "provinces": [
@@ -2725,7 +2721,7 @@
   "first_seen": "2026-10-30",
   "flag_term_in_past": false,
   "id": "36ae68470273a9e5",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -2758,7 +2754,7 @@
   "first_seen": "2026-10-30",
   "flag_term_in_past": false,
   "id": "552a49e8ca55e48b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -2791,7 +2787,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "0c33e9d8bc096695",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
   "province": "ON",
   "provinces": [
@@ -2821,7 +2817,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "14765a714e7f8c52",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -2857,7 +2853,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "147d9e10a6beeb00",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada / Mountain View, California",
   "province": "BC",
   "provinces": [
@@ -2890,7 +2886,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "37773045e35aa743",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Longueuil, Canada / Montreal, Canada, Montreal / Montreal Office",
   "province": "QC",
   "provinces": [
@@ -2924,7 +2920,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "4555ac8e946a1713",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
   "province": "ON",
   "provinces": [
@@ -2957,7 +2953,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "518ad23e9671dad9",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Longueuil, Canada / Longueuil, Quebec, Canada / Longueuil Office",
   "province": "QC",
   "provinces": [
@@ -2995,7 +2991,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "5aef43857a1b3172",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Canada / San Francisco / Europe / London / United States / United Kingdom / Toronto / Montreal",
   "province": "ON",
   "provinces": [
@@ -3029,7 +3025,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "647ff56f14830548",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
   "province": "QC",
   "provinces": [
@@ -3059,7 +3055,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "6551999a74291408",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON, CA / Toronto",
   "province": "ON",
   "provinces": [
@@ -3090,7 +3086,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "6a9ab99b66109f15",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
   "province": "ON",
   "provinces": [
@@ -3123,7 +3119,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "72a0c71680e9e969",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
   "province": "ON",
   "provinces": [
@@ -3156,7 +3152,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "7369006c3d80c2c1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
   "province": "ON",
   "provinces": [
@@ -3189,7 +3185,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "78930bbe3223db3c",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
   "province": "ON",
   "provinces": [
@@ -3222,7 +3218,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "9a3c60880c35810b",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Longueuil, Canada / Montreal, Canada, Montreal / Montreal Office",
   "province": "QC",
   "provinces": [
@@ -3255,7 +3251,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "9f81a5d75e504e25",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Longueuil, Canada / Longueuil, Quebec, Canada / Longueuil Office",
   "province": "QC",
   "provinces": [
@@ -3279,41 +3275,6 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
-  "employer": "Later",
-  "employer_id": "later",
-  "evidence": {
-   "term": "January 2027",
-   "term_ambiguous": "Spring 2027",
-   "term_context": "…being supported and coached throughout. This role will begin in January 2027. You'll work closely with Later's AI Automation team and get direct…",
-   "term_dates": "January 2027"
-  },
-  "first_seen": "2026-10-29",
-  "flag_term_in_past": false,
-  "id": "a90052befc0cd127",
-  "last_seen": "2026-12-02",
-  "location_raw": "Vancouver, British Columbia, Canada / Vancouver",
-  "province": "BC",
-  "provinces": [
-   "BC"
-  ],
-  "remote": "unknown",
-  "sector": "software",
-  "source": "greenhouse",
-  "term": "Winter 2027",
-  "term_end": null,
-  "term_start": "2027-01-01",
-  "term_status": "stated",
-  "terms": [
-   "Winter 2027"
-  ],
-  "title": "AI Automation Co-op (Spring 2027)",
-  "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/later/jobs/8604889002"
- },
- {
-  "duration_is_range": false,
-  "duration_options_months": [],
-  "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
@@ -3323,7 +3284,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ae3fc07c3ad011b1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
   "province": "ON",
   "provinces": [
@@ -3353,7 +3314,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "b1949a038291eae1",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, ON, CA / Toronto",
   "province": "ON",
   "provinces": [
@@ -3381,7 +3342,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "b9c52250b631b583",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -3406,46 +3367,13 @@
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
-   "term": "été 2027",
-   "term_context": "Développeur Logiciels (Stagiaire), Backend (l'été 2027 - Montreal)"
-  },
-  "first_seen": "2026-10-29",
-  "flag_term_in_past": false,
-  "id": "b9e7cceb23277778",
-  "last_seen": "2026-12-02",
-  "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
-  "province": "QC",
-  "provinces": [
-   "QC"
-  ],
-  "remote": "unknown",
-  "sector": "transportation",
-  "source": "greenhouse",
-  "term": "Summer 2027",
-  "term_end": null,
-  "term_start": null,
-  "term_status": "stated",
-  "terms": [
-   "Summer 2027"
-  ],
-  "title": "Développeur Logiciels (Stagiaire), Backend (l'été 2027 - Montreal)",
-  "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002"
- },
- {
-  "duration_is_range": false,
-  "duration_options_months": [],
-  "duration_status": "not_stated",
-  "employer": "Lyft",
-  "employer_id": "lyft",
-  "evidence": {
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)"
   },
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ba80139f0da63d34",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
   "province": "ON",
   "provinces": [
@@ -3478,7 +3406,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ccb9c4f453859d02",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Waterloo / Ottawa / Ontario / Canada",
   "province": "ON",
   "provinces": [
@@ -3515,7 +3443,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "d3264c45622979d7",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Canada / Europe / United States / United Kingdom",
   "province": "REMOTE_CA",
   "provinces": [
@@ -3534,39 +3462,6 @@
   "title": "Machine Learning Intern/Co-op  (Winter 2027)",
   "track": "ml_ai",
   "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b"
- },
- {
-  "duration_is_range": false,
-  "duration_options_months": [],
-  "duration_status": "not_stated",
-  "employer": "Lyft",
-  "employer_id": "lyft",
-  "evidence": {
-   "term": "Summer 2027",
-   "term_context": "Software Engineer Intern, Backend (Summer 2027 - Montreal)"
-  },
-  "first_seen": "2026-10-29",
-  "flag_term_in_past": false,
-  "id": "de6350f745224661",
-  "last_seen": "2026-12-02",
-  "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
-  "province": "QC",
-  "provinces": [
-   "QC"
-  ],
-  "remote": "unknown",
-  "sector": "transportation",
-  "source": "greenhouse",
-  "term": "Summer 2027",
-  "term_end": null,
-  "term_start": null,
-  "term_status": "stated",
-  "terms": [
-   "Summer 2027"
-  ],
-  "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
-  "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002"
  },
  {
   "duration_is_range": true,
@@ -3617,7 +3512,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "e7189473b4506a27",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
   "province": "ON",
   "provinces": [
@@ -3648,7 +3543,7 @@
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ff21e2e6eb033364",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-04",
   "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
   "province": "QC",
   "provinces": [
