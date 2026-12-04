@@ -4,7 +4,7 @@
   "basis": "",
   "board_url": "https://job-boards.greenhouse.io/lyft",
   "name": "Lyft",
-  "open_count": 16,
+  "open_count": 14,
   "posting_ids": [
    "0c33e9d8bc096695",
    "37773045e35aa743",
@@ -18,9 +18,7 @@
    "9a3c60880c35810b",
    "9f81a5d75e504e25",
    "ae3fc07c3ad011b1",
-   "b9e7cceb23277778",
    "ba80139f0da63d34",
-   "de6350f745224661",
    "ff21e2e6eb033364"
   ],
   "program_ids": [],
@@ -55,9 +53,8 @@
   "basis": "from 7 postings, 2026",
   "board_url": "https://jobs.lever.co/kabam",
   "name": "Kabam",
-  "open_count": 9,
+  "open_count": 8,
   "posting_ids": [
-   "38161ab5ffd5a53e",
    "b73241e9df65d10e",
    "31001d1585f23b7a",
    "68450690ae6f7ebc",
@@ -253,6 +250,23 @@
  },
  {
   "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/momentenergy",
+  "name": "Moment Energy",
+  "open_count": 4,
+  "posting_ids": [
+   "c16d14b8128cf751",
+   "12697a76f70befcb",
+   "47f2c902bff5202e",
+   "af681646938ed56b"
+  ],
+  "program_ids": [],
+  "sector": "energy",
+  "slug": "moment_energy",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.lever.co/acceldata",
   "name": "Acceldata",
@@ -304,22 +318,6 @@
     2026
    ]
   }
- },
- {
-  "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://job-boards.greenhouse.io/momentenergy",
-  "name": "Moment Energy",
-  "open_count": 3,
-  "posting_ids": [
-   "12697a76f70befcb",
-   "47f2c902bff5202e",
-   "af681646938ed56b"
-  ],
-  "program_ids": [],
-  "sector": "energy",
-  "slug": "moment_energy",
-  "window": null
  },
  {
   "badge": "open",
@@ -584,20 +582,6 @@
   "program_ids": [],
   "sector": "aerospace",
   "slug": "kepler_communications",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/later",
-  "name": "Later",
-  "open_count": 1,
-  "posting_ids": [
-   "a90052befc0cd127"
-  ],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "later",
   "window": null
  },
  {
@@ -1763,6 +1747,18 @@
   ],
   "sector": null,
   "slug": "kpmg_canada",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/later",
+  "name": "Later",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "later",
   "window": null
  },
  {

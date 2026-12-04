@@ -2,14 +2,14 @@
  "counts": {
   "companies": 198,
   "duration_from_dates": 5,
-  "duration_stated": 26,
+  "duration_stated": 25,
   "employer_boards_tracked": 171,
-  "employers_with_postings": 36,
-  "open_student_postings": 115,
+  "employers_with_postings": 35,
+  "open_student_postings": 112,
   "programs_watched": 30
  },
  "data_as_of": {
-  "postings": "2026-12-03",
-  "programs": "2026-12-03"
+  "postings": "2026-12-04",
+  "programs": "2026-12-04"
  }
 }
