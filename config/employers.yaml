@@ -1157,6 +1157,15 @@ employers:
     sector: hardware
     verified: 2026-10-30
     source: [coop-watcher]
+  - id: questrade
+    name: "Questrade"
+    aliases: []
+    board_type: greenhouse
+    board_token: questrade
+    hq_country: CA
+    hq_province: "ON"
+    sector: fintech
+    verified: 2026-11-30
   - id: quora
     name: "Quora"
     aliases: []
