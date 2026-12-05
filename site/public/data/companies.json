@@ -53,7 +53,7 @@
   "basis": "from 7 postings, 2026",
   "board_url": "https://jobs.lever.co/kabam",
   "name": "Kabam",
-  "open_count": 8,
+  "open_count": 7,
   "posting_ids": [
    "b73241e9df65d10e",
    "31001d1585f23b7a",
@@ -61,8 +61,7 @@
    "a75410f57d5b1a29",
    "a8966d4a48e9e903",
    "4fbfbafe034245ad",
-   "cfe9d23f48448d61",
-   "e8f84d76de739a1d"
+   "cfe9d23f48448d61"
   ],
   "program_ids": [],
   "sector": "gaming",
@@ -90,26 +89,6 @@
     2026
    ]
   }
- },
- {
-  "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
-  "name": "Tenstorrent",
-  "open_count": 7,
-  "posting_ids": [
-   "d13da1a60b81a094",
-   "053caea8f3fc1f13",
-   "22897e327e16feaf",
-   "45949c51e86b1b4d",
-   "a91f67903167b2ab",
-   "bca5aedeac980293",
-   "cc27e70d3f364e9e"
-  ],
-  "program_ids": [],
-  "sector": "hardware",
-  "slug": "tenstorrent_university",
-  "window": null
  },
  {
   "badge": "open",
@@ -192,6 +171,25 @@
  },
  {
   "badge": "open",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+  "name": "Tenstorrent",
+  "open_count": 6,
+  "posting_ids": [
+   "053caea8f3fc1f13",
+   "22897e327e16feaf",
+   "45949c51e86b1b4d",
+   "a91f67903167b2ab",
+   "bca5aedeac980293",
+   "cc27e70d3f364e9e"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "tenstorrent_university",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://job-boards.greenhouse.io/cresta",
   "name": "Cresta",
@@ -207,46 +205,6 @@
   "sector": "ml_ai",
   "slug": "cresta",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 4 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "name": "Kensington Tours",
-  "open_count": 5,
-  "posting_ids": [
-   "984596a920fa3d99",
-   "23c8d52d0c8850f8",
-   "6a2aaa09ca3f180b",
-   "d90bf112d3ae6718",
-   "eb912b2c61ff47c4"
-  ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    0
-   ],
-   "n_dates": 4,
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -312,6 +270,44 @@
     0
    ],
    "n_dates": 3,
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "from 4 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
+  "name": "Kensington Tours",
+  "open_count": 3,
+  "posting_ids": [
+   "984596a920fa3d99",
+   "856393a0d6a34ae8",
+   "6a2aaa09ca3f180b"
+  ],
+  "program_ids": [],
+  "sector": "travel",
+  "slug": "kensington_tours",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "n_dates": 4,
    "start": 11,
    "years": [
     2026,
@@ -424,21 +420,6 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "krafton_montreal",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://jobs.lever.co/magnetforensics",
-  "name": "Magnet Forensics",
-  "open_count": 2,
-  "posting_ids": [
-   "f0954b30fbc514c2",
-   "ccb9c4f453859d02"
-  ],
-  "program_ids": [],
-  "sector": "security",
-  "slug": "magnet_forensics",
   "window": null
  },
  {
@@ -573,15 +554,15 @@
  {
   "badge": "open",
   "basis": "from 1 posting, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "name": "Kepler Communications",
+  "board_url": "https://jobs.lever.co/magnetforensics",
+  "name": "Magnet Forensics",
   "open_count": 1,
   "posting_ids": [
-   "deb3c12435abd2a7"
+   "ccb9c4f453859d02"
   ],
   "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
+  "sector": "security",
+  "slug": "magnet_forensics",
   "window": null
  },
  {
@@ -1673,6 +1654,18 @@
   "program_ids": [],
   "sector": "software",
   "slug": "justworks",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "name": "Kepler Communications",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
   "window": null
  },
  {
