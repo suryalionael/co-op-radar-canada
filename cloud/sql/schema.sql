@@ -92,11 +92,12 @@ JOIN radar.companies AS c ON c.id = p.employer_id
 WHERE p.status = 'open' AND p.in_canada = 1 AND p.is_student_role = 1 AND c.show_on_site = 1;
 GO
 
--- New student postings per week, by first-seen date (Monday weeks).
+-- New student postings per week, by first-seen date (Monday weeks), at companies shown on the site.
 CREATE OR ALTER VIEW radar.v_weekly_new_postings AS
-SELECT DATEADD(DAY, -((DATEPART(WEEKDAY, first_seen) + @@DATEFIRST - 2) % 7), first_seen) AS week_start,
+SELECT DATEADD(DAY, -((DATEPART(WEEKDAY, p.first_seen) + @@DATEFIRST - 2) % 7), p.first_seen) AS week_start,
        COUNT(*) AS new_postings
-FROM radar.postings
-WHERE in_canada = 1 AND is_student_role = 1
-GROUP BY DATEADD(DAY, -((DATEPART(WEEKDAY, first_seen) + @@DATEFIRST - 2) % 7), first_seen);
+FROM radar.postings AS p
+JOIN radar.companies AS c ON c.id = p.employer_id
+WHERE p.in_canada = 1 AND p.is_student_role = 1 AND c.show_on_site = 1
+GROUP BY DATEADD(DAY, -((DATEPART(WEEKDAY, p.first_seen) + @@DATEFIRST - 2) % 7), p.first_seen);
 GO

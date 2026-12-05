@@ -44,8 +44,10 @@ az ad app federated-credential create --id "$APP_ID" --parameters '{
   "name": "main", "issuer": "https://token.actions.githubusercontent.com",
   "subject": "repo:suryalionael/co-op-radar-canada:ref:refs/heads/main",
   "audiences": ["api://AzureADTokenExchange"]}'
-az role assignment create --assignee "$APP_ID" --role Contributor \
-  --scope "$(az group show -n cooprad --query id -o tsv)"
+# Deploy rights on the Function App only. The warehouse load needs no Azure role: it signs in to SQL
+# as its own database user (step 4).
+az role assignment create --assignee "$APP_ID" --role "Website Contributor" \
+  --scope "$(az functionapp show -g cooprad -n <functionAppName> --query id -o tsv)"
 echo "AZURE_CLIENT_ID=$APP_ID"
 echo "AZURE_TENANT_ID=$(az account show --query tenantId -o tsv)"
 echo "AZURE_SUBSCRIPTION_ID=$(az account show --query id -o tsv)"
@@ -80,8 +82,11 @@ Expected spend is a few cents a month.
 
 - **The `warehouse` job fails:** the site is unaffected. Read the job log; `load-warehouse` prints the
   error. A firewall error means the server's "Allow Azure services" rule was removed.
-- **No emails arrive:** Function App, Log stream. The Azure-managed sending domain is rate-limited; the
-  digest sends at most one email per subscriber a day.
+- **No emails arrive:** Application Insights, Failures (or Logs). The Azure-managed sending domain allows
+  only a few emails an hour, so digests go out in hourly batches of 8 from 14:05 UTC, and the sign-up
+  form caps confirmation emails at 5 an hour across everyone. A custom sending domain raises the limit.
+- **Settings added in the portal vanish:** redeploying the Bicep replaces all app settings. Put new ones
+  in `cloud/infra/main.bicep`.
 - **The credit ran out:** the subscription is disabled, the API and alerts stop, the site carries on.
   Remove `NEXT_PUBLIC_ALERTS_API` in Vercel so the form disappears.
 

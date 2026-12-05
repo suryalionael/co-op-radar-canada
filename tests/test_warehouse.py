@@ -127,3 +127,22 @@ def test_schema_splits_into_batches_on_go() -> None:
     assert len(batches) >= 7 and not any(b.upper() == "GO" for b in batches)
     assert all("CREATE OR ALTER VIEW" not in b or b.lstrip("- \n").count("CREATE") == 1 for b in batches)
     assert schema_batches("SELECT 1\nGO\n\ngo  \nSELECT 2") == ["SELECT 1", "SELECT 2"]
+
+
+def test_a_missing_postings_file_refuses_to_load(tmp_path: Path) -> None:
+    with pytest.raises(FileNotFoundError):  # never replace the table with nothing
+        warehouse_tables(tmp_path / "processed", write_companies_csv(tmp_path / "companies.csv"))
+
+
+def test_warehouse_connect_retries_a_paused_database() -> None:
+    from pipeline.warehouse import connect_with_retry
+
+    calls = {"n": 0}
+
+    def flaky() -> str:
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise RuntimeError("Database is not currently available (40613)")
+        return "conn"
+
+    assert connect_with_retry(flaky, sleep=lambda s: None) == "conn"

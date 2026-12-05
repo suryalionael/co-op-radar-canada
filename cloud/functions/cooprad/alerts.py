@@ -155,10 +155,10 @@ class Links:
 
 def _footer(links: Links, token: str) -> tuple[str, str]:
     stop = links.unsubscribe(token)
-    text = f"\n--\n{SENDER_LINE} ({PROJECT_URL}).\nStop these emails: {stop}\n"
+    text = f"\n--\n{SENDER_LINE} ({PROJECT_URL}). Contact: {PROJECT_URL}/issues\nStop these emails: {stop}\n"
     page = (
         f'<p style="color:#555;font-size:13px">{html.escape(SENDER_LINE)} · '
-        f'<a href="{html.escape(PROJECT_URL)}">About</a><br>'
+        f'<a href="{html.escape(PROJECT_URL)}">About</a> · <a href="{html.escape(PROJECT_URL)}/issues">Contact</a><br>'
         f'<a href="{html.escape(stop)}">Unsubscribe</a> with one click.</p>'
     )
     return text, page
