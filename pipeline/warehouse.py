@@ -18,7 +18,8 @@ import math
 import os
 import re
 import struct
-from collections.abc import Sequence
+import time
+from collections.abc import Callable, Sequence
 from pathlib import Path
 from typing import Any, Protocol
 
@@ -48,6 +49,23 @@ TABLE_COLUMNS: dict[str, list[str]] = {
 }  # fmt: skip
 
 Row = tuple[Any, ...]
+
+PAUSED_MARKERS = ("40613", "not currently available")  # serverless database waking from auto-pause
+
+
+def connect_with_retry[T](
+    open_connection: Callable[[], T], attempts: int = 6, sleep: Callable[[float], None] = time.sleep
+) -> T:
+    """Open a connection, waiting while a paused serverless database resumes (it refuses the first
+    logins with error 40613 for up to a minute). Any other error fails at once."""
+    for attempt in range(1, attempts + 1):
+        try:
+            return open_connection()
+        except Exception as err:
+            if attempt == attempts or not any(m in str(err) for m in PAUSED_MARKERS):
+                raise
+            sleep(min(5 * 2 ** (attempt - 1), 30))
+    raise AssertionError("unreachable")
 
 
 class Cursor(Protocol):
@@ -99,6 +117,8 @@ def warehouse_tables(processed: Path, companies_csv: Path) -> dict[str, list[Row
         for c in load_companies(companies_csv)
     ]  # fmt: skip
 
+    if not (processed / "postings.parquet").exists():  # never replace the table with nothing
+        raise FileNotFoundError(processed / "postings.parquet")
     postings: list[Row] = []
     for p in _parquet_rows(processed / "postings.parquet", "SELECT * FROM read_parquet('{path}') ORDER BY id"):
         months = [float(m) for m in (p.get("duration_options_months") or [])]
@@ -163,10 +183,12 @@ def connect() -> Any:  # pragma: no cover - needs Azure
     server, database = os.environ["AZURE_SQL_SERVER"], os.environ["AZURE_SQL_DATABASE"]
     token = DefaultAzureCredential().get_token("https://database.windows.net/.default").token.encode("utf-16-le")
     sql_copt_ss_access_token = 1256  # the driver's attribute for an Entra token
-    return pyodbc.connect(
-        f"Driver={{ODBC Driver 18 for SQL Server}};Server=tcp:{server},1433;Database={database};"
-        "Encrypt=yes;TrustServerCertificate=no;Connection Timeout=60",
-        attrs_before={sql_copt_ss_access_token: struct.pack(f"<I{len(token)}s", len(token), token)},
+    return connect_with_retry(
+        lambda: pyodbc.connect(
+            f"Driver={{ODBC Driver 18 for SQL Server}};Server=tcp:{server},1433;Database={database};"
+            "Encrypt=yes;TrustServerCertificate=no;Connection Timeout=60",
+            attrs_before={sql_copt_ss_access_token: struct.pack(f"<I{len(token)}s", len(token), token)},
+        )
     )
 
 

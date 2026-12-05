@@ -31,3 +31,32 @@ def test_json_safe_values() -> None:
 
     assert json_safe(dt.date(2026, 12, 1)) == "2026-12-01"
     assert json_safe(decimal.Decimal("4.0")) == 4.0 and json_safe("x") == "x"
+
+
+def test_paused_database_is_retried_then_gives_up() -> None:
+    from cooprad.db import connect_with_retry
+
+    waits: list[float] = []
+    calls = {"n": 0}
+
+    def flaky() -> str:
+        calls["n"] += 1
+        if calls["n"] < 3:
+            raise RuntimeError("[42000] Database 'radar' on server is not currently available. (40613)")
+        return "conn"
+
+    assert connect_with_retry(flaky, sleep=waits.append) == "conn" and len(waits) == 2
+
+    def other() -> str:
+        raise RuntimeError("Login failed for user (18456)")
+
+    import pytest
+
+    with pytest.raises(RuntimeError, match="18456"):
+        connect_with_retry(other, sleep=waits.append)  # not a pause: fail at once
+
+    def always_paused() -> str:
+        raise RuntimeError("not currently available (40613)")
+
+    with pytest.raises(RuntimeError):
+        connect_with_retry(always_paused, attempts=3, sleep=lambda s: None)

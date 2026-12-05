@@ -136,6 +136,8 @@ jobs:
       - name: SQL Server ODBC driver
         run: |
           if ! odbcinst -q -d | grep -q "ODBC Driver 18 for SQL Server"; then
+            curl -sSL -o /tmp/ms.deb "https://packages.microsoft.com/config/ubuntu/$(lsb_release -rs)/packages-microsoft-prod.deb"
+            sudo dpkg -i /tmp/ms.deb && sudo apt-get update -q
             sudo ACCEPT_EULA=Y apt-get install -y -q msodbcsql18
           fi
 

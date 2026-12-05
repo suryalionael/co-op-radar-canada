@@ -53,6 +53,28 @@ resource deployments 'Microsoft.Storage/storageAccounts/blobServices/containers@
   name: 'deployments'
 }
 
+// --- Logs: without Application Insights a failing timer is invisible on Flex Consumption ---------
+
+resource logs 'Microsoft.OperationalInsights/workspaces@2023-09-01' = {
+  name: '${prefix}-logs-${suffix}'
+  location: location
+  properties: {
+    sku: { name: 'PerGB2018' }
+    retentionInDays: 30
+    workspaceCapping: { dailyQuotaGb: json('0.1') } // stays inside the free ingestion allowance
+  }
+}
+
+resource insights 'Microsoft.Insights/components@2020-02-02' = {
+  name: '${prefix}-insights-${suffix}'
+  location: location
+  kind: 'web'
+  properties: {
+    Application_Type: 'web'
+    WorkspaceResourceId: logs.id
+  }
+}
+
 // --- Function App on Flex Consumption --------------------------------------------------------------
 
 resource plan 'Microsoft.Web/serverfarms@2024-04-01' = {
@@ -205,12 +227,14 @@ resource emailRole 'Microsoft.Authorization/roleAssignments@2022-04-01' = {
   }
 }
 
-// Settings live in their own resource so they can use the app's own host name.
+// Settings live in their own resource so they can use the app's own host name. This resource replaces
+// all app settings on every deployment: add new settings here, not in the portal.
 resource appSettings 'Microsoft.Web/sites/config@2024-04-01' = {
   parent: app
   name: 'appsettings'
   properties: {
     AzureWebJobsStorage__accountName: storage.name
+    APPLICATIONINSIGHTS_CONNECTION_STRING: insights.properties.ConnectionString
     SITE_URL: siteUrl
     API_URL: 'https://${app.properties.defaultHostName}/api'
     SQL_SERVER: sqlServer.properties.fullyQualifiedDomainName
