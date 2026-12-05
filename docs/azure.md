@@ -1,0 +1,92 @@
+# Azure: warehouse, API and email alerts
+
+What it is and why: [ADR 0011](decisions/0011-azure-warehouse-api-alerts.md). The site never depends on
+any of this. Until the steps below are done, every Azure step in the workflows skips itself.
+
+```
+Daily Action ─► data/processed ─► site JSON ─► Vercel            (unchanged, $0)
+             └─► warehouse job ─► Azure SQL ◄─ Function App ─► /api/postings, /api/companies, /api/stats
+                                                    └─► subscribe, confirm, unsubscribe, 14:00 UTC digest ─► email
+```
+
+## One-time setup (about 20 minutes)
+
+Everything runs in [Azure Cloud Shell](https://shell.azure.com) (Bash), signed in with your Azure for
+Students account. Nothing here creates a password or a secret.
+
+**1. Get the code and create a resource group.**
+
+```bash
+git clone https://github.com/suryalionael/co-op-radar-canada && cd co-op-radar-canada
+for p in Microsoft.Web Microsoft.Sql Microsoft.Storage Microsoft.Communication; do az provider register -n $p; done
+az group create -n cooprad -l canadacentral
+```
+
+If the student policy refuses `canadacentral`, use another region it allows (`eastus2`, `westus3`).
+
+**2. Deploy everything.**
+
+```bash
+az deployment group create -g cooprad -f cloud/infra/main.bicep \
+  -p sqlAdminLogin="$(az ad signed-in-user show --query userPrincipalName -o tsv)" \
+     sqlAdminObjectId="$(az ad signed-in-user show --query id -o tsv)" \
+  --query properties.outputs
+```
+
+Keep the printed outputs: `functionAppName`, `apiUrl`, `sqlServer`, `sqlDatabase`.
+
+**3. Let GitHub Actions sign in (OpenID Connect, no secret).**
+
+```bash
+APP_ID=$(az ad app create --display-name cooprad-github --query appId -o tsv)
+az ad sp create --id "$APP_ID"
+az ad app federated-credential create --id "$APP_ID" --parameters '{
+  "name": "main", "issuer": "https://token.actions.githubusercontent.com",
+  "subject": "repo:suryalionael/co-op-radar-canada:ref:refs/heads/main",
+  "audiences": ["api://AzureADTokenExchange"]}'
+az role assignment create --assignee "$APP_ID" --role Contributor \
+  --scope "$(az group show -n cooprad --query id -o tsv)"
+echo "AZURE_CLIENT_ID=$APP_ID"
+echo "AZURE_TENANT_ID=$(az account show --query tenantId -o tsv)"
+echo "AZURE_SUBSCRIPTION_ID=$(az account show --query id -o tsv)"
+```
+
+**4. Give the two identities their database rights.** In the portal, open the SQL database `radar`,
+then **Query editor**, sign in, paste [`cloud/sql/permissions.sql`](../cloud/sql/permissions.sql) with
+`<functionAppName>` replaced, and run it.
+
+**5. Set the repository variables** (GitHub: Settings, Secrets and variables, Actions, **Variables**):
+
+| Name | Value |
+|---|---|
+| `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, `AZURE_SUBSCRIPTION_ID` | printed in step 3 |
+| `AZURE_SQL_SERVER` | `sqlServer` from step 2 |
+| `AZURE_SQL_DATABASE` | `radar` |
+| `AZURE_FUNCTIONAPP_NAME` | `functionAppName` from step 2 |
+
+**6. Deploy the Function App.** Actions, **Deploy Azure Functions**, Run workflow. Then run **Daily**
+once by hand so the `warehouse` job fills the database.
+
+**7. Check it.** Open `<apiUrl>/stats` and `<apiUrl>/postings?term=Summer%202027&province=ON` in a browser.
+
+**8. Turn on alerts on the site.** In Vercel: Project, Settings, Environment Variables, add
+`NEXT_PUBLIC_ALERTS_API` = `apiUrl` (ends in `/api`) for Production, then redeploy. The nav gains an
+**Alerts** link and the board gains "Email me new matches".
+
+**9. Watch the credit.** Portal, Cost Management, Budgets: add a $10 monthly budget with an email alert.
+Expected spend is a few cents a month.
+
+## When something breaks
+
+- **The `warehouse` job fails:** the site is unaffected. Read the job log; `load-warehouse` prints the
+  error. A firewall error means the server's "Allow Azure services" rule was removed.
+- **No emails arrive:** Function App, Log stream. The Azure-managed sending domain is rate-limited; the
+  digest sends at most one email per subscriber a day.
+- **The credit ran out:** the subscription is disabled, the API and alerts stop, the site carries on.
+  Remove `NEXT_PUBLIC_ALERTS_API` in Vercel so the form disappears.
+
+## Running it locally
+
+`pip install -e ".[dev,azure]"`, `az login`, then with `AZURE_SQL_SERVER` and `AZURE_SQL_DATABASE` set:
+`python -m pipeline.cli load-warehouse`. The alert and API logic is tested without Azure:
+`pytest tests/cloud`.

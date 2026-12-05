@@ -40,6 +40,10 @@ A scheduled job runs once a day:
 4. **News (v2).** Search public news APIs and RSS feeds for student-opportunity headlines. Store only the headline, outlet, date and link, never article text.
 5. **Build.** DuckDB combines everything into small JSON files, and a static Next.js site lets visitors search and filter in their own browser.
 
+### Azure add-on
+
+On top of the free pipeline, an optional Azure layer ([ADR 0011](docs/decisions/0011-azure-warehouse-api-alerts.md), setup in [`docs/azure.md`](docs/azure.md)) loads every posting into an Azure SQL warehouse each day, serves a read-only API (`/api/postings`, `/api/companies`, `/api/stats`) from Azure Functions, and sends email alerts with double opt-in. The site never depends on it.
+
 ## What it does not cover
 
 Most large Canadian banks, insurers and pension funds post jobs on Workday, which has no public posting API. Their postings will not appear automatically. The site covers these employers through program watch and links to their own career pages instead, and says so on its About page.
