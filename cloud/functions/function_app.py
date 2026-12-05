@@ -24,8 +24,9 @@ import azure.functions as func
 from cooprad import db
 from cooprad.alerts import Filters, InvalidRequest, Links, normalize_filters
 from cooprad.mailer import AcsMailer
+from cooprad.pages import Action, action_page, valid_token
 from cooprad.queries import COMPANIES_SQL, STATS_SQL, postings_query
-from cooprad.service import confirm, send_digests, subscribe, unsubscribe
+from cooprad.service import confirm, purge_expired, send_digests, subscribe, unsubscribe
 from cooprad.store import TableStore
 
 app = func.FunctionApp(http_auth_level=func.AuthLevel.ANONYMOUS)
@@ -97,15 +98,35 @@ def api_subscribe(req: func.HttpRequest) -> func.HttpResponse:
     return as_json({"message": outcome.message}, outcome.status)
 
 
-@app.route(route="confirm", methods=["GET"])
+def token_of(req: func.HttpRequest) -> str:
+    """From the query (links, one-click unsubscribe) or the form body (the page's button)."""
+    token = req.params.get("token") or ""
+    if not token and req.method == "POST":
+        try:
+            token = (req.form or {}).get("token") or ""
+        except ValueError:
+            token = ""
+    return token if valid_token(token) else ""
+
+
+def page(action: Action, req: func.HttpRequest) -> func.HttpResponse:
+    body = action_page(action, req.params.get("token", ""), links().api, links().site)
+    return func.HttpResponse(body, mimetype="text/html", headers={"Cache-Control": "no-store"})
+
+
+@app.route(route="confirm", methods=["GET", "POST"])
 def api_confirm(req: func.HttpRequest) -> func.HttpResponse:
-    ok = confirm(store(), req.params.get("token", ""), now())
+    if req.method == "GET":  # mail scanners open links: opening only shows the button
+        return page("confirm", req)
+    ok = confirm(store(), token_of(req), now())
     return redirect("/alerts/confirmed/" if ok else "/alerts/expired/")
 
 
 @app.route(route="unsubscribe", methods=["GET", "POST"])
 def api_unsubscribe(req: func.HttpRequest) -> func.HttpResponse:
-    unsubscribe(store(), req.params.get("token", ""))
+    if req.method == "GET":
+        return page("unsubscribe", req)
+    unsubscribe(store(), token_of(req))  # POST from the page's button or a mail app's one-click button
     return redirect("/alerts/unsubscribed/")  # same page whether or not the token existed
 
 
@@ -114,8 +135,11 @@ def fetch_new(filters: Filters, since: dt.date) -> list[dict[str, Any]]:
     return db.query(sql, params)
 
 
-@app.timer_trigger(schedule="0 0 14 * * *", arg_name="timer", run_on_startup=False)
+@app.timer_trigger(schedule="0 5 14-23 * * *", arg_name="timer", run_on_startup=False)
 def daily_digest(timer: func.TimerRequest) -> None:
-    """14:00 UTC, after the daily data run (10:17 UTC) has loaded the warehouse."""
+    """Hourly from 14:05 to 23:05 UTC, after the daily data run (10:17 UTC) has loaded the warehouse.
+    Each run sends a small batch (the sending domain's hourly limit is low); a subscriber gets at most
+    one email a day."""
+    purged = purge_expired(store(), now())
     sent = send_digests(store(), mailer(), fetch_new, links(), now())
-    logging.info("daily digest: %d emails sent", sent)
+    logging.info("digest run: %d emails sent, %d expired requests purged", sent, purged)
