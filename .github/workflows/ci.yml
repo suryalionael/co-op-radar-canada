@@ -36,3 +36,15 @@ jobs:
       - run: npm run typecheck
       - run: npm run build:sample
       - run: npm run build
+
+  azure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Compiles the template (no Azure sign-in needed); catches typos and wrong properties.
+      - run: az bicep build --file cloud/infra/main.bicep --stdout > /dev/null
+      # The Function App's own dependencies resolve on Python 3.12.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --dry-run -r cloud/functions/requirements.txt
