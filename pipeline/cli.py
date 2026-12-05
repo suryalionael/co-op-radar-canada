@@ -6,6 +6,7 @@
     python -m pipeline.cli process-programs --data-root data-branch
     python -m pipeline.cli sync-companies   --url <sheet csv link>   # Google Sheet -> config/companies.csv
     python -m pipeline.cli build-site-data  # data/processed -> site/public/data
+    python -m pipeline.cli load-warehouse   # data/processed -> Azure SQL (ADR 0011)
     python -m pipeline.cli label-sheet      --data-root data-branch
     python -m pipeline.cli evaluate         --data-root data-branch
     python -m pipeline.cli agreement        # postings.csv vs postings_second.csv
@@ -22,6 +23,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import sys
 from pathlib import Path
 from typing import Any
@@ -117,6 +119,21 @@ def sync_companies(url: str) -> int:
         }
     )
     return 0 if result.ok else 1
+
+
+def load_warehouse() -> int:
+    """Replace the Azure SQL warehouse tables with today's processed data. Needs the `azure` extras."""
+    from pipeline import warehouse
+
+    tables = warehouse.warehouse_tables(PROCESSED, COMPANIES)
+    try:
+        conn = warehouse.connect()
+        counts = warehouse.load(tables, conn, git_sha=os.environ.get("GITHUB_SHA"))
+    except Exception as err:
+        log_run({"command": "load-warehouse", "ok": False, "reason": f"{type(err).__name__}: {err}"[:500]})
+        return 1
+    log_run({"command": "load-warehouse", "ok": True, **counts})
+    return 0
 
 
 def process_postings(data_root: Path) -> int:
@@ -220,6 +237,7 @@ def main(argv: list[str] | None = None) -> int:
             "agreement",
             "reference-recall",
             "sync-companies",
+            "load-warehouse",
         ],
     )
     parser.add_argument("--data-root", type=Path, default=ROOT / "data-branch", help="checkout of the data branch")
@@ -237,6 +255,8 @@ def main(argv: list[str] | None = None) -> int:
         return process_postings(args.data_root)
     if args.command == "fetch-programs":
         return fetch_programs(args.data_root, day)
+    if args.command == "load-warehouse":
+        return load_warehouse()
     if args.command == "sync-companies":
         return sync_companies(args.url)
     if args.command == "build-site-data":

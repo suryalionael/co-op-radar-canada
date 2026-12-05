@@ -18,6 +18,10 @@ dev = [
     "mypy>=1.11",
     "types-PyYAML",
 ]
+azure = [  # the warehouse loader (pipeline/warehouse.py); the site never needs these
+    "pyodbc>=5.1",
+    "azure-identity>=1.17",
+]
 
 [tool.ruff]
 line-length = 120
