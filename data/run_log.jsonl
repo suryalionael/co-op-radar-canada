@@ -138,3 +138,53 @@
 {"command": "process-postings", "open_canadian_student": 127, "postings": 12543, "with_stated_duration": 29}
 {"changes": 6, "command": "process-programs", "pages": 30}
 {"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 29, "employer_boards_tracked": 171, "employers_with_postings": 38, "open_student_postings": 127, "programs_watched": 30}
+{"boards": 171, "boards_failed": 0, "command": "fetch-postings", "day": "2026-11-25", "failed": [], "new_description_gz_bytes": 743623, "postings_gz_bytes": 1399165, "postings_kept": 8480}
+{"command": "fetch-programs", "day": "2026-11-25", "failed": ["nrcan_students: HTTP 202", "bcps_coop: RemoteProtocolError: Server disconnected without sending a response.", "bcps_students: RemoteProtocolError: Server disconnected without sending a response."], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 125, "postings": 12675, "with_stated_duration": 29}
+{"changes": 7, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 29, "employer_boards_tracked": 171, "employers_with_postings": 38, "open_student_postings": 125, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-11-26", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 708784, "postings_gz_bytes": 1411232, "postings_kept": 8485}
+{"command": "fetch-programs", "day": "2026-11-26", "failed": ["nrcan_students: HTTP 202"], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 122, "postings": 12779, "with_stated_duration": 28}
+{"changes": 8, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 37, "open_student_postings": 122, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-11-27", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 417950, "postings_gz_bytes": 1408781, "postings_kept": 8480}
+{"command": "fetch-programs", "day": "2026-11-27", "failed": ["nrcan_students: HTTP 202"], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 121, "postings": 12841, "with_stated_duration": 28}
+{"changes": 8, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 121, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-11-28", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 140550, "postings_gz_bytes": 1409430, "postings_kept": 8477}
+{"command": "fetch-programs", "day": "2026-11-28", "failed": ["nrcan_students: HTTP 202", "bcps_coop: RemoteProtocolError: Server disconnected without sending a response.", "bcps_students: RemoteProtocolError: Server disconnected without sending a response."], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 121, "postings": 12854, "with_stated_duration": 28}
+{"changes": 10, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 121, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-11-29", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 8400, "postings_gz_bytes": 1410822, "postings_kept": 8488}
+{"command": "fetch-programs", "day": "2026-11-29", "failed": ["nrcan_students: HTTP 202"], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 121, "postings": 12857, "with_stated_duration": 28}
+{"changes": 10, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 121, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-11-30", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 597750, "postings_gz_bytes": 1394788, "postings_kept": 8411}
+{"command": "fetch-programs", "day": "2026-11-30", "failed": ["nrcan_students: HTTP 202"], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 122, "postings": 12985, "with_stated_duration": 28}
+{"changes": 10, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 8, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 122, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-12-02", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 1379014, "postings_gz_bytes": 1381518, "postings_kept": 8347}
+{"command": "fetch-programs", "day": "2026-12-02", "failed": [], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 119, "postings": 13178, "with_stated_duration": 28}
+{"changes": 10, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 7, "duration_stated": 28, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 119, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-12-03", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 1337017, "postings_gz_bytes": 1386401, "postings_kept": 8406}
+{"command": "fetch-programs", "day": "2026-12-03", "failed": [], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 115, "postings": 13433, "with_stated_duration": 26}
+{"changes": 11, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 5, "duration_stated": 26, "employer_boards_tracked": 171, "employers_with_postings": 36, "open_student_postings": 115, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-12-04", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 2339194, "postings_gz_bytes": 1374628, "postings_kept": 8363}
+{"command": "fetch-programs", "day": "2026-12-04", "failed": [], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 112, "postings": 13702, "with_stated_duration": 25}
+{"changes": 11, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 5, "duration_stated": 25, "employer_boards_tracked": 171, "employers_with_postings": 35, "open_student_postings": 112, "programs_watched": 30}
+{"boards": 171, "boards_failed": 1, "command": "fetch-postings", "day": "2026-12-05", "failed": ["greenhouse/aperaaiinc: HTTP 404"], "new_description_gz_bytes": 440207, "postings_gz_bytes": 1377268, "postings_kept": 8379}
+{"command": "fetch-programs", "day": "2026-12-05", "failed": ["bcps_students: ReadTimeout: The read operation timed out"], "pages": 30}
+{"command": "process-postings", "open_canadian_student": 106, "postings": 13792, "with_stated_duration": 23}
+{"changes": 13, "command": "process-programs", "pages": 30}
+{"command": "build-site-data", "companies": 198, "duration_from_dates": 5, "duration_stated": 23, "employer_boards_tracked": 171, "employers_with_postings": 34, "open_student_postings": 106, "programs_watched": 30}

@@ -206,7 +206,7 @@ def test_committed_companies_csv_covers_the_old_lists() -> None:
     rows = load_companies(root / "config" / "companies.csv")
     ids = [r["id"] for r in rows]
     assert len(ids) == len(set(ids))
-    assert len(load_employers(root / "config" / "companies.csv")) == 171
+    assert len(load_employers(root / "config" / "companies.csv")) >= 171  # the sheet only grows by hand
     programs = yaml.safe_load((root / "config" / "programs.yaml").read_text())["programs"]
     assert {p["employer_id"] for p in programs} <= set(ids)  # every program employer is a company
     assert all(r["show"] == "yes" for r in rows)
