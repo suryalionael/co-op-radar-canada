@@ -28,6 +28,7 @@ class Subscriber:
     confirm_sent_at: dt.datetime | None = None
     confirmed_at: dt.datetime | None = None
     last_sent_at: dt.datetime | None = None
+    sent_through: dt.date | None = None  # the newest first-seen day already emailed
 
     def with_(self, **changes: Any) -> Subscriber:
         return replace(self, **changes)
@@ -72,6 +73,7 @@ def to_entity(sub: Subscriber) -> dict[str, Any]:
         "confirm_sent_at": sub.confirm_sent_at,
         "confirmed_at": sub.confirmed_at,
         "last_sent_at": sub.last_sent_at,
+        "sent_through": sub.sent_through.isoformat() if sub.sent_through else None,
     }
 
 
@@ -88,6 +90,7 @@ def from_entity(entity: dict[str, Any]) -> Subscriber:
         confirm_sent_at=entity.get("confirm_sent_at"),
         confirmed_at=entity.get("confirmed_at"),
         last_sent_at=entity.get("last_sent_at"),
+        sent_through=dt.date.fromisoformat(entity["sent_through"]) if entity.get("sent_through") else None,
     )
 
 
