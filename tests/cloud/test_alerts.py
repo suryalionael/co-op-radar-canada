@@ -5,6 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 import pytest
+
 from cooprad.alerts import (
     MAX_PER_EMAIL,
     Filters,

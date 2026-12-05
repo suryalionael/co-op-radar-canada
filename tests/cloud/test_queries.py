@@ -22,3 +22,12 @@ def test_every_filter_is_a_parameter() -> None:
     for value in ("Summer 2027", "acme", "software"):
         assert value not in sql  # nothing pasted into the SQL text
     assert "REMOTE_CA" in sql and "first_seen > ?" in sql
+
+
+def test_json_safe_values() -> None:
+    import decimal
+
+    from cooprad.db import json_safe
+
+    assert json_safe(dt.date(2026, 12, 1)) == "2026-12-01"
+    assert json_safe(decimal.Decimal("4.0")) == 4.0 and json_safe("x") == "x"
