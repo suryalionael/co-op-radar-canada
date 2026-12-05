@@ -123,6 +123,7 @@ poka,Poka,software,yes,,,greenhouse,poka,QC,,,,verified 2026-10-28; HQ CA
 policyme,PolicyMe,insurtech,yes,,,lever,policyme,ON,,,,verified 2026-10-28; HQ CA
 procurify,Procurify,software,yes,,,ashby,procurify,BC,,,,verified 2026-10-28; HQ CA
 promise_robotics,Promise Robotics,hardware,yes,,,lever,promiserobotics,AB,,,,verified 2026-10-30; HQ CA; source: coop-watcher
+questrade,Questrade,fintech,yes,,,greenhouse,questrade,ON,,,,verified 2026-11-30; HQ CA
 quora,Quora,media,yes,,,ashby,quora,,,,,verified 2026-10-30; HQ US
 ramp,Ramp,fintech,yes,,,ashby,ramp,,,,,verified 2026-10-28; HQ US
 reddit,Reddit,media,yes,,,greenhouse,reddit,,,,,verified 2026-10-30; HQ US
@@ -171,29 +172,48 @@ yotta_labs,Yotta Labs,ml_ai,yes,,,ashby,yotta,,,,,verified 2026-10-30; source: r
 zip,Zip,software,yes,,,ashby,zip,,,,,verified 2026-10-30; HQ US; source: reference-list
 zscaler,Zscaler,security,yes,,,greenhouse,zscaler,,,,,verified 2026-10-30; HQ US
 alberta_public_service,Alberta Public Service,,yes,,https://www.alberta.ca/summer-student-opportunities,,,,,,,
+atb_financial,ATB Financial,,yes,,https://www.atb.com/company/careers/atb-101/,,,,,,,
 bank_of_canada,Bank of Canada,,yes,,https://www.bankofcanada.ca/careers/students/,,,,,,,
+barclays,Barclays,,yes,,https://search.jobs.barclays/early-careers,,,,,,,
 bc_hydro,BC Hydro,,yes,,https://www.bchydro.com/toolbar/careers/apprenticeships-training/cooperative.html,,,,,,,
 bc_public_service,BC Public Service,,yes,,https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers/internship-co-op-opportunities/co-op,,,,,,,
 bmo,BMO,,yes,,https://jobs.bmo.com/ca/en/campus,,,,,,,
+brookfield,Brookfield,,yes,,https://www.brookfield.com/careers/student-programs,,,,,,,
 canada_life,Canada Life,,yes,,https://www.careers.canadalife.com/students-new-graduates.html,,,,,,,
+cdpq,CDPQ (La Caisse),,yes,,https://www.lacaisse.com/en/careers/internship,,,,,,,
 cibc,CIBC,,yes,,https://www.cibc.com/en/about-cibc/careers/students-and-graduates/internships-and-co-op-students.html,,,,,,,
 cra,Canada Revenue Agency,,yes,,https://www.canada.ca/en/revenue-agency/corporate/careers-cra/browse-job-types/student-graduate-hiring.html,,,,,,,
 deloitte_canada,Deloitte Canada,,yes,,https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html,,,,,,,
+desjardins,Desjardins,,yes,,https://www.desjardins.com/en/careers/student-jobs-internships.html,,,,,,,
 edc,Export Development Canada,,yes,,https://www.edc.ca/en/about-us/careers/students.html,,,,,,,
 evr,Elk Valley Resources,,yes,,https://jobs.evr.com/students,,,,,,,
 ey_canada,EY Canada,,yes,,https://www.ey.com/en_ca/careers/student-programs,,,,,,,
+fintrac,FINTRAC,,yes,,https://fintrac-canafe.canada.ca/emplo/students-etudiants-eng,,,,,,,
 government_of_canada,Government of Canada,,yes,,https://www.canada.ca/en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html,,,,,,,
 health_canada,Health Canada,,yes,,https://www.canada.ca/en/health-canada/campaigns/jobs-health-canada-public-health-agency-canada/student-graduate-employment-programs.html,,,,,,,
 hydro_one,Hydro One,,yes,,https://jobs.hydroone.com/go/Student-Jobs/826900/,,,,,,,
+ibm,IBM,,yes,,https://www.ibm.com/careers/internships,,,,,,,
+intact,Intact Financial,,yes,,https://careers.intactfc.com/internship-co-ops,,,,,,,
 interac,Interac,,yes,,https://www.interac.ca/en/company/careers/student-life-at-interac/,,,,,,,
 justice_canada,Justice Canada,,yes,,https://justice.gc.ca/eng/abt-apd/recru/coop.html,,,,,,,
 kpmg_canada,KPMG Canada,,yes,,https://kpmg.com/ca/en/careers/students.html,,,,,,,
 manitoba_hydro,Manitoba Hydro,,yes,,https://www.hydro.mb.ca/careers/streams/students/,,,,,,,
-nrcan,Natural Resources Canada,,yes,,https://natural-resources.canada.ca/corporate/careers/programs-post-secondary-students-youth,,,,,,,
+mastercard,Mastercard,,yes,,https://careers.mastercard.com/us/en/early-careers/internships,,,,,,,
+moneris,Moneris,,yes,,https://www.moneris.com/en/careers/students,,,,,,,
+moodys,Moody's,,yes,,https://careers.moodys.com/en/early-careers,,,,,,,
+national_bank,National Bank,,yes,,https://emplois.bnc.ca/en_CA/careers/studentsandintership,,,,,,,
 omers,OMERS,,yes,,https://www.omers.com/students-and-new-grads,,,,,,,
 ontario_public_service,Ontario Public Service,,yes,,https://www.ontario.ca/page/careers-summer-employment-opportunities,,,,,,,
+ontario_securities_commission,Ontario Securities Commission,,yes,,https://www.osc.ca/en/about-us/careers-osc/student-employment-opportunities,,,,,,,
+osfi,OSFI,,yes,,https://www.osfi-bsif.gc.ca/en/careers/explore-career-opportunities-osfi,,,,,,,
+otpp,Ontario Teachers' Pension Plan,,yes,,https://www.otpp.com/en-ca/careers/early-talent/interns/,,,,,,,
+psp_investments,PSP Investments,,yes,,https://www.investpsp.com/en/work/,,,,,,,
 pwc_canada,PwC Canada,,yes,,https://www.pwc.com/ca/en/careers/campus.html,,,,,,,
 quebec_public_service,Québec Public Service,,yes,,https://www.quebec.ca/gouvernement/travailler-gouvernement/emplois-fonction-publique/emplois-etudiants-stages,,,,,,,
 rbc,RBC,,yes,,https://jobs.rbc.com/ca/en/students-graduates,,,,,,,
 scotiabank,Scotiabank,,yes,,https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html,,,,,,,
+statcan,Statistics Canada,,yes,,https://www.statcan.gc.ca/en/job-opportunities,,,,,,,
+tangerine,Tangerine,,yes,,https://www.tangerine.ca/en/careers,,,,,,,
+tmx_group,TMX Group,,yes,,https://www.tmx.com/en/careers/campus-recruitment,,,,,,,
 ttc,TTC,,yes,,https://pw.ttc.ca/Jobs/Featured-jobs/Summer-Student-Opportunities,,,,,,,
+visa,Visa,,yes,,https://corporate.visa.com/en/careers/early-careers.html,,,,,,,

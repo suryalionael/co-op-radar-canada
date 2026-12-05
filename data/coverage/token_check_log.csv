@@ -58,3 +58,5 @@ lever,fullscript,Fullscript,coop-watcher,,,,,already configured,already in confi
 lever,kabam,Kabam,coop-watcher,,,,,already configured,already in config/employers.yaml before this check; not re-checked
 lever,pointclickcare,PointClickCare,coop-watcher,,,,,already configured,already in config/employers.yaml before this check; not re-checked
 lever,waveapps,Wave,coop-watcher,,,,,already configured,already in config/employers.yaml before this check; not re-checked
+greenhouse,questrade,Questrade,ei-list,yes,Questrade ,68,63,keep,63 job(s) in Canada
+ashby,koho,KOHO,ei-list,yes,,9,0,drop,"no job located in Canada or remote-Canada (all 9 say ""KOHO (CAN)"", which the checker does not read as Canada)"

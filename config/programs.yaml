@@ -39,11 +39,27 @@ programs:
     name: "Health Canada and PHAC student and graduate programs"
     url: https://www.canada.ca/en/health-canada/campaigns/jobs-health-canada-public-health-agency-canada/student-graduate-employment-programs.html
     verified: 2026-10-30
-  - id: nrcan_students
-    employer_id: nrcan
-    name: "Natural Resources Canada programs for post-secondary students"
-    url: https://natural-resources.canada.ca/corporate/careers/programs-post-secondary-students-youth
-    verified: 2026-10-30
+  # Replaces nrcan_students (removed 2026-11-30): since 2026-11-24 every request to
+  # natural-resources.canada.ca, robots.txt included, gets an AWS WAF browser
+  # challenge (HTTP 202, empty body), which the pipeline does not try to pass.
+  # The student programs are one section of StatCan's general job-opportunities
+  # page, so a change elsewhere on that page also shows up as a change here.
+  - id: statcan_students
+    employer_id: statcan
+    name: "Statistics Canada jobs for students (co-op/internship, FSWEP, RAP)"
+    url: https://www.statcan.gc.ca/en/job-opportunities
+    verified: 2026-11-30
+  # Students are one section of OSFI's general careers page.
+  - id: osfi_students
+    employer_id: osfi
+    name: "OSFI careers: students (FSWEP and co-op)"
+    url: https://www.osfi-bsif.gc.ca/en/careers/explore-career-opportunities-osfi
+    verified: 2026-11-30
+  - id: fintrac_students
+    employer_id: fintrac
+    name: "FINTRAC opportunities for students"
+    url: https://fintrac-canafe.canada.ca/emplo/students-etudiants-eng
+    verified: 2026-11-30
   - id: justice_coop
     employer_id: justice_canada
     name: "Department of Justice Canada co-op/internship program"
@@ -66,6 +82,13 @@ programs:
     name: "Ontario Public Service Summer Employment Opportunities"
     url: https://www.ontario.ca/page/careers-summer-employment-opportunities
     verified: 2026-10-30
+  - id: osc_students
+    employer_id: ontario_securities_commission
+    name: "Ontario Securities Commission student employment"
+    url: https://www.osc.ca/en/about-us/careers-osc/student-employment-opportunities
+    verified: 2026-11-30
+  # The two BC pages are right, but www2.gov.bc.ca drops about one request in four
+  # from GitHub runners ("Server disconnected"); fetch_program retries once.
   - id: bcps_coop
     employer_id: bc_public_service
     name: "BC Public Service Co-op Employment Program"
@@ -129,6 +152,69 @@ programs:
     url: https://www.interac.ca/en/company/careers/student-life-at-interac/
     verified: 2026-10-30
 
+  - id: rbc_borealis_coops
+    employer_id: rbc
+    name: "RBC Borealis technical co-ops"
+    url: https://rbcborealis.com/technical-co-ops/
+    verified: 2026-11-30
+  - id: national_bank_students
+    employer_id: national_bank
+    name: "National Bank students and internships"
+    url: https://emplois.bnc.ca/en_CA/careers/studentsandintership
+    verified: 2026-11-30
+  - id: desjardins_students
+    employer_id: desjardins
+    name: "Desjardins student jobs and internships"
+    url: https://www.desjardins.com/en/careers/student-jobs-internships.html
+    verified: 2026-11-30
+  # The Velocity intern and co-op program is one section of Tangerine's careers page.
+  - id: tangerine_careers
+    employer_id: tangerine
+    name: "Tangerine careers (Velocity student program)"
+    url: https://www.tangerine.ca/en/careers
+    verified: 2026-11-30
+  - id: atb_101
+    employer_id: atb_financial
+    name: "ATB 101 summer student program"
+    url: https://www.atb.com/company/careers/atb-101/
+    verified: 2026-11-30
+  - id: otpp_interns
+    employer_id: otpp
+    name: "Ontario Teachers' Pension Plan interns"
+    url: https://www.otpp.com/en-ca/careers/early-talent/interns/
+    verified: 2026-11-30
+  - id: cdpq_internships
+    employer_id: cdpq
+    name: "CDPQ (La Caisse) internship program"
+    url: https://www.lacaisse.com/en/careers/internship
+    verified: 2026-11-30
+  # The internship program is one section of PSP's general careers page.
+  - id: psp_internships
+    employer_id: psp_investments
+    name: "PSP Investments careers (student internship program)"
+    url: https://www.investpsp.com/en/work/
+    verified: 2026-11-30
+  - id: intact_coop
+    employer_id: intact
+    name: "Intact internships and co-ops"
+    url: https://careers.intactfc.com/internship-co-ops
+    verified: 2026-11-30
+  - id: brookfield_students
+    employer_id: brookfield
+    name: "Brookfield student programs"
+    url: https://www.brookfield.com/careers/student-programs
+    verified: 2026-11-30
+  - id: moneris_students
+    employer_id: moneris
+    name: "Moneris students"
+    url: https://www.moneris.com/en/careers/students
+    verified: 2026-11-30
+  - id: tmx_campus
+    employer_id: tmx_group
+    name: "TMX Group campus recruitment"
+    url: https://www.tmx.com/en/careers/campus-recruitment
+    verified: 2026-11-30
+
   # Utilities and resources
   - id: hydro_one_students
     employer_id: hydro_one
@@ -173,6 +259,34 @@ programs:
     url: https://kpmg.com/ca/en/careers/students.html
     verified: 2026-10-30
 
+  # Global companies that hire students in Canada. These are global student pages,
+  # not Canada-only ones, so a change may be about another country.
+  - id: mastercard_internships
+    employer_id: mastercard
+    name: "Mastercard internship program (global)"
+    url: https://careers.mastercard.com/us/en/early-careers/internships
+    verified: 2026-11-30
+  - id: visa_early_careers
+    employer_id: visa
+    name: "Visa students and early careers (global)"
+    url: https://corporate.visa.com/en/careers/early-careers.html
+    verified: 2026-11-30
+  - id: ibm_internships
+    employer_id: ibm
+    name: "IBM internships (global)"
+    url: https://www.ibm.com/careers/internships
+    verified: 2026-11-30
+  - id: barclays_early_careers
+    employer_id: barclays
+    name: "Barclays early careers (global)"
+    url: https://search.jobs.barclays/early-careers
+    verified: 2026-11-30
+  - id: moodys_early_careers
+    employer_id: moodys
+    name: "Moody's early careers (global)"
+    url: https://careers.moodys.com/en/early-careers
+    verified: 2026-11-30
+
 # Not watchable on 2026-10-30. Each has a real student page, but the pipeline
 # cannot read it. Re-check before adding any of these back.
 #
@@ -182,10 +296,23 @@ programs:
 #   OPG:             opg.com/careers/students/ (Cloudflare challenge, 403)
 #   Sun Life:        sunlife.ca/en/careers/student-and-new-graduate-programs/co-op-and-summer-internship-opportunities/ (403)
 #   Manulife:        careers.manulife.com (403)
-#   Intact:          intact.ca/en/careers (human-verification page)
+#   Intact:          intact.ca/en/careers (human-verification page); added 2026-11-30 from careers.intactfc.com instead
 #   CPP Investments: cppinvestments.com/careers (202 bot challenge, empty body)
-#   OSFI:            osfi-bsif.gc.ca careers (403)
+#   OSFI:            osfi-bsif.gc.ca careers (403); readable again and added 2026-11-30
 #   TELUS, City of Vancouver: Cloudflare challenge (403)
 #
-# Removed: BCI (no student page found; /careers/students/ redirects to an image)
+# Removed: BCI (no student page found on 2026-10-30; /careers/students/ redirects to an image)
 # and City of Toronto (no student-jobs page; only the general jobs portal).
+
+# Checked on 2026-11-30 and not added (from Ei Htoo's finance target list):
+#
+#   TD, BDC:           still load their text by JavaScript (57 and 12 characters reach the fetcher)
+#   HOOPP:             hoopp.com/about-hoopp/hoopp-careers/students-and-new-graduates (JavaScript; 26 characters)
+#   BCI:               bci.ca/people/students-interns/overview/ (JavaScript; 56 characters)
+#   CPP Investments, Morningstar: 202 bot challenge, empty body
+#   Manulife, Sun Life, TransUnion, S&P Global: 403 to non-browser clients
+#   Vancity:           vancity.com careers (429)
+#   Laurentian Bank:   laurentianbank.ca/en/about-us/careers (malformed response header)
+#   Equifax, Marsh:    no student page found; careers sites redirect to general job search
+#   CI Financial, Meridian, Payments Canada, CDIC: careers pages have no student section
+#   Simplii:           no careers site of its own (hires through CIBC, already watched)
