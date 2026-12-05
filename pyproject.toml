@@ -33,11 +33,12 @@ select = ["E", "F", "W", "I", "B", "UP", "SIM"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
-files = ["pipeline", "scripts", "tests"]
+files = ["pipeline", "scripts", "tests", "cloud/functions"]
+mypy_path = "cloud/functions"
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["coverage_spike", "reference_list_coverage", "check_board_tokens", "pyarrow", "pyarrow.*", "duckdb"]
+module = ["coverage_spike", "reference_list_coverage", "check_board_tokens", "pyarrow", "pyarrow.*", "duckdb", "azure.*", "pyodbc"]
 ignore_missing_imports = true
 
 [tool.setuptools.packages.find]
@@ -45,3 +46,4 @@ include = ["pipeline*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["cloud/functions"]

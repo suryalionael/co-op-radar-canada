@@ -157,8 +157,8 @@ def load(tables: dict[str, list[Row]], conn: Connection, git_sha: str | None = N
 
 def connect() -> Any:  # pragma: no cover - needs Azure
     """A pyodbc connection to the warehouse, signed in with a Microsoft Entra access token."""
-    import pyodbc  # type: ignore[import-not-found]
-    from azure.identity import DefaultAzureCredential  # type: ignore[import-not-found]
+    import pyodbc
+    from azure.identity import DefaultAzureCredential
 
     server, database = os.environ["AZURE_SQL_SERVER"], os.environ["AZURE_SQL_DATABASE"]
     token = DefaultAzureCredential().get_token("https://database.windows.net/.default").token.encode("utf-16-le")
