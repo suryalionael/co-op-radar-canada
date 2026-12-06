@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Co-op Radar Canada//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Co-op Radar: student program openings
+X-WR-TIMEZONE:America/Toronto
+END:VCALENDAR
