@@ -26,6 +26,7 @@ from typing import Any
 
 import duckdb
 
+from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
 from pipeline.hiring_window import badge, hiring_window, researched_window
 from pipeline.sanitize import sanitize_description
@@ -37,6 +38,7 @@ SITE_DATA = ROOT / "site" / "public" / "data"
 COMPANIES = ROOT / "config" / "companies.csv"
 DESCRIPTIONS = ROOT / "site" / "content" / "descriptions"
 RUN_LOG = ROOT / "data" / "run_log.jsonl"
+SITE_URL = "https://co-op-radar-canada.vercel.app"
 
 POSTING_FIELDS = [
     "id",
@@ -403,6 +405,15 @@ def build(
     for name, data in (("postings", postings), ("programs", programs), ("meta", meta), ("companies", companies)):
         text = json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
         (out_dir / f"{name}.json").write_text(text, encoding="utf-8")
+    calendar_dir = out_dir.parent / "calendar"
+    calendar_dir.mkdir(parents=True, exist_ok=True)
+    day = today or dt.date.today()
+    stamp = dt.date.fromisoformat(days["postings"]) if days["postings"] else day
+    for name, text in (
+        ("programs", programs_ics(programs["programs"], SITE_URL, stamp)),
+        ("hiring-windows", windows_ics(companies, SITE_URL, stamp, day)),
+    ):
+        (calendar_dir / f"{name}.ics").write_bytes(text.encode("utf-8"))
     return meta
 
 
