@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "./Icons";
+import { SaveButton } from "./SaveButton";
 import { ROW_COLUMNS } from "./TimetableHead";
 import {
   daysBetween,
@@ -7,8 +8,10 @@ import {
   durationNote,
   formatAge,
   formatDay,
+  formatPay,
   formatPlate,
   REMOTE_LABELS,
+  WORK_AUTH_LABELS,
   shortLocation,
 } from "@/lib/format";
 import type { Posting } from "@/lib/types";
@@ -25,6 +28,8 @@ export function JobRow({ posting: p, dataDate }: { posting: Posting; dataDate: s
   const hasLength = p.duration_options_months.length > 0;
   const title = displayTitle(p.title, p.terms);
   const place = p.location_raw ? shortLocation(p.location_raw) : "Location not stated";
+  const pay = formatPay(p);
+  const restricted = p.work_auth === "citizen_pr" || p.work_auth === "clearance" ? WORK_AUTH_LABELS[p.work_auth] : null;
 
   return (
     <li className="relative border-b border-border bg-surface transition-colors hover:bg-bg">
@@ -53,6 +58,17 @@ export function JobRow({ posting: p, dataDate }: { posting: Posting; dataDate: s
             {p.employer} · {place}
             {remote ? ` · ${remote}` : ""}
           </p>
+          {(pay || restricted) && (
+            <p className="mt-0.5 flex flex-wrap gap-x-3 text-sm">
+              {pay && (
+                <span className="figures font-bold">
+                  <span className="sr-only">Pay: </span>
+                  {pay}
+                </span>
+              )}
+              {restricted && <span className="font-bold text-warning">{restricted}</span>}
+            </p>
+          )}
         </div>
 
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 md:contents">
@@ -93,7 +109,8 @@ export function JobRow({ posting: p, dataDate }: { posting: Posting; dataDate: s
             </abbr>
           </p>
 
-          <div className="relative z-10 flex w-full items-center justify-end md:w-auto">
+          <div className="relative z-10 flex w-full items-center justify-end gap-1 md:w-auto">
+            <SaveButton posting={p} />
             {/^https?:\/\//i.test(p.url) && (
             <a
               href={p.url}

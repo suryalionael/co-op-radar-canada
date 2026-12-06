@@ -11,7 +11,41 @@ export interface Evidence {
   term_ambiguous?: string; // e.g. "Spring 2027": named in the posting but means different months at different schools
   duration?: string;
   duration_context?: string;
+  pay?: string; // the amounts as written, e.g. "$34-$36/hour CAD"
+  pay_context?: string;
+  work_auth?: string; // the sentence that says who may apply
+  vacancy?: string; // Ontario disclosure: is this an existing vacancy
+  ai_screening?: string; // Ontario disclosure: is AI used to screen applicants
 }
+
+export interface Count<K = string> {
+  key: K;
+  n: number;
+}
+
+/** stats.json: the season so far, from every Canadian student posting at a listed company. */
+export interface SeasonStats {
+  since: string | null;
+  postings: number;
+  open?: number;
+  weekly?: { week: string; n: number }[];
+  terms?: Count[];
+  lengths?: Count<number>[];
+  length_stated?: number;
+  provinces?: Count[];
+  tracks?: Count[];
+  pay_stated?: number;
+  pay_hourly_median?: number | null;
+  pay_hourly_n?: number;
+  pay_by_track?: { key: string; median: number; n: number }[];
+  work_auth?: Count<WorkAuth>[];
+  existing_vacancy?: Count<boolean>[];
+  ai_screening?: Count<boolean>[];
+  top_companies?: { key: string; name: string; n: number }[];
+}
+
+/** Who may apply, read from the posting. Absent when the posting doesn't say. */
+export type WorkAuth = "citizen_pr" | "clearance" | "no_sponsorship" | "export_control";
 
 export interface Posting {
   id: string;
@@ -38,6 +72,16 @@ export interface Posting {
   first_seen: string;
   last_seen: string;
   evidence: Evidence;
+  // Facts read from the posting text; null when it doesn't say. Absent in older data.
+  pay_min?: number | null;
+  pay_max?: number | null;
+  pay_period?: "hour" | "week" | "month" | "year" | null;
+  pay_currency?: "CAD" | null;
+  work_auth?: WorkAuth | null;
+  existing_vacancy?: boolean | null;
+  ai_screening?: boolean | null;
+  /** Earlier postings at the same company with the same title (without term, year, length). */
+  reposts?: { count: number; since: string } | null;
 }
 
 export interface ProgramStatus {
@@ -77,6 +121,8 @@ export interface Meta {
     employer_boards_tracked: number;
     programs_watched: number;
     companies?: number; // absent in older data
+    new_today?: number;
+    pay_stated?: number;
   };
 }
 
@@ -106,4 +152,6 @@ export interface Company {
   hiring_note: string; // shown with researched months
   hiring_source: string; // a https link or a short note on where the months came from
   badge: CompanyBadge;
+  /** Median days a closed student posting stayed up, from `closed` postings (3 or more). */
+  typical_open?: { days: number; closed: number } | null;
 }

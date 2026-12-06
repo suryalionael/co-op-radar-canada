@@ -1,4 +1,4 @@
-import type { Posting, RemoteMode } from "./types";
+import type { Posting, RemoteMode, WorkAuth } from "./types";
 
 export const PROVINCES: Record<string, string> = {
   ON: "Ontario",
@@ -164,3 +164,31 @@ export function formatMonthRuns(flags: number[]): string {
   }
   return runs.join(", ");
 }
+
+const PAY_UNIT: Record<string, string> = { hour: "/h", week: "/wk", month: "/mo", year: "/yr" };
+
+function money(n: number, period: string): string {
+  if (period === "year" && n >= 1000) return `$${Math.round(n / 1000)}k`;
+  if (Number.isInteger(n)) return `$${n.toLocaleString("en-CA")}`;
+  return `$${n.toFixed(2)}`;
+}
+
+/** "$34–36/h", "$6,000–7,500/mo", "$70k–85k/yr"; null when the posting states no pay. */
+export function formatPay(p: Pick<Posting, "pay_min" | "pay_max" | "pay_period">): string | null {
+  if (p.pay_min == null || p.pay_max == null || !p.pay_period) return null;
+  const low = money(p.pay_min, p.pay_period);
+  const high = money(p.pay_max, p.pay_period).replace(/^\$/, "");
+  return `${p.pay_min === p.pay_max ? low : `${low}–${high}`}${PAY_UNIT[p.pay_period] ?? ""}`;
+}
+
+/** Short labels for who may apply. Citizens-only and clearance roles are closed to most international students. */
+export const WORK_AUTH_LABELS: Record<WorkAuth, string> = {
+  citizen_pr: "Citizens or PR only",
+  clearance: "Security clearance needed",
+  no_sponsorship: "No visa sponsorship",
+  export_control: "Export rules may limit some citizenships",
+};
+
+/** True when the posting says only citizens (or cleared applicants) may apply. */
+export const closedToInternational = (p: Pick<Posting, "work_auth">): boolean =>
+  p.work_auth === "citizen_pr" || p.work_auth === "clearance";

@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EvidenceQuote } from "@/components/EvidenceQuote";
 import { ArrowLeft, ArrowUpRight } from "@/components/Icons";
-import { getDescription, getPosting, getPostings } from "@/lib/data";
-import { durationNote, formatDay, formatPlate, REMOTE_LABELS, SOURCES } from "@/lib/format";
+import { SaveButton } from "@/components/SaveButton";
+import { getCompany, getDescription, getPosting, getPostings } from "@/lib/data";
+import { durationNote, formatDay, formatPay, formatPlate, REMOTE_LABELS, SOURCES, WORK_AUTH_LABELS } from "@/lib/format";
 import type { Posting } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -42,6 +43,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
   if (!p) notFound();
   // Sanitised by pipeline/sanitize.py when it was written; see site/lib/data.ts.
   const description = getDescription(p.id);
+  const company = getCompany(p.employer_id);
   const remote = REMOTE_LABELS[p.remote];
   const ambiguous = !p.terms.length && p.term_status === "ambiguous" ? p.evidence.term_ambiguous : undefined;
   const hasLength = p.duration_options_months.length > 0;
@@ -54,6 +56,9 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
       ? p.evidence.term_dates
       : undefined;
   const chip = "border-[1.5px] border-border bg-surface px-2.5 py-1 text-sm font-bold";
+  const pay = formatPay(p);
+  const restricted = p.work_auth === "citizen_pr" || p.work_auth === "clearance";
+  const quote = (text?: string) => (text && text.length > 320 ? `${text.slice(0, 317).trimEnd()}…` : text);
 
   return (
     <article className="mx-auto max-w-[46rem]">
@@ -97,10 +102,17 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
         >
           {hasLength ? formatPlate(p.duration_options_months, p.duration_is_range) : "length not stated"}
         </li>
+        {pay && <li className={`${chip} figures`}>{pay}</li>}
+        {restricted && p.work_auth && (
+          <li className="border-[1.5px] border-warning bg-surface px-2.5 py-1 text-sm font-bold text-warning">
+            {WORK_AUTH_LABELS[p.work_auth]}
+          </li>
+        )}
       </ul>
 
-      <div className="mt-6">
+      <div className="mt-6 flex flex-wrap gap-3">
         <ApplyButton p={p} where="top" />
+        <SaveButton posting={p} size="page" />
       </div>
 
       <section aria-labelledby="facts" className="mt-8 border-[1.5px] border-fg bg-surface p-5">
@@ -108,7 +120,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
           What the posting says
         </h2>
         <p className="mt-1 text-sm text-muted">
-          We read the term and length from the posting itself. If it doesn&rsquo;t say, we don&rsquo;t guess.
+          We read these from the posting itself. If it doesn&rsquo;t say, we don&rsquo;t guess.
         </p>
         <dl className="mt-4 space-y-4">
           <div>
@@ -120,7 +132,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
             {ambiguous && (
               <p className="mt-1 text-sm text-warning">
                 The posting says &ldquo;{ambiguous.split(" | ")[0]}&rdquo;, which means different months at different
-                schools. Check the dates with the employer.
+                schools (May to August at Waterloo, January to April at SFU). Check the dates with the employer.
               </p>
             )}
             {p.flag_term_in_past && (
@@ -144,6 +156,48 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
             {durationContext && <EvidenceQuote context={durationContext} span={durationSpan} />}
             {datesContext && <EvidenceQuote context={datesContext} span={datesContext} />}
           </div>
+          <div>
+            <dt className="plate-type text-xs text-muted">Pay</dt>
+            <dd className="mt-1 font-bold">
+              {pay ? (
+                <>
+                  <span className="figures">{pay}</span>
+                  {p.pay_currency === "CAD" && <span className="text-sm font-normal text-muted"> · Canadian dollars</span>}
+                </>
+              ) : (
+                <span className="font-normal italic text-muted">not stated</span>
+              )}
+            </dd>
+            {pay && p.evidence.pay_context && <EvidenceQuote context={p.evidence.pay_context} span={p.evidence.pay} />}
+          </div>
+          <div>
+            <dt className="plate-type text-xs text-muted">Who can apply</dt>
+            <dd className={`mt-1 font-bold ${restricted ? "text-warning" : ""}`}>
+              {p.work_auth ? WORK_AUTH_LABELS[p.work_auth] : <span className="font-normal italic text-muted">no restriction stated</span>}
+            </dd>
+            {p.work_auth && p.evidence.work_auth && <EvidenceQuote context={quote(p.evidence.work_auth)!} />}
+            {p.work_auth === "no_sponsorship" && (
+              <p className="mt-1 max-w-[58ch] text-sm text-muted">
+                Co-op students usually work on a co-op work permit, which doesn&rsquo;t need employer sponsorship.
+                Check with your co-op office.
+              </p>
+            )}
+          </div>
+          {(p.existing_vacancy != null || p.ai_screening != null) && (
+            <div>
+              <dt className="plate-type text-xs text-muted">Hiring disclosures</dt>
+              <dd className="mt-1 space-y-1 font-bold">
+                {p.existing_vacancy != null && (
+                  <p>{p.existing_vacancy ? "For a job that exists now" : "Not for a job that exists now"}</p>
+                )}
+                {p.ai_screening != null && (
+                  <p>{p.ai_screening ? "AI may screen applications" : "AI isn’t used to screen applications"}</p>
+                )}
+              </dd>
+              {p.evidence.vacancy && <EvidenceQuote context={quote(p.evidence.vacancy)!} />}
+              {p.evidence.ai_screening && <EvidenceQuote context={quote(p.evidence.ai_screening)!} />}
+            </div>
+          )}
         </dl>
       </section>
 
@@ -163,6 +217,35 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
       <div className="mt-10">
         <ApplyButton p={p} where="bottom" />
       </div>
+
+      {(p.reposts || company?.typical_open) && (
+        <section aria-labelledby="history" className="mt-8 border-t border-border pt-4">
+          <h2 id="history" className="text-lg font-black">
+            Posting history
+          </h2>
+          <ul className="mt-2 max-w-[58ch] list-disc space-y-1 pl-5 text-sm">
+            {p.reposts && (
+              <li>
+                {p.employer} has posted this role{" "}
+                <strong className="figures">
+                  {p.reposts.count} {p.reposts.count === 1 ? "time" : "times"}
+                </strong>{" "}
+                before, first on{" "}
+                <span className="figures">
+                  {formatDay(p.reposts.since)}, {p.reposts.since.slice(0, 4)}
+                </span>
+                .
+              </li>
+            )}
+            {company?.typical_open && (
+              <li>
+                Their student postings usually stay up for about{" "}
+                <strong className="figures">{company.typical_open.days} days</strong>.
+              </li>
+            )}
+          </ul>
+        </section>
+      )}
 
       <p className="mt-8 max-w-[52ch] border-t border-border pt-4 text-sm text-muted">
         Posting text from {p.employer}&rsquo;s {SOURCES[p.source] ?? p.source} job board, first seen {formatDay(p.first_seen)}.

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Co-op Radar Canada//Calendar feed//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Co-op Radar: company hiring seasons
+X-WR-TIMEZONE:America/Toronto
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+UID:window-brave@co-op-radar-canada
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Brave usually hires students (Nov)
+URL:https://co-op-radar-canada.vercel.app/companies/brave/
+DESCRIPTION:Built from 3 postings\, 2026.\nOpen roles and the hiring calend
+ ar: https://co-op-radar-canada.vercel.app/companies/brave/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+UID:window-kabam@co-op-radar-canada
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Kabam usually hires students (Nov)
+URL:https://co-op-radar-canada.vercel.app/companies/kabam/
+DESCRIPTION:Built from 7 postings\, 2026.\nOpen roles and the hiring calend
+ ar: https://co-op-radar-canada.vercel.app/companies/kabam/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+UID:window-kensington_tours@co-op-radar-canada
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Kensington Tours usually hires students (Nov)
+URL:https://co-op-radar-canada.vercel.app/companies/kensington_tours/
+DESCRIPTION:Built from 4 postings\, 2026.\nOpen roles and the hiring calend
+ ar: https://co-op-radar-canada.vercel.app/companies/kensington_tours/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261206T000000Z
+UID:window-stripe@co-op-radar-canada
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Stripe usually hires students (Oct)
+URL:https://co-op-radar-canada.vercel.app/companies/stripe/
+DESCRIPTION:Built from 3 postings\, 2026.\nOpen roles and the hiring calend
+ ar: https://co-op-radar-canada.vercel.app/companies/stripe/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+END:VCALENDAR

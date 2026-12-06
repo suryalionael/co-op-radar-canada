@@ -82,20 +82,25 @@ Lio's running list of ideas, kept here for reference. "Building" means work has 
 
 | Idea | Status | Notes |
 |---|---|---|
-| Jobs-first board, like Speedrun's internship page | Building | Search, filter shortcuts, dense rows. Design: `docs/superpowers/specs/2026-11-23-board-redesign-design.md` |
+| Jobs-first board, like Speedrun's internship page | Live | Search, filter shortcuts, dense rows. Design: `docs/superpowers/specs/2026-11-23-board-redesign-design.md` |
 | Companies section | Live | Every tracked company, with open roles and status, edited in a Google Sheet. Expand with the negarprh list once the owner's permission is in writing |
 | Hiring window per company | Live | Researched months from the sheet, or the months postings usually appear (needs history to be reliable) |
 | Job detail pages | Live | Full description, verified term and length, and an Apply button to the employer |
 | Program watch | Live | Daily checks of big employers' student pages (banks, governments) |
-| Recruiting calendar | Planned (v3) | When each big program opens, year over year |
-| Weekly digest, RSS and alerts | Planned (v2) | "Tell me when Shopify posts" |
+| Recruiting calendar | Live (feeds) | Calendar feeds of company hiring seasons and program openings; fills in as hiring months are researched |
+| Weekly digest, RSS and alerts | Live (alerts) | Email alerts through Azure; RSS still open |
 | Student-opportunity news | Planned (v2) | Metadata and links only, labelled as hints |
 | Posting submissions | Planned (v2) | Students add a posting the pipeline missed |
 | Employer pages | Planned (v2) | Partly covered by the company pages |
 | LinkedIn link-outs | Idea | Outbound search links only; nothing is fetched from LinkedIn |
 | Indonesian internships | Open question | A separate board, or out of scope? |
 | Cheaper AI help | Idea | Route simple Claude Code tasks to smaller models (subagents) |
-| Market view and season write-up | Planned (v3) | What the 2027 season looked like |
+| Market view and season write-up | Live (Season page) | Weekly postings, terms, lengths, pay by field, who can apply; the write-up comes at season end |
+| Pay, citizenship and disclosures | Live | Stated pay (Ontario and B.C. pay-transparency laws), citizens-only and clearance roles, Ontario vacancy and AI-screening disclosures, each with the posting's words |
+| Fits my school | Live | Work-term rules for 8 programs, cited; add more schools in `site/lib/schools.ts` |
+| Saved jobs and application tracker | Live | In the browser only, with CSV export |
+| Posting history | Live | Reposts and how long a company's postings usually stay up; fills in as history builds |
+| AI help for missed facts (Azure OpenAI) | Idea | Only for postings the rules miss, keeping only answers quoted word for word; needs a spending cap |
 
 ## Repository layout
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { alertsEnabled } from "@/lib/alerts";
 import { getMeta } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -45,10 +46,42 @@ export default function AboutPage() {
             guess from what an employer usually offers.
           </li>
           <li>
+            The same rules read the pay a posting states, whether it&rsquo;s open only to Canadian citizens, and
+            Ontario&rsquo;s required disclosures (is the job a real vacancy, and is AI used to screen applicants).
+            Each one shows the sentence it came from.
+          </li>
+          <li>
             Program watch checks {c.programs_watched} student-program pages daily and records the day each one
             changes.
           </li>
         </ol>
+      </section>
+
+      <section>
+        <h2 className="text-2xl font-semibold">Tools for your search</h2>
+        <ul className="mt-2 list-disc space-y-2 pl-6">
+          <li>
+            <strong>My school</strong> (under More filters) hides roles whose stated term or length doesn&rsquo;t fit
+            your program&rsquo;s usual work terms. Each school&rsquo;s rules link to its own page.
+          </li>
+          <li>
+            <strong>Saved</strong> keeps the roles you bookmark and where each application stands, in your browser
+            only. No account, and nothing is sent to us.
+          </li>
+          <li>
+            <strong>Calendar feeds</strong> on the Companies and Programs pages put hiring seasons and program
+            openings in Google, Apple or Outlook Calendar.
+          </li>
+          <li>
+            <strong>Season</strong> counts this year&rsquo;s postings by week, term, length, pay and province.
+          </li>
+          {alertsEnabled && (
+            <li>
+              <strong>Alerts</strong> email you new roles that match your filters, once a day at most. You confirm your
+              address first, and every email has a one-click unsubscribe.
+            </li>
+          )}
+        </ul>
       </section>
 
       <section className="rounded-md bg-surface p-6">

@@ -9,6 +9,7 @@ Every source the project reads, its terms, its status, and what is stored. A sou
 | Ashby posting API | Postings (v1) | `api.ashbyhq.com/posting-api/job-board/{board}`, public JSON | Approved | Same as Greenhouse |
 | Curated internship list ([negarprh/Canadian-Tech-Internships-2027](https://github.com/negarprh/Canadian-Tech-Internships-2027)) | Seeding employers, recall check, platform breakdown (not postings) | `raw.githubusercontent.com`, two README files; no license, so read-only at run time (ADR 0007) | Approved for seeding and evaluation only | Raw copies gitignored; only aggregate counts and our own token lists committed |
 | Student-program pages | Program watch (v1) | Public pages listed in `config/programs.yaml`; each URL verified by hand before it is watched | Approved | Main page text (boilerplate removed) daily on the `data` branch; a short excerpt of added lines on change |
+| School co-op pages (work-term rules) | The "My school" filter: allowed lengths and start months | Read by hand; each school's page is linked in `site/lib/schools.ts`. Nothing is fetched by code | Cited research, like the companies' hiring months | The rules themselves, typed into `site/lib/schools.ts` |
 | GitHub issue form | Submissions (v2) | Issues labelled `submission` | Planned | Submitted fields after review |
 | GDELT DOC 2.0 API | News (v2) | Public API | Approved | Headline, outlet, date, URL, query, matched terms only |
 | BetaKit RSS | News (v2) | Site RSS feed | Approved | Same as GDELT |

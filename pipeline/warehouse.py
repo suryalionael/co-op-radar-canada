@@ -41,6 +41,7 @@ TABLE_COLUMNS: dict[str, list[str]] = {
         "remote", "term", "terms", "term_status", "term_start", "term_end", "duration_months",
         "duration_min_months", "duration_max_months", "duration_is_range", "duration_status", "track",
         "is_student_role", "role_type", "status", "first_seen", "last_seen", "posted_on", "deadline",
+        "pay_min", "pay_max", "pay_period", "pay_currency", "work_auth", "existing_vacancy", "ai_screening",
     ],
     "program_pages": [
         "program_id", "employer_id", "name", "url", "last_checked", "last_fetch_ok", "last_changed", "expected_open",

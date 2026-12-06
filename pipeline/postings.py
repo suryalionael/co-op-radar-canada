@@ -157,6 +157,13 @@ def postings_table(postings: list[Posting]) -> pa.Table:
             ("team", pa.string()),
             ("workplace_type_raw", pa.string()),
             ("posted_on", pa.date32()),
+            ("pay_min", pa.float64()),
+            ("pay_max", pa.float64()),
+            ("pay_period", pa.string()),
+            ("pay_currency", pa.string()),
+            ("work_auth", pa.string()),
+            ("existing_vacancy", pa.bool_()),
+            ("ai_screening", pa.bool_()),
         ]
     )
     return pa.Table.from_pylist(rows, schema=schema)

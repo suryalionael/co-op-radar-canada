@@ -356,3 +356,125 @@ def test_researched_months_win_and_are_labelled(tmp_path: Path) -> None:
     build(processed, out, companies, tmp_path / "none.jsonl", today=dt.date(2026, 10, 15))
     soon = {c["slug"]: c["badge"] for c in json.loads((out / "companies.json").read_text())}
     assert soon["nodata"] == "soon"  # a month before Nov-Jan opens
+
+
+def test_pay_work_auth_and_disclosures_reach_the_site(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    write_postings(
+        [
+            posting(
+                "p", pay_min=34.0, pay_max=36.0, pay_period="hour", pay_currency="CAD", work_auth="citizen_pr",
+                existing_vacancy=True, ai_screening=False,
+                evidence={"pay": "$34-$36/hour CAD", "pay_context": "Pay is $34-$36/hour CAD.",
+                          "work_auth": "Citizens only.",
+                          "vacancy": "This posting is for an existing vacancy.", "role_type_field": "title"},
+            ),
+            posting("q"),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    rows = {r["id"]: r for r in json.loads((out / "postings.json").read_text())}
+    p = rows["p"]
+    assert (p["pay_min"], p["pay_max"], p["pay_period"], p["pay_currency"]) == (34.0, 36.0, "hour", "CAD")
+    assert (p["work_auth"], p["existing_vacancy"], p["ai_screening"]) == ("citizen_pr", True, False)
+    assert set(p["evidence"]) == {"pay", "pay_context", "work_auth", "vacancy"}  # internal keys stay out
+    q = rows["q"]
+    assert q["pay_min"] is None and q["work_auth"] is None and q["existing_vacancy"] is None
+
+
+def test_older_parquet_without_fact_columns_still_builds(tmp_path: Path) -> None:
+    from pipeline.build_site_data import FACT_FIELDS
+
+    processed, out, employers = setup(tmp_path)
+    write_postings([posting("a")], processed / "postings.parquet")
+    table = pq.read_table(processed / "postings.parquet")
+    pq.write_table(table.drop_columns(FACT_FIELDS), processed / "postings.parquet")
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    [row] = json.loads((out / "postings.json").read_text())
+    assert all(row[f] is None for f in FACT_FIELDS)
+
+
+def test_history_reposts_typical_days_and_new_today(tmp_path: Path) -> None:
+    from pipeline.build_site_data import normalise_title
+
+    assert normalise_title("Software Developer Co-op (Summer 2026, 4 months)") == normalise_title(
+        "Software Developer Co-op - Fall 2027 - 8-month term"
+    )
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            # The first day the board was read: a backlog, left out of the typical days.
+            posting("backlog", title="Old", first_seen=d(2026, 1, 1), last_seen=d(2026, 3, 1), status=Status.closed),
+            posting("c1", title="Data Co-op (Summer 2026)", first_seen=d(2026, 2, 1), last_seen=d(2026, 2, 10),
+                    status=Status.closed),
+            posting("c2", title="Data Co-op Fall 2026", first_seen=d(2026, 6, 1), last_seen=d(2026, 6, 20),
+                    status=Status.closed),
+            posting("c3", title="Platform", first_seen=d(2026, 8, 1), last_seen=d(2026, 8, 30), status=Status.closed),
+            posting("open", title="Data Co-op (Summer 2027)", first_seen=d(2026, 12, 6), last_seen=d(2026, 12, 6)),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    run_log = tmp_path / "run_log.jsonl"
+    run_log.write_text(json.dumps({"command": "fetch-postings", "day": "2026-12-06"}) + "\n")
+    meta = build(processed, out, employers, run_log, today=d(2026, 12, 6))
+    [p] = json.loads((out / "postings.json").read_text())
+    assert p["reposts"] == {"count": 2, "since": "2026-02-01"}
+    [company] = json.loads((out / "companies.json").read_text())
+    assert company["typical_open"] == {"days": 20, "closed": 3}  # median of 10, 20 and 30 days
+    assert meta["counts"]["new_today"] == 1
+
+
+def test_typical_days_need_three_closed_postings(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            posting("first", first_seen=d(2026, 1, 1), last_seen=d(2026, 1, 1), status=Status.closed),
+            posting("c1", title="A", first_seen=d(2026, 2, 1), last_seen=d(2026, 2, 10), status=Status.closed),
+            posting("c2", title="B", first_seen=d(2026, 3, 1), last_seen=d(2026, 3, 10), status=Status.closed),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    [company] = json.loads((out / "companies.json").read_text())
+    assert company["typical_open"] is None
+    assert all(p["reposts"] is None for p in json.loads((out / "postings.json").read_text()))
+
+
+def test_build_writes_calendar_feeds_next_to_the_data(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    build(processed, out, employers, tmp_path / "none.jsonl", today=dt.date(2026, 12, 6))
+    for name in ("programs", "hiring-windows"):
+        text = (tmp_path / "calendar" / f"{name}.ics").read_bytes().decode()
+        assert text.startswith("BEGIN:VCALENDAR\r\n") and "DTSTAMP" not in text  # no events, no clock
+
+
+def test_season_stats(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            posting("backlog", first_seen=d(2026, 10, 1)),  # first day the board was read
+            posting("a", first_seen=d(2026, 11, 2), pay_min=30.0, pay_max=40.0, pay_period="hour", pay_currency="CAD",
+                    work_auth="citizen_pr", existing_vacancy=True),
+            posting("b", first_seen=d(2026, 11, 4), pay_min=20.0, pay_max=20.0, pay_period="hour"),
+            posting("c", first_seen=d(2026, 11, 10), status=Status.closed, pay_min=50.0, pay_max=50.0,
+                    pay_period="hour", track=Track.software),
+            posting("usd", first_seen=d(2026, 11, 10), pay_min=60.0, pay_max=60.0, pay_period="hour",
+                    pay_currency="USD"),
+            posting("other_co", employer_id="hidden", first_seen=d(2026, 11, 10)),  # not on the site
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    s = json.loads((out / "stats.json").read_text())
+    assert (s["since"], s["postings"], s["open"]) == ("2026-10-01", 5, 4)
+    assert s["weekly"] == [{"week": "2026-11-02", "n": 2}, {"week": "2026-11-09", "n": 2}]  # backlog left out
+    assert s["pay_stated"] == 4 and s["pay_hourly_n"] == 3  # the USD posting doesn't count as Canadian pay
+    assert s["pay_hourly_median"] == 35.0  # midpoints 35, 20 and 50
+    assert s["pay_by_track"] == []  # no field has 3 postings with pay
+    assert s["work_auth"] == [{"key": "citizen_pr", "n": 1}]
+    assert s["top_companies"] == [{"key": "acme", "name": "Acme Corp", "n": 5}]
+    assert s["terms"] == [{"key": "Summer 2027", "n": 5}]

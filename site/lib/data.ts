@@ -1,7 +1,7 @@
 // Build-time data loading. Runs only on the server during `next build`.
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Company, Meta, Posting, ProgramsData } from "./types";
+import type { Company, Meta, Posting, ProgramsData, SeasonStats } from "./types";
 
 // SITE_DATA_DIR=sample-data switches to the fictional development data.
 const dataDir = path.join(process.cwd(), process.env.SITE_DATA_DIR ?? "public/data");
@@ -16,6 +16,9 @@ export const getPostings = (): Posting[] => read<Posting[]>("postings");
 export const getPrograms = (): ProgramsData => read<ProgramsData>("programs");
 export const getMeta = (): Meta => read<Meta>("meta");
 export const getCompanies = (): Company[] => read<Company[]>("companies");
+/** Season stats; an empty season when the file isn't there yet. */
+export const getStats = (): SeasonStats =>
+  existsSync(path.join(dataDir, "stats.json")) ? read<SeasonStats>("stats") : { since: null, postings: 0 };
 export const getCompany = (slug: string): Company | undefined => getCompanies().find((c) => c.slug === slug);
 
 const descriptionsDir = path.join(process.cwd(), isSampleData ? "sample-data/descriptions" : "content/descriptions");
