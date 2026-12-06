@@ -55,7 +55,14 @@ def _number(digits: str, k: str | None) -> float:
 
 
 def _sentence_start(text: str, at: int) -> int:
-    cut = max(text.rfind(". ", 0, at), text.rfind("\n", 0, at))
+    """Start of the sentence holding `at`. A short line just above counts as part of it: Greenhouse
+    prints pay as a heading ("Hourly Rate") over the amounts."""
+    line = text.rfind("\n", 0, at)
+    if line >= 0:
+        above = text.rfind("\n", 0, line)
+        if line - above <= 40:
+            line = above
+    cut = max(text.rfind(". ", 0, at), line)
     return cut + 1 if cut >= 0 else 0
 
 
