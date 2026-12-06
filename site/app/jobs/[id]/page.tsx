@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EvidenceQuote } from "@/components/EvidenceQuote";
 import { ArrowLeft, ArrowUpRight } from "@/components/Icons";
+import { SaveButton } from "@/components/SaveButton";
 import { getCompany, getDescription, getPosting, getPostings } from "@/lib/data";
 import { durationNote, formatDay, formatPay, formatPlate, REMOTE_LABELS, SOURCES, WORK_AUTH_LABELS } from "@/lib/format";
 import type { Posting } from "@/lib/types";
@@ -109,8 +110,9 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
         )}
       </ul>
 
-      <div className="mt-6">
+      <div className="mt-6 flex flex-wrap gap-3">
         <ApplyButton p={p} where="top" />
+        <SaveButton posting={p} size="page" />
       </div>
 
       <section aria-labelledby="facts" className="mt-8 border-[1.5px] border-fg bg-surface p-5">

@@ -3,17 +3,20 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { alertsEnabled } from "@/lib/alerts";
+import { useSaved } from "@/lib/saved";
 
 const LINKS = [
   { href: "/", label: "Jobs" },
   { href: "/companies/", label: "Companies" },
   { href: "/programs/", label: "Programs" },
+  { href: "/saved/", label: "Saved" },
   ...(alertsEnabled ? [{ href: "/alerts/", label: "Alerts" }] : []),
   { href: "/about/", label: "About" },
 ];
 
 export function Nav() {
   const pathname = usePathname();
+  const savedCount = Object.keys(useSaved()).length;
   return (
     <nav aria-label="Main">
       <ul className="flex gap-1 md:gap-4">
@@ -29,6 +32,13 @@ export function Nav() {
                 }`}
               >
                 {label}
+                {href === "/saved/" && savedCount > 0 && (
+                  <span className="figures ml-1.5 bg-signal px-1.5 text-sm font-extrabold leading-5 text-signal-fg">
+                    <span className="sr-only">(</span>
+                    {savedCount}
+                    <span className="sr-only">)</span>
+                  </span>
+                )}
               </Link>
             </li>
           );
