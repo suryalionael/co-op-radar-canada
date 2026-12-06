@@ -441,3 +441,11 @@ def test_typical_days_need_three_closed_postings(tmp_path: Path) -> None:
     [company] = json.loads((out / "companies.json").read_text())
     assert company["typical_open"] is None
     assert all(p["reposts"] is None for p in json.loads((out / "postings.json").read_text()))
+
+
+def test_build_writes_calendar_feeds_next_to_the_data(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    build(processed, out, employers, tmp_path / "none.jsonl", today=dt.date(2026, 12, 6))
+    for name in ("programs", "hiring-windows"):
+        text = (tmp_path / "calendar" / f"{name}.ics").read_bytes().decode()
+        assert text.startswith("BEGIN:VCALENDAR\r\n") and "DTSTAMP" not in text  # no events, no clock
