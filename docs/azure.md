@@ -47,16 +47,20 @@ Keep the printed outputs: `functionAppName`, `apiUrl`, `sqlServer`, `sqlDatabase
 
 **3. Let GitHub Actions sign in (OpenID Connect, no secret).**
 
+GitHub signs in as a user-assigned managed identity. It lives in the resource group, so it needs no
+directory rights (school tenants such as Seneca's do not let students register apps).
+
 ```bash
-APP_ID=$(az ad app create --display-name cooprad-github --query appId -o tsv)
-az ad sp create --id "$APP_ID"
-az ad app federated-credential create --id "$APP_ID" --parameters '{
-  "name": "main", "issuer": "https://token.actions.githubusercontent.com",
-  "subject": "repo:suryalionael/co-op-radar-canada:ref:refs/heads/main",
-  "audiences": ["api://AzureADTokenExchange"]}'
+APP_ID=$(az identity create -g cooprad -n cooprad-github --query clientId -o tsv)
+az identity federated-credential create -g cooprad --identity-name cooprad-github -n main \
+  --issuer https://token.actions.githubusercontent.com \
+  --subject repo:suryalionael/co-op-radar-canada:ref:refs/heads/main \
+  --audiences api://AzureADTokenExchange
 # Deploy rights on the Function App only. The warehouse load needs no Azure role: it signs in to SQL
 # as its own database user (step 4).
-az role assignment create --assignee "$APP_ID" --role "Website Contributor" \
+az role assignment create --assignee-principal-type ServicePrincipal \
+  --assignee-object-id "$(az identity show -g cooprad -n cooprad-github --query principalId -o tsv)" \
+  --role "Website Contributor" \
   --scope "$(az functionapp show -g cooprad -n <functionAppName> --query id -o tsv)"
 echo "AZURE_CLIENT_ID=$APP_ID"
 echo "AZURE_TENANT_ID=$(az account show --query tenantId -o tsv)"
@@ -65,7 +69,9 @@ echo "AZURE_SUBSCRIPTION_ID=$(az account show --query id -o tsv)"
 
 **4. Give the two identities their database rights.** In the portal, open the SQL database `radar`,
 then **Query editor**, sign in, paste [`cloud/sql/permissions.sql`](../cloud/sql/permissions.sql) with
-`<functionAppName>` replaced, and run it.
+`<functionAppName>` replaced, and run it. Or from Cloud Shell, with Microsoft's
+[go-sqlcmd](https://github.com/microsoft/go-sqlcmd/releases):
+`sqlcmd -S <sqlServer> -d radar --authentication-method ActiveDirectoryAzCli -b -i perm.sql`.
 
 **5. Set the repository variables** (GitHub: Settings, Secrets and variables, Actions, **Variables**):
 
