@@ -132,7 +132,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
             {ambiguous && (
               <p className="mt-1 text-sm text-warning">
                 The posting says &ldquo;{ambiguous.split(" | ")[0]}&rdquo;, which means different months at different
-                schools. Check the dates with the employer.
+                schools (May to August at Waterloo, January to April at SFU). Check the dates with the employer.
               </p>
             )}
             {p.flag_term_in_past && (

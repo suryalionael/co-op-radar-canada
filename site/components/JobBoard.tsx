@@ -15,6 +15,7 @@ import {
   REMOTE_LABELS,
   TRACKS,
 } from "@/lib/format";
+import { fitsSchool, schoolById, SCHOOLS } from "@/lib/schools";
 import type { Posting, RemoteMode } from "@/lib/types";
 
 interface Filters {
@@ -29,10 +30,12 @@ interface Filters {
   unstated: boolean; // with a length filter on, also show postings that don't state a length
   pay: boolean; // only postings that state pay
   intl: boolean; // hide postings that say only citizens (or cleared applicants) may apply
+  school: string; // a SCHOOLS id: hide postings whose stated term or length doesn't fit it
 }
 
-const EMPTY: Filters = { q: "", term: "", duration: "", province: "", track: "", remote: "", recent: false, sort: "", unstated: false, pay: false, intl: false };
-const KEYS = ["q", "term", "duration", "province", "track", "remote", "sort"] as const;
+const EMPTY: Filters = { q: "", term: "", duration: "", province: "", track: "", remote: "", recent: false, sort: "", unstated: false, pay: false, intl: false, school: "" };
+const KEYS = ["q", "term", "duration", "province", "track", "remote", "sort", "school"] as const;
+const SCHOOL_KEY = "coopradar.school";
 const PAGE = 50;
 
 function readUrl(): Filters {
@@ -77,6 +80,8 @@ function matchesRest(p: Posting, f: Filters, dataDate: string | null): boolean {
   if (f.recent && dataDate && daysBetween(p.first_seen, dataDate) > 6) return false;
   if (f.pay && p.pay_min == null) return false;
   if (f.intl && closedToInternational(p)) return false;
+  const school = f.school ? schoolById(f.school) : undefined;
+  if (school && !fitsSchool(p, school)) return false;
   return true;
 }
 
@@ -108,13 +113,28 @@ export function JobBoard({
 
   useEffect(() => {
     const f = readUrl();
+    if (!f.school) {
+      try {
+        f.school = schoolById(window.localStorage.getItem(SCHOOL_KEY) ?? "")?.id ?? ""; // remembered from last visit
+      } catch {
+        // storage blocked: no remembered school
+      }
+    }
     setFilters(f);
-    if (f.track || f.remote || f.intl) setMore(true);
+    if (f.track || f.remote || f.intl || f.school) setMore(true);
   }, []);
 
   const update = (patch: Partial<Filters>) => {
     const next = { ...filters, ...patch };
     if (!next.duration || next.duration === "not_stated") next.unstated = false;
+    if (next.school !== filters.school) {
+      try {
+        if (next.school) window.localStorage.setItem(SCHOOL_KEY, next.school);
+        else window.localStorage.removeItem(SCHOOL_KEY);
+      } catch {
+        // storage blocked: the choice lasts for this visit
+      }
+    }
     setFilters(next);
     setLimit(PAGE);
     writeUrl(next);
@@ -191,6 +211,7 @@ export function JobBoard({
     filters.recent && "new this week",
     filters.pay && "pay stated",
     filters.intl && "open to international students",
+    filters.school && `fits ${schoolById(filters.school)?.name ?? filters.school}`,
   ].filter(Boolean) as string[];
 
   const active =
@@ -198,6 +219,7 @@ export function JobBoard({
     (filters.recent ? 1 : 0) +
     (filters.pay ? 1 : 0) +
     (filters.intl ? 1 : 0) +
+    (filters.school ? 1 : 0) +
     (filters.q ? 1 : 0);
   const isPreset = (patch: Partial<Filters>) =>
     Object.entries(patch).every(([k, v]) => filters[k as keyof Filters] === v);
@@ -259,7 +281,7 @@ export function JobBoard({
           </button>
         </div>
         {more && (
-          <div id="more-filters" className="row-open grid gap-4 border-t border-border px-4 py-4 sm:grid-cols-3">
+          <div id="more-filters" className="row-open grid gap-4 border-t border-border px-4 py-4 sm:grid-cols-2 lg:grid-cols-4">
             <PanelSelect label="Field" value={filters.track} onChange={(track) => update({ track })}>
               <option value="">Any field</option>
               {options.tracks.map((t) => (
@@ -276,11 +298,20 @@ export function JobBoard({
                 </option>
               ))}
             </PanelSelect>
+            <PanelSelect label="My school" value={filters.school} onChange={(school) => update({ school })}>
+              <option value="">Any school</option>
+              {SCHOOLS.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.name}
+                </option>
+              ))}
+            </PanelSelect>
             <PanelSelect label="Order" value={filters.sort} onChange={(sort) => update({ sort })}>
               <option value="">Newest first</option>
               <option value="company">Company A–Z</option>
             </PanelSelect>
-            <fieldset className="flex flex-col gap-1 sm:col-span-3 sm:flex-row sm:gap-8">
+            {filters.school && <SchoolNote id={filters.school} />}
+            <fieldset className="flex flex-col gap-1 sm:col-span-2 sm:flex-row sm:gap-8 lg:col-span-4">
               <legend className="sr-only">What the posting says</legend>
               <PanelCheck checked={filters.pay} onChange={(pay) => update({ pay })}>
                 States the pay
@@ -502,5 +533,19 @@ function PanelCheck({
       />
       <span>{children}</span>
     </label>
+  );
+}
+
+function SchoolNote({ id }: { id: string }) {
+  const s = schoolById(id);
+  if (!s) return null;
+  return (
+    <p className="max-w-[90ch] text-sm text-muted sm:col-span-2 lg:col-span-4">
+      <strong className="text-fg">{s.name}:</strong> {s.note} Roles that don&rsquo;t state a term or length stay listed.
+      Rules differ by program, so check with your co-op office.{" "}
+      <a href={s.source} target="_blank" rel="noopener noreferrer" className="font-bold text-link underline">
+        Source
+      </a>
+    </p>
   );
 }
