@@ -112,12 +112,14 @@ export default function AboutPage() {
       <section>
         <h2 className="text-2xl font-semibold">How accurate is it?</h2>
         <p className="mt-2">
-          We check the extraction rules against postings labelled by hand and publish the results, with counts and
+          We check the extraction rules against 200 labelled postings and publish the results, with counts and
           confidence intervals, in the{" "}
           <a className="text-accent underline" href={`${REPO}/blob/main/docs/evaluation.md`}>
             evaluation report
           </a>
-          . A wrong duration is treated as worse than &ldquo;not stated&rdquo;.
+          . A wrong duration is treated as worse than &ldquo;not stated&rdquo;. Those labels were made by an AI model,
+          so the figures are provisional until a person&rsquo;s independent labels of the same postings are compared
+          with them.
         </p>
       </section>
 
