@@ -162,6 +162,14 @@ class Posting(BaseModel):
     team: str | None = None
     workplace_type_raw: str | None = None
     posted_on: dt.date | None = None
+    # Facts read from the posting text, each with its quote in `evidence` (pay.py, work_auth.py, disclosures.py).
+    pay_min: float | None = None
+    pay_max: float | None = None
+    pay_period: str | None = None  # hour, week, month or year
+    pay_currency: str | None = None  # "CAD" when stated
+    work_auth: str | None = None  # citizen_pr, clearance, no_sponsorship or export_control
+    existing_vacancy: bool | None = None
+    ai_screening: bool | None = None
 
 
 class ProgramWatch(BaseModel):
