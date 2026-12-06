@@ -105,29 +105,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Equitable Bank",
-  "open_count": 6,
-  "posting_ids": [
-   "cb7ff9a8aeb568ad",
-   "ef9520e4045d092a",
-   "243e127c8983cb06",
-   "360fd8dfa9b44611",
-   "b35c53178c0e1acb",
-   "f077b2ad2d0f7900"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
   "careers_url": "",
@@ -237,6 +214,28 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "cresta",
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Equitable Bank",
+  "open_count": 5,
+  "posting_ids": [
+   "cb7ff9a8aeb568ad",
+   "ef9520e4045d092a",
+   "243e127c8983cb06",
+   "b35c53178c0e1acb",
+   "f077b2ad2d0f7900"
+  ],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
   "website": "",
   "window": null
  },
@@ -1091,7 +1090,9 @@
   "name": "ATB Financial",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "atb_101"
+  ],
   "sector": null,
   "slug": "atb_financial",
   "website": "",
@@ -1141,7 +1142,9 @@
   "name": "Barclays",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "barclays_early_careers"
+  ],
   "sector": null,
   "slug": "barclays",
   "website": "",
@@ -1308,7 +1311,9 @@
   "name": "Brookfield",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "brookfield_students"
+  ],
   "sector": null,
   "slug": "brookfield",
   "website": "",
@@ -1376,7 +1381,9 @@
   "name": "CDPQ (La Caisse)",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "cdpq_internships"
+  ],
   "sector": null,
   "slug": "cdpq",
   "website": "",
@@ -1636,7 +1643,9 @@
   "name": "Desjardins",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "desjardins_students"
+  ],
   "sector": null,
   "slug": "desjardins",
   "website": "",
@@ -1818,7 +1827,9 @@
   "name": "FINTRAC",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "fintrac_students"
+  ],
   "sector": null,
   "slug": "fintrac",
   "website": "",
@@ -2130,7 +2141,9 @@
   "name": "IBM",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "ibm_internships"
+  ],
   "sector": null,
   "slug": "ibm",
   "website": "",
@@ -2162,7 +2175,9 @@
   "name": "Intact Financial",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "intact_coop"
+  ],
   "sector": null,
   "slug": "intact",
   "website": "",
@@ -2490,7 +2505,9 @@
   "name": "Mastercard",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "mastercard_internships"
+  ],
   "sector": null,
   "slug": "mastercard",
   "website": "",
@@ -2554,7 +2571,9 @@
   "name": "Moneris",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "moneris_students"
+  ],
   "sector": null,
   "slug": "moneris",
   "website": "",
@@ -2586,7 +2605,9 @@
   "name": "Moody's",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "moodys_early_careers"
+  ],
   "sector": null,
   "slug": "moodys",
   "website": "",
@@ -2618,7 +2639,9 @@
   "name": "National Bank",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "national_bank_students"
+  ],
   "sector": null,
   "slug": "national_bank",
   "website": "",
@@ -2750,7 +2773,9 @@
   "name": "Ontario Securities Commission",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "osc_students"
+  ],
   "sector": null,
   "slug": "ontario_securities_commission",
   "website": "",
@@ -2766,7 +2791,9 @@
   "name": "Ontario Teachers' Pension Plan",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "otpp_interns"
+  ],
   "sector": null,
   "slug": "otpp",
   "website": "",
@@ -2814,7 +2841,9 @@
   "name": "OSFI",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "osfi_students"
+  ],
   "sector": null,
   "slug": "osfi",
   "website": "",
@@ -3022,7 +3051,9 @@
   "name": "PSP Investments",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "psp_internships"
+  ],
   "sector": null,
   "slug": "psp_investments",
   "website": "",
@@ -3123,6 +3154,7 @@
   "open_count": 0,
   "posting_ids": [],
   "program_ids": [
+   "rbc_borealis_coops",
    "rbc_students"
   ],
   "sector": null,
@@ -3448,7 +3480,9 @@
   "name": "Tangerine",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "tangerine_careers"
+  ],
   "sector": null,
   "slug": "tangerine",
   "website": "",
@@ -3528,7 +3562,9 @@
   "name": "TMX Group",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "tmx_campus"
+  ],
   "sector": null,
   "slug": "tmx_group",
   "website": "",
@@ -3642,7 +3678,9 @@
   "name": "Visa",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [],
+  "program_ids": [
+   "visa_early_careers"
+  ],
   "sector": null,
   "slug": "visa",
   "website": "",
