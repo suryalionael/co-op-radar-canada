@@ -54,6 +54,8 @@ export interface Posting {
   work_auth?: WorkAuth | null;
   existing_vacancy?: boolean | null;
   ai_screening?: boolean | null;
+  /** Earlier postings at the same company with the same title (without term, year, length). */
+  reposts?: { count: number; since: string } | null;
 }
 
 export interface ProgramStatus {
@@ -93,6 +95,8 @@ export interface Meta {
     employer_boards_tracked: number;
     programs_watched: number;
     companies?: number; // absent in older data
+    new_today?: number;
+    pay_stated?: number;
   };
 }
 
@@ -122,4 +126,6 @@ export interface Company {
   hiring_note: string; // shown with researched months
   hiring_source: string; // a https link or a short note on where the months came from
   badge: CompanyBadge;
+  /** Median days a closed student posting stayed up, from `closed` postings (3 or more). */
+  typical_open?: { days: number; closed: number } | null;
 }

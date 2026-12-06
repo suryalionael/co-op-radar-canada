@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EvidenceQuote } from "@/components/EvidenceQuote";
 import { ArrowLeft, ArrowUpRight } from "@/components/Icons";
-import { getDescription, getPosting, getPostings } from "@/lib/data";
+import { getCompany, getDescription, getPosting, getPostings } from "@/lib/data";
 import { durationNote, formatDay, formatPay, formatPlate, REMOTE_LABELS, SOURCES, WORK_AUTH_LABELS } from "@/lib/format";
 import type { Posting } from "@/lib/types";
 
@@ -42,6 +42,7 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
   if (!p) notFound();
   // Sanitised by pipeline/sanitize.py when it was written; see site/lib/data.ts.
   const description = getDescription(p.id);
+  const company = getCompany(p.employer_id);
   const remote = REMOTE_LABELS[p.remote];
   const ambiguous = !p.terms.length && p.term_status === "ambiguous" ? p.evidence.term_ambiguous : undefined;
   const hasLength = p.duration_options_months.length > 0;
@@ -214,6 +215,31 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
       <div className="mt-10">
         <ApplyButton p={p} where="bottom" />
       </div>
+
+      {(p.reposts || company?.typical_open) && (
+        <section aria-labelledby="history" className="mt-8 border-t border-border pt-4">
+          <h2 id="history" className="text-lg font-black">
+            Posting history
+          </h2>
+          <ul className="mt-2 max-w-[58ch] list-disc space-y-1 pl-5 text-sm">
+            {p.reposts && (
+              <li>
+                {p.employer} has posted this role{" "}
+                <strong className="figures">
+                  {p.reposts.count} {p.reposts.count === 1 ? "time" : "times"}
+                </strong>{" "}
+                before, first on <span className="figures">{formatDay(p.reposts.since)}</span>.
+              </li>
+            )}
+            {company?.typical_open && (
+              <li>
+                Their student postings usually stay up for about{" "}
+                <strong className="figures">{company.typical_open.days} days</strong>.
+              </li>
+            )}
+          </ul>
+        </section>
+      )}
 
       <p className="mt-8 max-w-[52ch] border-t border-border pt-4 text-sm text-muted">
         Posting text from {p.employer}&rsquo;s {SOURCES[p.source] ?? p.source} job board, first seen {formatDay(p.first_seen)}.
