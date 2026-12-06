@@ -6,7 +6,15 @@ import { Cross } from "./Icons";
 import { JobRow } from "./JobRow";
 import { alertsEnabled, alertsHref } from "@/lib/alerts";
 import { TimetableHead } from "./TimetableHead";
-import { compareTerms, daysBetween, offersDuration, PROVINCES, REMOTE_LABELS, TRACKS } from "@/lib/format";
+import {
+  closedToInternational,
+  compareTerms,
+  daysBetween,
+  offersDuration,
+  PROVINCES,
+  REMOTE_LABELS,
+  TRACKS,
+} from "@/lib/format";
 import type { Posting, RemoteMode } from "@/lib/types";
 
 interface Filters {
@@ -19,9 +27,11 @@ interface Filters {
   recent: boolean;
   sort: string; // "" (newest) or "company"
   unstated: boolean; // with a length filter on, also show postings that don't state a length
+  pay: boolean; // only postings that state pay
+  intl: boolean; // hide postings that say only citizens (or cleared applicants) may apply
 }
 
-const EMPTY: Filters = { q: "", term: "", duration: "", province: "", track: "", remote: "", recent: false, sort: "", unstated: false };
+const EMPTY: Filters = { q: "", term: "", duration: "", province: "", track: "", remote: "", recent: false, sort: "", unstated: false, pay: false, intl: false };
 const KEYS = ["q", "term", "duration", "province", "track", "remote", "sort"] as const;
 const PAGE = 50;
 
@@ -31,6 +41,8 @@ function readUrl(): Filters {
   for (const k of KEYS) f[k] = params.get(k) ?? "";
   f.recent = params.get("new") === "1";
   f.unstated = params.get("unstated") === "1";
+  f.pay = params.get("pay") === "1";
+  f.intl = params.get("intl") === "1";
   return f;
 }
 
@@ -39,6 +51,8 @@ function writeUrl(f: Filters) {
   for (const k of KEYS) if (f[k]) params.set(k, f[k]);
   if (f.recent) params.set("new", "1");
   if (f.unstated) params.set("unstated", "1");
+  if (f.pay) params.set("pay", "1");
+  if (f.intl) params.set("intl", "1");
   const query = params.toString();
   window.history.replaceState(null, "", query ? `?${query}` : window.location.pathname);
 }
@@ -61,6 +75,8 @@ function matchesRest(p: Posting, f: Filters, dataDate: string | null): boolean {
   if (f.track && p.track !== f.track) return false;
   if (f.remote && p.remote !== f.remote) return false;
   if (f.recent && dataDate && daysBetween(p.first_seen, dataDate) > 6) return false;
+  if (f.pay && p.pay_min == null) return false;
+  if (f.intl && closedToInternational(p)) return false;
   return true;
 }
 
@@ -93,7 +109,7 @@ export function JobBoard({
   useEffect(() => {
     const f = readUrl();
     setFilters(f);
-    if (f.track || f.remote) setMore(true);
+    if (f.track || f.remote || f.intl) setMore(true);
   }, []);
 
   const update = (patch: Partial<Filters>) => {
@@ -140,6 +156,7 @@ export function JobBoard({
       { label: "New this week", patch: { recent: true }, n: count({ recent: true }) },
       ...byTerm,
       { label: "8 months or more", patch: { duration: "8plus" }, n: count({ duration: "8plus" }) },
+      { label: "Pay stated", patch: { pay: true }, n: count({ pay: true }) },
       { label: "Ontario", patch: { province: "ON" }, n: count({ province: "ON" }) },
       { label: "B.C.", patch: { province: "BC" }, n: count({ province: "BC" }) },
     ];
@@ -172,11 +189,15 @@ export function JobBoard({
     filters.track && TRACKS[filters.track],
     filters.remote && REMOTE_LABELS[filters.remote as RemoteMode],
     filters.recent && "new this week",
+    filters.pay && "pay stated",
+    filters.intl && "open to international students",
   ].filter(Boolean) as string[];
 
   const active =
     ["term", "duration", "province", "track", "remote"].filter((k) => filters[k as keyof Filters]).length +
     (filters.recent ? 1 : 0) +
+    (filters.pay ? 1 : 0) +
+    (filters.intl ? 1 : 0) +
     (filters.q ? 1 : 0);
   const isPreset = (patch: Partial<Filters>) =>
     Object.entries(patch).every(([k, v]) => filters[k as keyof Filters] === v);
@@ -259,6 +280,16 @@ export function JobBoard({
               <option value="">Newest first</option>
               <option value="company">Company A–Z</option>
             </PanelSelect>
+            <fieldset className="flex flex-col gap-1 sm:col-span-3 sm:flex-row sm:gap-8">
+              <legend className="sr-only">What the posting says</legend>
+              <PanelCheck checked={filters.pay} onChange={(pay) => update({ pay })}>
+                States the pay
+              </PanelCheck>
+              <PanelCheck checked={filters.intl} onChange={(intl) => update({ intl })}>
+                Open to international students
+                <span className="block text-xs font-normal text-muted">Hides postings that say citizens, PR or cleared applicants only</span>
+              </PanelCheck>
+            </fieldset>
           </div>
         )}
       </form>
@@ -449,5 +480,27 @@ function SearchIcon() {
       <circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" strokeWidth="2" />
       <path d="M13 13l5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="square" />
     </svg>
+  );
+}
+
+function PanelCheck({
+  checked,
+  onChange,
+  children,
+}: {
+  checked: boolean;
+  onChange: (value: boolean) => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <label className="flex min-h-11 cursor-pointer items-start gap-3 py-1.5 text-sm font-bold">
+      <input
+        type="checkbox"
+        checked={checked}
+        onChange={(e) => onChange(e.target.checked)}
+        className="mt-0.5 size-5 shrink-0 accent-go"
+      />
+      <span>{children}</span>
+    </label>
   );
 }
