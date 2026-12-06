@@ -18,6 +18,32 @@ export interface Evidence {
   ai_screening?: string; // Ontario disclosure: is AI used to screen applicants
 }
 
+export interface Count<K = string> {
+  key: K;
+  n: number;
+}
+
+/** stats.json: the season so far, from every Canadian student posting at a listed company. */
+export interface SeasonStats {
+  since: string | null;
+  postings: number;
+  open?: number;
+  weekly?: { week: string; n: number }[];
+  terms?: Count[];
+  lengths?: Count<number>[];
+  length_stated?: number;
+  provinces?: Count[];
+  tracks?: Count[];
+  pay_stated?: number;
+  pay_hourly_median?: number | null;
+  pay_hourly_n?: number;
+  pay_by_track?: { key: string; median: number; n: number }[];
+  work_auth?: Count<WorkAuth>[];
+  existing_vacancy?: Count<boolean>[];
+  ai_screening?: Count<boolean>[];
+  top_companies?: { key: string; name: string; n: number }[];
+}
+
 /** Who may apply, read from the posting. Absent when the posting doesn't say. */
 export type WorkAuth = "citizen_pr" | "clearance" | "no_sponsorship" | "export_control";
 
