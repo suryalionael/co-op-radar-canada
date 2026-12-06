@@ -27,6 +27,7 @@
   "program_ids": [],
   "sector": "transportation",
   "slug": "lyft",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -53,6 +54,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "astera_labs",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -77,6 +79,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "kabam",
+  "typical_open": null,
   "website": "",
   "window": {
    "end": 11,
@@ -123,6 +126,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "human_computer_lab",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -146,6 +150,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "stripe",
+  "typical_open": null,
   "website": "",
   "window": {
    "end": 10,
@@ -192,6 +197,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "tenstorrent_university",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -214,6 +220,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "cresta",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -236,6 +243,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "equitable_bank",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -257,6 +265,7 @@
   "program_ids": [],
   "sector": "energy",
   "slug": "moment_energy",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -277,6 +286,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "acceldata",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -297,6 +307,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "brave",
+  "typical_open": null,
   "website": "",
   "window": {
    "end": 11,
@@ -340,6 +351,7 @@
   "program_ids": [],
   "sector": "travel",
   "slug": "kensington_tours",
+  "typical_open": null,
   "website": "",
   "window": {
    "end": 11,
@@ -383,6 +395,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "shyftlabs",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -403,6 +416,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "waabi",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -422,6 +436,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "block",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -441,6 +456,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "cohere",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -460,6 +476,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "georgian",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -479,6 +496,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "geotab_internships",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -498,6 +516,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "krafton_montreal",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -517,6 +536,7 @@
   "program_ids": [],
   "sector": "media",
   "slug": "pinterest",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -536,6 +556,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "steel",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -555,6 +576,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "veeda_ai",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -573,6 +595,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "boson_ai",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -591,6 +614,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "databricks",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -609,6 +633,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "doordash_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -627,6 +652,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "epic_games",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -645,6 +671,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "gomaterials",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -663,6 +690,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "instalily",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -681,6 +709,7 @@
   "program_ids": [],
   "sector": "security",
   "slug": "magnet_forensics",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -699,6 +728,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "roblox",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -717,6 +747,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "snowflake",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -735,6 +766,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "telus_digital",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -753,6 +785,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "tribalscale",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -771,6 +804,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "yotta_labs",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -787,6 +821,7 @@
   "program_ids": [],
   "sector": "security",
   "slug": "1password",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -803,6 +838,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "achievers",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -819,6 +855,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "ada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -835,6 +872,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "adyen",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -851,6 +889,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "affirm",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -867,6 +906,7 @@
   "program_ids": [],
   "sector": "travel",
   "slug": "airbnb",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -883,6 +923,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "airbyte",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -899,6 +940,7 @@
   "program_ids": [],
   "sector": "insurtech",
   "slug": "alan",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -915,6 +957,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "alayacare",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -933,6 +976,7 @@
   ],
   "sector": null,
   "slug": "alberta_public_service",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -949,6 +993,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "altaml",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -965,6 +1010,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "ami",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -981,6 +1027,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "amplitude",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -997,6 +1044,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "anchorage",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1013,6 +1061,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "anthropic",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1029,6 +1078,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "apera_ai",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1045,6 +1095,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "appdirect",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1061,6 +1112,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "asana",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1077,6 +1129,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "ashby",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1095,6 +1148,7 @@
   ],
   "sector": null,
   "slug": "atb_financial",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1111,6 +1165,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "auvik",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1129,6 +1184,7 @@
   ],
   "sector": null,
   "slug": "bank_of_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1147,6 +1203,7 @@
   ],
   "sector": null,
   "slug": "barclays",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1165,6 +1222,7 @@
   ],
   "sector": null,
   "slug": "bc_hydro",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1184,6 +1242,7 @@
   ],
   "sector": null,
   "slug": "bc_public_service",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1200,6 +1259,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "behaviour_interactive",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1216,6 +1276,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "benevity",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1232,6 +1293,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "blackbird_interactive",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1250,6 +1312,7 @@
   ],
   "sector": null,
   "slug": "bmo",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1266,6 +1329,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "braze",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1282,6 +1346,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "bree",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1298,6 +1363,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "brex",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1316,6 +1382,7 @@
   ],
   "sector": null,
   "slug": "brookfield",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1334,6 +1401,7 @@
   ],
   "sector": null,
   "slug": "canada_life",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1352,6 +1420,7 @@
   ],
   "sector": null,
   "slug": "cra",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1368,6 +1437,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "carta",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1386,6 +1456,7 @@
   ],
   "sector": null,
   "slug": "cdpq",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1402,6 +1473,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "cerebras",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1420,6 +1492,7 @@
   ],
   "sector": null,
   "slug": "cibc",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1436,6 +1509,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "circleci",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1452,6 +1526,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "clearco",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1468,6 +1543,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "clickup",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1484,6 +1560,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "clutch",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1500,6 +1577,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "coinbase",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1516,6 +1594,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "consensys",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1532,6 +1611,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "coreweave",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1548,6 +1628,7 @@
   "program_ids": [],
   "sector": "edtech",
   "slug": "coursera",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1564,6 +1645,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "cribl",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1580,6 +1662,7 @@
   "program_ids": [],
   "sector": "edtech",
   "slug": "d2l",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1596,6 +1679,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "datadog",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1612,6 +1696,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "deep_genomics",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1630,6 +1715,7 @@
   ],
   "sector": null,
   "slug": "deloitte_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1648,6 +1734,7 @@
   ],
   "sector": null,
   "slug": "desjardins",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1664,6 +1751,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "domino_data_lab",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1680,6 +1768,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "doordash",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1696,6 +1785,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "dropbox",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1712,6 +1802,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "drw",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1728,6 +1819,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "elastic",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1746,6 +1838,7 @@
   ],
   "sector": null,
   "slug": "evr",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1764,6 +1857,7 @@
   ],
   "sector": null,
   "slug": "edc",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1782,6 +1876,7 @@
   ],
   "sector": null,
   "slug": "ey_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1798,6 +1893,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "faire",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1814,6 +1910,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "felix",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1832,6 +1929,7 @@
   ],
   "sector": null,
   "slug": "fintrac",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1848,6 +1946,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "fivetran",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1864,6 +1963,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "float",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1880,6 +1980,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "fullscript",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1896,6 +1997,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "gearbox",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1912,6 +2014,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "geotab",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1928,6 +2031,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "gitlab",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1944,6 +2048,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "gorgias",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1964,6 +2069,7 @@
   ],
   "sector": null,
   "slug": "government_of_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1980,6 +2086,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "grafana_labs",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -1996,6 +2103,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "greenhouse",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2012,6 +2120,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "gusto",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2030,6 +2139,7 @@
   ],
   "sector": null,
   "slug": "health_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2046,6 +2156,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "heygen",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2062,6 +2173,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "honeycomb",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2078,6 +2190,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "hootsuite",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2094,6 +2207,7 @@
   "program_ids": [],
   "sector": "travel",
   "slug": "hopper",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2110,6 +2224,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "hubspot",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2128,6 +2243,7 @@
   ],
   "sector": null,
   "slug": "hydro_one",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2146,6 +2262,7 @@
   ],
   "sector": null,
   "slug": "ibm",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2162,6 +2279,7 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "instacart",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2180,6 +2298,7 @@
   ],
   "sector": null,
   "slug": "intact",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2198,6 +2317,7 @@
   ],
   "sector": null,
   "slug": "interac",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2214,6 +2334,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "jane_app",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2230,6 +2351,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "jobber",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2248,6 +2370,7 @@
   ],
   "sector": null,
   "slug": "justice_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2264,6 +2387,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "justworks",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2280,6 +2404,7 @@
   "program_ids": [],
   "sector": "aerospace",
   "slug": "kepler_communications",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2296,6 +2421,7 @@
   "program_ids": [],
   "sector": "edtech",
   "slug": "khan_academy",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2312,6 +2438,7 @@
   "program_ids": [],
   "sector": "travel",
   "slug": "kindred",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2328,6 +2455,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "klue",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2344,6 +2472,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "kong",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2360,6 +2489,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "konrad",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2378,6 +2508,7 @@
   ],
   "sector": null,
   "slug": "kpmg_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2394,6 +2525,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "later",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2410,6 +2542,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "lattice",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2426,6 +2559,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "league",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2442,6 +2576,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "lightspeed",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2458,6 +2593,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "loopio",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2476,6 +2612,7 @@
   ],
   "sector": null,
   "slug": "manitoba_hydro",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2492,6 +2629,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "maple",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2510,6 +2648,7 @@
   ],
   "sector": null,
   "slug": "mastercard",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2526,6 +2665,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "mercury",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2542,6 +2682,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "miovision",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2558,6 +2699,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "mobsquad",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2576,6 +2718,7 @@
   ],
   "sector": null,
   "slug": "moneris",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2592,6 +2735,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "mongodb",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2610,6 +2754,7 @@
   ],
   "sector": null,
   "slug": "moodys",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2626,6 +2771,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "mozilla",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2644,6 +2790,7 @@
   ],
   "sector": null,
   "slug": "national_bank",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2660,6 +2807,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "neo_financial",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2676,6 +2824,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "nerdwallet",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2692,6 +2841,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "new_relic",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2708,6 +2858,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "nubank",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2724,6 +2875,7 @@
   "program_ids": [],
   "sector": "security",
   "slug": "okta",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2742,6 +2894,7 @@
   ],
   "sector": null,
   "slug": "omers",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2760,6 +2913,7 @@
   ],
   "sector": null,
   "slug": "ontario_public_service",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2778,6 +2932,7 @@
   ],
   "sector": null,
   "slug": "ontario_securities_commission",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2796,6 +2951,7 @@
   ],
   "sector": null,
   "slug": "otpp",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2812,6 +2968,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "openai",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2828,6 +2985,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "osedea",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2846,6 +3004,7 @@
   ],
   "sector": null,
   "slug": "osfi",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2862,6 +3021,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "oyster",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2878,6 +3038,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "pagerduty",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2894,6 +3055,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "paytm",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2910,6 +3072,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "pebl",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2926,6 +3089,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "peloton",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2942,6 +3106,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "perplexity",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2958,6 +3123,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "plooto",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2974,6 +3140,7 @@
   "program_ids": [],
   "sector": "healthtech",
   "slug": "pointclickcare",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -2990,6 +3157,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "poka",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3006,6 +3174,7 @@
   "program_ids": [],
   "sector": "insurtech",
   "slug": "policyme",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3022,6 +3191,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "procurify",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3038,6 +3208,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "promise_robotics",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3056,6 +3227,7 @@
   ],
   "sector": null,
   "slug": "psp_investments",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3074,6 +3246,7 @@
   ],
   "sector": null,
   "slug": "pwc_canada",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3090,6 +3263,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "questrade",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3106,6 +3280,7 @@
   "program_ids": [],
   "sector": "media",
   "slug": "quora",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3124,6 +3299,7 @@
   ],
   "sector": null,
   "slug": "quebec_public_service",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3140,6 +3316,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "ramp",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3159,6 +3336,7 @@
   ],
   "sector": null,
   "slug": "rbc",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3175,6 +3353,7 @@
   "program_ids": [],
   "sector": "media",
   "slug": "reddit",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3191,6 +3370,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "render",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3207,6 +3387,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "rewind",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3223,6 +3404,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "ripple",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3239,6 +3421,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "robinhood",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3255,6 +3438,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "samsara",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3271,6 +3455,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "sanity",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3287,6 +3472,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "sardine",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3303,6 +3489,7 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "scale_ai",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3319,6 +3506,7 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "scopely",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3337,6 +3525,7 @@
   ],
   "sector": null,
   "slug": "scotiabank",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3353,6 +3542,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "sentry",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3369,6 +3559,7 @@
   "program_ids": [],
   "sector": "security",
   "slug": "snyk",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3385,6 +3576,7 @@
   "program_ids": [],
   "sector": "media",
   "slug": "spotify",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3401,6 +3593,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "sprout_social",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3417,6 +3610,7 @@
   "program_ids": [],
   "sector": "adtech",
   "slug": "stackadapt",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3435,6 +3629,7 @@
   ],
   "sector": null,
   "slug": "statcan",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3451,6 +3646,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "syntronic",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3467,6 +3663,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "tailscale",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3485,6 +3682,7 @@
   ],
   "sector": null,
   "slug": "tangerine",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3501,6 +3699,7 @@
   "program_ids": [],
   "sector": "aerospace",
   "slug": "telesat",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3517,6 +3716,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "temporal",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3533,6 +3733,7 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "tenstorrent",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3549,6 +3750,7 @@
   "program_ids": [],
   "sector": "edtech",
   "slug": "thinkific",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3567,6 +3769,7 @@
   ],
   "sector": null,
   "slug": "tmx_group",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3583,6 +3786,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "toast",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3599,6 +3803,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "trulioo",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3617,6 +3822,7 @@
   ],
   "sector": null,
   "slug": "ttc",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3633,6 +3839,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "twilio",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3649,6 +3856,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "unbounce",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3665,6 +3873,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "varicent",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3683,6 +3892,7 @@
   ],
   "sector": null,
   "slug": "visa",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3699,6 +3909,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "visier",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3715,6 +3926,7 @@
   "program_ids": [],
   "sector": "media",
   "slug": "wattpad",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3731,6 +3943,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "wave",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3747,6 +3960,7 @@
   "program_ids": [],
   "sector": "fintech",
   "slug": "wealthsimple",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3763,6 +3977,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "webflow",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3779,6 +3994,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "workleap",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3795,6 +4011,7 @@
   "program_ids": [],
   "sector": "software",
   "slug": "zip",
+  "typical_open": null,
   "website": "",
   "window": null
  },
@@ -3811,6 +4028,7 @@
   "program_ids": [],
   "sector": "security",
   "slug": "zscaler",
+  "typical_open": null,
   "website": "",
   "window": null
  }
