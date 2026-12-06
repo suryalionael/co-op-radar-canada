@@ -261,3 +261,23 @@ def test_page_that_changes_every_day_never_alerts() -> None:
     days = [(day(i), [record(page(status=f"version {i}"))]) for i in range(5)]
     _, changes = build_program_watch(PROGRAMS, days)
     assert changes == []
+
+
+# Patterns from the Nov 24 – Dec 6 dry run: markup changes that left the content as it was.
+def test_link_and_control_text_are_not_changes() -> None:
+    before = "<main><p>Look for postings on our career portal<span>Opens a new website in a new window</span> soon.</p>"
+    before += "<div>Menu</div><p>Summer roles open in January.</p></main>"
+    after = "<main><p>Look for postings on our career portal soon.</p><p>Summer roles open in January.</p></main>"
+    assert main_text(before) == main_text(after)
+
+
+def test_new_rules_apply_to_stored_history() -> None:
+    old_text = "Summer roles open in January.\nMenu"  # stored before the control-line rule existed
+    new_text = "Summer roles open in January."
+
+    def stored(text: str) -> dict[str, object]:  # as written on the fetch day, hash and all
+        return {"program_id": "bigbank_summer", "ok": True, "text": text, "hash": content_hash(text)}
+
+    days = [(day(i), [stored(old_text if i < 2 else new_text)]) for i in range(4)]
+    _, changes = build_program_watch(PROGRAMS, days)
+    assert changes == []
