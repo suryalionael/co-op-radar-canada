@@ -94,6 +94,16 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
               : "No student postings recorded yet."}
           </p>
         )}
+        {company.typical_open && (
+          <p className="mt-3 max-w-[58ch] text-sm">
+            Their student postings usually stay up for about{" "}
+            <strong className="figures">{company.typical_open.days} days</strong>{" "}
+            <span className="text-muted">
+              (the middle value of <span className="figures">{company.typical_open.closed}</span> postings that have closed).
+              Apply early.
+            </span>
+          </p>
+        )}
       </section>
 
       <section aria-labelledby="open" className="mt-10">

@@ -47,6 +47,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {asOf ? (
                 <>
                   <strong className="font-bold text-rail-fg">{meta.counts.open_student_postings}</strong> open roles<span className="mx-2" aria-hidden="true">·</span>
+                  {meta.counts.new_today ? (
+                    <>
+                      <strong className="font-bold text-signal">{meta.counts.new_today}</strong> new today
+                      <span className="mx-2" aria-hidden="true">·</span>
+                    </>
+                  ) : null}
                   <strong className="font-bold text-rail-fg">{meta.counts.employers_with_postings}</strong>{" "}
                   companies hiring<span className="mx-2" aria-hidden="true">·</span>updated {formatDay(asOf)}
                 </>
