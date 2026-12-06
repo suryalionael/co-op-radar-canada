@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+from typing import Any
 
 from pipeline.calendar_feed import escape, fold, next_start, programs_ics, windows_ics
 
@@ -42,7 +43,7 @@ def test_windows_feed() -> None:
 
 
 def test_programs_feed_only_lists_programs_with_a_date() -> None:
-    programs = [
+    programs: list[dict[str, Any]] = [
         {"program_id": "rbc", "name": "RBC Summer", "url": "https://rbc.example/jobs", "expected_open": "2027-01-15",
          "expected_open_src": "last year's opening"},
         {"program_id": "td", "name": "TD", "url": "https://td.example", "expected_open": None},
