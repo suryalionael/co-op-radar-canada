@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { alertsEnabled } from "@/lib/alerts";
 
 const LINKS = [
   { href: "/", label: "Jobs" },
   { href: "/companies/", label: "Companies" },
   { href: "/programs/", label: "Programs" },
+  ...(alertsEnabled ? [{ href: "/alerts/", label: "Alerts" }] : []),
   { href: "/about/", label: "About" },
 ];
 

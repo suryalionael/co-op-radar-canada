@@ -4,6 +4,7 @@ import MiniSearch from "minisearch";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Cross } from "./Icons";
 import { JobRow } from "./JobRow";
+import { alertsEnabled, alertsHref } from "@/lib/alerts";
 import { TimetableHead } from "./TimetableHead";
 import { compareTerms, daysBetween, offersDuration, PROVINCES, REMOTE_LABELS, TRACKS } from "@/lib/format";
 import type { Posting, RemoteMode } from "@/lib/types";
@@ -292,11 +293,18 @@ export function JobBoard({
               <span className="figures">{results.length}</span> {results.length === 1 ? "role" : "roles"}
               {active > 0 ? " match" : " open now"}
             </h2>
-            {active > 0 && (
-              <button type="button" onClick={() => update(EMPTY)} className="min-h-11 text-sm font-bold text-link underline">
-                Clear filters
-              </button>
-            )}
+            <span className="flex flex-wrap items-baseline gap-x-5">
+              {alertsEnabled && (
+                <a href={alertsHref(filters)} className="min-h-11 text-sm font-bold text-link underline">
+                  Email me new matches
+                </a>
+              )}
+              {active > 0 && (
+                <button type="button" onClick={() => update(EMPTY)} className="min-h-11 text-sm font-bold text-link underline">
+                  Clear filters
+                </button>
+              )}
+            </span>
           </div>
           {hiddenUnstated > 0 && (
             <p className="mb-3 flex flex-wrap items-center gap-x-3 border-[1.5px] border-signal bg-surface px-4 py-2.5 text-sm">

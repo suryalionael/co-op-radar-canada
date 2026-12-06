@@ -1,0 +1,6 @@
+# Installed by the Function App's remote build (Flex Consumption, Python 3.12).
+azure-functions==1.21.3
+azure-identity==1.19.0
+azure-data-tables==12.6.0
+azure-communication-email==1.0.0
+pyodbc==5.2.0

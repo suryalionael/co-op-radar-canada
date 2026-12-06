@@ -18,6 +18,10 @@ dev = [
     "mypy>=1.11",
     "types-PyYAML",
 ]
+azure = [  # the warehouse loader (pipeline/warehouse.py); the site never needs these
+    "pyodbc>=5.1",
+    "azure-identity>=1.17",
+]
 
 [tool.ruff]
 line-length = 120
@@ -26,18 +30,27 @@ target-version = "py312"
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "SIM"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["pipeline", "cooprad"]
+
 [tool.mypy]
 python_version = "3.12"
 strict = true
-files = ["pipeline", "scripts", "tests"]
+files = ["pipeline", "scripts", "tests", "cloud/functions"]
+mypy_path = "cloud/functions"
 plugins = ["pydantic.mypy"]
 
 [[tool.mypy.overrides]]
-module = ["coverage_spike", "reference_list_coverage", "check_board_tokens", "pyarrow", "pyarrow.*", "duckdb"]
+module = ["coverage_spike", "reference_list_coverage", "check_board_tokens", "pyarrow", "pyarrow.*", "duckdb", "azure.*", "pyodbc"]
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["function_app"]  # thin Azure Functions glue; azure.functions is not installed for tests
+disallow_untyped_decorators = false
 
 [tool.setuptools.packages.find]
 include = ["pipeline*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["cloud/functions"]
