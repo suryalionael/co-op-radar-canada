@@ -4,11 +4,14 @@ from __future__ import annotations
 
 from typing import Any
 
+from pipeline.extract.disclosures import extract_disclosures
 from pipeline.extract.duration import extract_duration
+from pipeline.extract.pay import extract_pay
 from pipeline.extract.province import extract_location
 from pipeline.extract.role_type import extract_role_type
 from pipeline.extract.term import extract_term
 from pipeline.extract.track import extract_track
+from pipeline.extract.work_auth import extract_work_auth
 from pipeline.models import RawPosting
 from pipeline.sources import job_fields
 from pipeline.text import html_to_text
@@ -78,6 +81,19 @@ def extract_posting(raw: RawPosting, description_html: str) -> dict[str, Any]:
         evidence["is_student_role"] = role.evidence  # the exact span
         evidence["role_type_field"] = role.field  # employment_type, title or description
 
+    pay = extract_pay(description)
+    if pay:
+        evidence["pay"] = pay.evidence
+        evidence["pay_context"] = quote_context(pay.evidence, description) or pay.evidence
+    work_auth, work_auth_evidence = extract_work_auth(description)
+    if work_auth_evidence:
+        evidence["work_auth"] = work_auth_evidence
+    disclosures = extract_disclosures(description)
+    if disclosures.vacancy_evidence:
+        evidence["vacancy"] = disclosures.vacancy_evidence
+    if disclosures.ai_evidence:
+        evidence["ai_screening"] = disclosures.ai_evidence
+
     return {
         "in_canada": location.in_canada,
         "province": location.province,
@@ -100,4 +116,11 @@ def extract_posting(raw: RawPosting, description_html: str) -> dict[str, Any]:
         "team": job.team,
         "workplace_type_raw": job.workplace_type_raw,
         "posted_on": job.posted_on,
+        "pay_min": pay.min if pay else None,
+        "pay_max": pay.max if pay else None,
+        "pay_period": pay.period if pay else None,
+        "pay_currency": pay.currency if pay else None,
+        "work_auth": work_auth,
+        "existing_vacancy": disclosures.existing_vacancy,
+        "ai_screening": disclosures.ai_screening,
     }

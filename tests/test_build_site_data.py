@@ -356,3 +356,40 @@ def test_researched_months_win_and_are_labelled(tmp_path: Path) -> None:
     build(processed, out, companies, tmp_path / "none.jsonl", today=dt.date(2026, 10, 15))
     soon = {c["slug"]: c["badge"] for c in json.loads((out / "companies.json").read_text())}
     assert soon["nodata"] == "soon"  # a month before Nov-Jan opens
+
+
+def test_pay_work_auth_and_disclosures_reach_the_site(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    write_postings(
+        [
+            posting(
+                "p", pay_min=34.0, pay_max=36.0, pay_period="hour", pay_currency="CAD", work_auth="citizen_pr",
+                existing_vacancy=True, ai_screening=False,
+                evidence={"pay": "$34-$36/hour CAD", "pay_context": "Pay is $34-$36/hour CAD.",
+                          "work_auth": "Citizens only.",
+                          "vacancy": "This posting is for an existing vacancy.", "role_type_field": "title"},
+            ),
+            posting("q"),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    rows = {r["id"]: r for r in json.loads((out / "postings.json").read_text())}
+    p = rows["p"]
+    assert (p["pay_min"], p["pay_max"], p["pay_period"], p["pay_currency"]) == (34.0, 36.0, "hour", "CAD")
+    assert (p["work_auth"], p["existing_vacancy"], p["ai_screening"]) == ("citizen_pr", True, False)
+    assert set(p["evidence"]) == {"pay", "pay_context", "work_auth", "vacancy"}  # internal keys stay out
+    q = rows["q"]
+    assert q["pay_min"] is None and q["work_auth"] is None and q["existing_vacancy"] is None
+
+
+def test_older_parquet_without_fact_columns_still_builds(tmp_path: Path) -> None:
+    from pipeline.build_site_data import FACT_FIELDS
+
+    processed, out, employers = setup(tmp_path)
+    write_postings([posting("a")], processed / "postings.parquet")
+    table = pq.read_table(processed / "postings.parquet")
+    pq.write_table(table.drop_columns(FACT_FIELDS), processed / "postings.parquet")
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    [row] = json.loads((out / "postings.json").read_text())
+    assert all(row[f] is None for f in FACT_FIELDS)

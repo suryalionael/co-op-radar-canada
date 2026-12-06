@@ -59,12 +59,25 @@ POSTING_FIELDS = [
     "first_seen",
     "last_seen",
     "evidence",
+    "pay_min",
+    "pay_max",
+    "pay_period",
+    "pay_currency",
+    "work_auth",
+    "existing_vacancy",
+    "ai_screening",
 ]
+FACT_FIELDS = ["pay_min", "pay_max", "pay_period", "pay_currency", "work_auth", "existing_vacancy", "ai_screening"]
+EVIDENCE_KEYS = (
+    "term", "term_context", "term_dates", "term_ambiguous", "duration", "duration_context",
+    "pay", "pay_context", "work_auth", "vacancy", "ai_screening",
+)  # fmt: skip
 
 DEFAULTS = {  # columns added after the first processed files
     "duration_is_range": "FALSE",
     "term_status": "NULL",
     "flag_term_in_past": "FALSE",
+    **dict.fromkeys(FACT_FIELDS, "NULL"),
 }
 
 
@@ -122,11 +135,7 @@ def build_postings(con: duckdb.DuckDBPyConnection, processed: Path, employers: d
             | {
                 "employer": employer.get("name", row["employer_id"]),
                 "sector": employer.get("sector"),
-                "evidence": {
-                    k: evidence[k]
-                    for k in ("term", "term_context", "term_dates", "term_ambiguous", "duration", "duration_context")
-                    if k in evidence
-                },
+                "evidence": {k: evidence[k] for k in EVIDENCE_KEYS if k in evidence},
             }
         )
     return out

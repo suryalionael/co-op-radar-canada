@@ -52,6 +52,22 @@ CREATE TABLE radar.postings (
 );
 GO
 
+-- Facts read from the posting text (added Dec 2026); columns are added to older tables in place.
+IF COL_LENGTH('radar.postings', 'pay_min') IS NULL ALTER TABLE radar.postings ADD pay_min DECIMAL(10, 2) NULL;
+GO
+IF COL_LENGTH('radar.postings', 'pay_max') IS NULL ALTER TABLE radar.postings ADD pay_max DECIMAL(10, 2) NULL;
+GO
+IF COL_LENGTH('radar.postings', 'pay_period') IS NULL ALTER TABLE radar.postings ADD pay_period NVARCHAR(8) NULL;
+GO
+IF COL_LENGTH('radar.postings', 'pay_currency') IS NULL ALTER TABLE radar.postings ADD pay_currency NVARCHAR(3) NULL;
+GO
+IF COL_LENGTH('radar.postings', 'work_auth') IS NULL ALTER TABLE radar.postings ADD work_auth NVARCHAR(24) NULL;
+GO
+IF COL_LENGTH('radar.postings', 'existing_vacancy') IS NULL ALTER TABLE radar.postings ADD existing_vacancy BIT NULL;
+GO
+IF COL_LENGTH('radar.postings', 'ai_screening') IS NULL ALTER TABLE radar.postings ADD ai_screening BIT NULL;
+GO
+
 IF OBJECT_ID('radar.program_pages') IS NULL
 CREATE TABLE radar.program_pages (
     program_id      NVARCHAR(100)  NOT NULL PRIMARY KEY,
