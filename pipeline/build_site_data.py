@@ -19,6 +19,8 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import re
+import statistics
 from pathlib import Path
 from typing import Any
 
@@ -235,6 +237,63 @@ def student_first_seen(con: duckdb.DuckDBPyConnection, processed: Path) -> dict[
     return {eid: [d for d in ds if d != min(ds)] for eid, ds in dates.items()}
 
 
+_TITLE_NOISE = re.compile(
+    r"\b(?:winter|spring|summer|fall|autumn|20\d\d|\d{1,2}\s*-?\s*(?:months?|mos?)|term|session)\b", re.I
+)
+MIN_CLOSED_FOR_TYPICAL = 3
+
+
+def normalise_title(title: str) -> str:
+    """A posting title without its term, year and length, so next season's copy of a role matches it."""
+    return " ".join(re.findall(r"[a-z0-9+#]+", _TITLE_NOISE.sub(" ", title.casefold())))
+
+
+def posting_history(
+    con: duckdb.DuckDBPyConnection, processed: Path
+) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, int]]]:
+    """Two signals from every Canadian student posting ever seen, open or closed.
+
+    - reposts: for each open posting, how many earlier postings at the same company had the same
+      title (without term, year and length), and the first day one appeared.
+    - typical days open: per company, the median days a closed posting stayed up, from at least
+      MIN_CLOSED_FOR_TYPICAL postings. Postings found on the day a board was first read are left
+      out, because we don't know when they really went up.
+    """
+    path = processed / "postings.parquet"
+    if not path.exists():
+        return {}, {}
+    rows = _rows(
+        con,
+        f"""SELECT id, employer_id, title, first_seen, last_seen, status FROM read_parquet('{path.as_posix()}')
+        WHERE in_canada AND is_student_role ORDER BY first_seen, id""",
+    )
+    first_read: dict[str, dt.date] = {}
+    by_title: dict[tuple[str, str], list[dict[str, Any]]] = {}
+    for r in rows:
+        first_read[r["employer_id"]] = min(first_read.get(r["employer_id"], r["first_seen"]), r["first_seen"])
+        by_title.setdefault((r["employer_id"], normalise_title(r["title"])), []).append(r)
+
+    reposts: dict[str, dict[str, Any]] = {}
+    for group in by_title.values():
+        for r in group:
+            if r["status"] != "open":
+                continue
+            earlier = [g for g in group if g["first_seen"] < r["first_seen"]]
+            if earlier:
+                reposts[r["id"]] = {"count": len(earlier), "since": earlier[0]["first_seen"].isoformat()}
+
+    spans: dict[str, list[int]] = {}
+    for r in rows:
+        if r["status"] == "closed" and r["first_seen"] != first_read[r["employer_id"]]:
+            spans.setdefault(r["employer_id"], []).append((r["last_seen"] - r["first_seen"]).days + 1)
+    typical = {
+        eid: {"days": round(statistics.median(days)), "closed": len(days)}
+        for eid, days in spans.items()
+        if len(days) >= MIN_CLOSED_FOR_TYPICAL
+    }
+    return reposts, typical
+
+
 def _basis(n_postings: int, n_opens: int, span: str) -> str:
     """ "from 6 postings, 2025–2026", plus program opening dates when there are any."""
     parts = [f"{n_postings} posting{'s' * (n_postings != 1)}"] if n_postings else []
@@ -248,6 +307,7 @@ def build_companies(
     programs: list[Any],
     dates: dict[str, list[dt.date]],
     today: dt.date,
+    typical: dict[str, dict[str, int]] | None = None,
 ) -> list[Any]:
     """One record per company row (already filtered to show = yes), with its open postings and calendar."""
     open_ids: dict[str, list[str]] = {}
@@ -285,6 +345,7 @@ def build_companies(
                 "hiring_note": c["hiring_note"],
                 "hiring_source": c["hiring_source"],
                 "badge": badge(window, len(ids), today),
+                "typical_open": (typical or {}).get(eid),  # {"days", "closed"}, or None
             }
         )
     return sorted(out, key=lambda c: (BADGE_ORDER[c["badge"]], -c["open_count"], c["name"].casefold()))
@@ -312,8 +373,11 @@ def build(
     ]
     programs = build_programs(con, processed)
     days = last_fetch_days(run_log)
+    reposts, typical = posting_history(con, processed)
+    for p in postings:
+        p["reposts"] = reposts.get(p["id"])
     companies = build_companies(
-        rows, postings, programs["programs"], student_first_seen(con, processed), today or dt.date.today()
+        rows, postings, programs["programs"], student_first_seen(con, processed), today or dt.date.today(), typical
     )
     meta = {
         "data_as_of": days,
@@ -325,6 +389,8 @@ def build(
             "employer_boards_tracked": sum(1 for c in rows if c["board_type"]),
             "programs_watched": len(programs["programs"]),
             "companies": len(companies),
+            "new_today": sum(p["first_seen"] == days["postings"] for p in postings),
+            "pay_stated": sum(p["pay_min"] is not None for p in postings),
         },
     }
     if data_root is not None and (data_root / "raw").is_dir():  # no checkout means no text: keep what we have

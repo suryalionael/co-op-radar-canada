@@ -393,3 +393,51 @@ def test_older_parquet_without_fact_columns_still_builds(tmp_path: Path) -> None
     build(processed, out, employers, tmp_path / "none.jsonl")
     [row] = json.loads((out / "postings.json").read_text())
     assert all(row[f] is None for f in FACT_FIELDS)
+
+
+def test_history_reposts_typical_days_and_new_today(tmp_path: Path) -> None:
+    from pipeline.build_site_data import normalise_title
+
+    assert normalise_title("Software Developer Co-op (Summer 2026, 4 months)") == normalise_title(
+        "Software Developer Co-op - Fall 2027 - 8-month term"
+    )
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            # The first day the board was read: a backlog, left out of the typical days.
+            posting("backlog", title="Old", first_seen=d(2026, 1, 1), last_seen=d(2026, 3, 1), status=Status.closed),
+            posting("c1", title="Data Co-op (Summer 2026)", first_seen=d(2026, 2, 1), last_seen=d(2026, 2, 10),
+                    status=Status.closed),
+            posting("c2", title="Data Co-op Fall 2026", first_seen=d(2026, 6, 1), last_seen=d(2026, 6, 20),
+                    status=Status.closed),
+            posting("c3", title="Platform", first_seen=d(2026, 8, 1), last_seen=d(2026, 8, 30), status=Status.closed),
+            posting("open", title="Data Co-op (Summer 2027)", first_seen=d(2026, 12, 6), last_seen=d(2026, 12, 6)),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    run_log = tmp_path / "run_log.jsonl"
+    run_log.write_text(json.dumps({"command": "fetch-postings", "day": "2026-12-06"}) + "\n")
+    meta = build(processed, out, employers, run_log, today=d(2026, 12, 6))
+    [p] = json.loads((out / "postings.json").read_text())
+    assert p["reposts"] == {"count": 2, "since": "2026-02-01"}
+    [company] = json.loads((out / "companies.json").read_text())
+    assert company["typical_open"] == {"days": 20, "closed": 3}  # median of 10, 20 and 30 days
+    assert meta["counts"]["new_today"] == 1
+
+
+def test_typical_days_need_three_closed_postings(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            posting("first", first_seen=d(2026, 1, 1), last_seen=d(2026, 1, 1), status=Status.closed),
+            posting("c1", title="A", first_seen=d(2026, 2, 1), last_seen=d(2026, 2, 10), status=Status.closed),
+            posting("c2", title="B", first_seen=d(2026, 3, 1), last_seen=d(2026, 3, 10), status=Status.closed),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    [company] = json.loads((out / "companies.json").read_text())
+    assert company["typical_open"] is None
+    assert all(p["reposts"] is None for p in json.loads((out / "postings.json").read_text()))
