@@ -228,7 +228,11 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
                 <strong className="figures">
                   {p.reposts.count} {p.reposts.count === 1 ? "time" : "times"}
                 </strong>{" "}
-                before, first on <span className="figures">{formatDay(p.reposts.since)}</span>.
+                before, first on{" "}
+                <span className="figures">
+                  {formatDay(p.reposts.since)}, {p.reposts.since.slice(0, 4)}
+                </span>
+                .
               </li>
             )}
             {company?.typical_open && (
