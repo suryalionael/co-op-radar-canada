@@ -119,7 +119,7 @@ SENTENCE_END = re.compile(r"[.!?;\n•]")
 # being completed may sit up to ~160 characters back, after a list of fields: "on track to complete a
 # Bachelor's degree in Computer Science, Mathematics, ... or Data Science between Fall 2028".
 GRADUATION_BEFORE = re.compile(
-    r"\b(?:graduat\w*|convocation|diplôm\w*|expected to (?:complete|finish))\b[^.!?;\n•]{0,60}$"
+    r"\b(?:graduat\w*|convocation|diplôm\w*|fin d['’]études|expected to (?:complete|finish))\b[^.!?;\n•]{0,60}$"
     r"|\b(?:complet\w*|finish\w*|earn\w*) (?:a |an |your |their )?(?:\w+['’]?s? )?degree\b[^.!?;\n•]{0,160}$",
     re.IGNORECASE,
 )

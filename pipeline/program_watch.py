@@ -64,7 +64,14 @@ VOLATILE = [
     re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.IGNORECASE),
     re.compile(r"\b(?=[0-9a-f]*\d)(?=[0-9a-f]*[a-f])[0-9a-f]{16,}\b", re.IGNORECASE),
     re.compile(r"\b\d{6,}\b"),
+    # screen-reader link text, added or dropped when a site changes its link markup (Canada Life, Nov 25)
+    re.compile(r"opens?\s+(?:in\s+)?a\s+new\s+(?:website|window|tab)(?:\s+in\s+a\s+new\s+(?:window|tab))?", re.I),
 ]
+# Lines that are only page controls, not content (PwC dropped a "Menu" line on Nov 27)
+CONTROL_LINE = re.compile(
+    r"(?:open |close |main )?menu|close|search|back to top|skip to (?:main )?content|toggle navigation",
+    re.IGNORECASE,
+)
 
 
 class _MainText(HTMLParser):
@@ -108,12 +115,18 @@ def main_text(html: str) -> str:
     parser = _MainText()
     parser.feed(html)
     parser.close()
+    return clean_lines("".join(parser.parts))
+
+
+def clean_lines(text: str) -> str:
+    """Drop volatile content and control-only lines. Re-run on stored text when the history is
+    replayed, so a new rule applies to every past day and its first day is not a change."""
     lines = []
-    for line in "".join(parser.parts).splitlines():
+    for line in text.splitlines():
         for pattern in VOLATILE:
             line = pattern.sub(" ", line)
         line = re.sub(r"\s+", " ", line).strip()
-        if line and re.search(r"\w", line):
+        if line and re.search(r"\w", line) and not CONTROL_LINE.fullmatch(line):
             lines.append(line)
     return "\n".join(lines)
 
@@ -191,6 +204,8 @@ def build_program_watch(
             s["checked"], s["ok"] = day, bool(r["ok"])
             if not r["ok"]:
                 continue
+            text = clean_lines(r["text"] or "")
+            r = r | {"text": text, "hash": content_hash(text)}
             if s["hash"] is None or r["hash"] == s["hash"]:
                 # First check, or the page is back to its confirmed version: any one-day blip is dropped.
                 s["hash"], s["text"], s["pending"] = r["hash"], r["text"], None

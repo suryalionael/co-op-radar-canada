@@ -83,6 +83,12 @@ def test_month_and_year_terms(title: str, description: str, terms: list[str]) ->
             "Avec une date de graduation prévue entre décembre 2027 et l'été 2028.",
             ["Summer 2027"],
         ),
+        (
+            "Stagiaire en ingénierie d'industrialisation (été 2027)",
+            "Baccalauréat en génie mécanique, avec une fin d'études prévue entre décembre 2027 et l'été 2028 "
+            "(obligatoire).",
+            ["Summer 2027"],
+        ),
         # A degree mentioned in passing does not hide a real term.
         ("Intern", "Students pursuing a degree can join our Summer 2027 internship.", ["Summer 2027"]),
         # No year, or a year with no season: no term (#10 item 4).
