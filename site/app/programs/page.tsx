@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CalendarLinks } from "@/components/CalendarLinks";
 import { EvidenceQuote } from "@/components/EvidenceQuote";
 import { ArrowUpRight } from "@/components/Icons";
 import { getMeta, getPrograms } from "@/lib/data";
@@ -27,6 +28,7 @@ export default function ProgramsPage() {
           appear. We check these pages every day and record the day each one changes. A change is a hint, not an
           opening: open the page to see what&rsquo;s new.
         </p>
+        <CalendarLinks feed="programs" what="expected program openings" />
       </div>
 
       {programs.length === 0 ? (
