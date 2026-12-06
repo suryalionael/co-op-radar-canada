@@ -11,7 +11,15 @@ export interface Evidence {
   term_ambiguous?: string; // e.g. "Spring 2027": named in the posting but means different months at different schools
   duration?: string;
   duration_context?: string;
+  pay?: string; // the amounts as written, e.g. "$34-$36/hour CAD"
+  pay_context?: string;
+  work_auth?: string; // the sentence that says who may apply
+  vacancy?: string; // Ontario disclosure: is this an existing vacancy
+  ai_screening?: string; // Ontario disclosure: is AI used to screen applicants
 }
+
+/** Who may apply, read from the posting. Absent when the posting doesn't say. */
+export type WorkAuth = "citizen_pr" | "clearance" | "no_sponsorship" | "export_control";
 
 export interface Posting {
   id: string;
@@ -38,6 +46,14 @@ export interface Posting {
   first_seen: string;
   last_seen: string;
   evidence: Evidence;
+  // Facts read from the posting text; null when it doesn't say. Absent in older data.
+  pay_min?: number | null;
+  pay_max?: number | null;
+  pay_period?: "hour" | "week" | "month" | "year" | null;
+  pay_currency?: "CAD" | null;
+  work_auth?: WorkAuth | null;
+  existing_vacancy?: boolean | null;
+  ai_screening?: boolean | null;
 }
 
 export interface ProgramStatus {
