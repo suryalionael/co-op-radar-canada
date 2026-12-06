@@ -296,6 +296,79 @@ def posting_history(
     return reposts, typical
 
 
+MIN_FOR_MEDIAN = 3
+
+
+def _count(values: list[Any]) -> list[dict[str, Any]]:
+    counts: dict[Any, int] = {}
+    for v in values:
+        counts[v] = counts.get(v, 0) + 1
+    return [{"key": k, "n": n} for k, n in sorted(counts.items(), key=lambda kv: (-kv[1], str(kv[0])))]
+
+
+def build_stats(con: duckdb.DuckDBPyConnection, processed: Path, names: dict[str, str]) -> dict[str, Any]:
+    """The season so far, from every Canadian student posting seen at a company shown on the site.
+
+    Every number is a count or a median of what the postings say; a median needs MIN_FOR_MEDIAN
+    postings. New postings per week leave out the day each board was first read (its backlog).
+    """
+    path = processed / "postings.parquet"
+    if not path.exists():
+        return {"since": None, "postings": 0}
+    columns = {row["column_name"] for row in _rows(con, f"DESCRIBE SELECT * FROM read_parquet('{path.as_posix()}')")}
+    facts = ", ".join(f if f in columns else f"NULL AS {f}" for f in FACT_FIELDS)
+    rows = [
+        r
+        for r in _rows(
+            con,
+            f"""SELECT id, employer_id, first_seen, status, terms, provinces, duration_options_months, track, {facts}
+            FROM read_parquet('{path.as_posix()}') WHERE in_canada AND is_student_role ORDER BY first_seen, id""",
+        )
+        if r["employer_id"] in names
+    ]
+    if not rows:
+        return {"since": None, "postings": 0}
+    first_read: dict[str, dt.date] = {}
+    for r in rows:
+        first_read.setdefault(r["employer_id"], r["first_seen"])  # rows are in first_seen order
+    weeks: dict[dt.date, int] = {}
+    for r in rows:
+        if r["first_seen"] != first_read[r["employer_id"]]:
+            monday = r["first_seen"] - dt.timedelta(days=r["first_seen"].weekday())
+            weeks[monday] = weeks.get(monday, 0) + 1
+
+    hourly: dict[str, list[float]] = {}
+    for r in rows:
+        if r["pay_period"] == "hour" and r["pay_min"] is not None and r["pay_currency"] in ("CAD", None):
+            hourly.setdefault(r["track"], []).append((r["pay_min"] + r["pay_max"]) / 2)
+    pay_by_track = [
+        {"key": track, "median": round(statistics.median(v), 2), "n": len(v)}
+        for track, v in sorted(hourly.items(), key=lambda kv: -len(kv[1]))
+        if len(v) >= MIN_FOR_MEDIAN
+    ]
+    all_hourly = [v for vs in hourly.values() for v in vs]
+    employers = _count([r["employer_id"] for r in rows])[:10]
+    return {
+        "since": rows[0]["first_seen"].isoformat(),
+        "postings": len(rows),
+        "open": sum(r["status"] == "open" for r in rows),
+        "weekly": [{"week": w.isoformat(), "n": n} for w, n in sorted(weeks.items())],
+        "terms": _count([t for r in rows for t in (r["terms"] or [])]),
+        "lengths": _count([_jsonable(m) for r in rows for m in (r["duration_options_months"] or [])]),
+        "length_stated": sum(bool(r["duration_options_months"]) for r in rows),
+        "provinces": _count([p for r in rows for p in (r["provinces"] or [])]),
+        "tracks": _count([r["track"] for r in rows]),
+        "pay_stated": sum(r["pay_min"] is not None for r in rows),
+        "pay_hourly_median": round(statistics.median(all_hourly), 2) if len(all_hourly) >= MIN_FOR_MEDIAN else None,
+        "pay_hourly_n": len(all_hourly),
+        "pay_by_track": pay_by_track,
+        "work_auth": _count([r["work_auth"] for r in rows if r["work_auth"]]),
+        "existing_vacancy": _count([r["existing_vacancy"] for r in rows if r["existing_vacancy"] is not None]),
+        "ai_screening": _count([r["ai_screening"] for r in rows if r["ai_screening"] is not None]),
+        "top_companies": [{"key": e["key"], "name": names[e["key"]], "n": e["n"]} for e in employers],
+    }
+
+
 def _basis(n_postings: int, n_opens: int, span: str) -> str:
     """ "from 6 postings, 2025–2026", plus program opening dates when there are any."""
     parts = [f"{n_postings} posting{'s' * (n_postings != 1)}"] if n_postings else []
@@ -402,7 +475,10 @@ def build(
             descriptions_dir,
         )
     out_dir.mkdir(parents=True, exist_ok=True)
-    for name, data in (("postings", postings), ("programs", programs), ("meta", meta), ("companies", companies)):
+    stats = build_stats(con, processed, {c["id"]: c["name"] for c in rows})
+    for name, data in (
+        ("postings", postings), ("programs", programs), ("meta", meta), ("companies", companies), ("stats", stats)
+    ):  # fmt: skip
         text = json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
         (out_dir / f"{name}.json").write_text(text, encoding="utf-8")
     calendar_dir = out_dir.parent / "calendar"
