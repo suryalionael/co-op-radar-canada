@@ -59,6 +59,7 @@ def test_no_pay(text: str) -> None:
         ("Interns earn from $24/hr - $70/hr including variable pay.", (24, 70, "hour", None)),
         ("The salary for this position is CA$6000 - CA$7500 monthly.", (6000, 7500, "month", "CAD")),
         ("Hourly Pay Range$52—$52 CAD", (52, 52, "hour", "CAD")),
+        ("a background check.\nHourly Rate\n $24 — $36 CAD", (24, 36, "hour", "CAD")),  # Greenhouse pay block
     ],
 )
 def test_more_layouts(text: str, expected: tuple[float, float, str, str | None]) -> None:
