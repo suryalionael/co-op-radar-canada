@@ -449,3 +449,32 @@ def test_build_writes_calendar_feeds_next_to_the_data(tmp_path: Path) -> None:
     for name in ("programs", "hiring-windows"):
         text = (tmp_path / "calendar" / f"{name}.ics").read_bytes().decode()
         assert text.startswith("BEGIN:VCALENDAR\r\n") and "DTSTAMP" not in text  # no events, no clock
+
+
+def test_season_stats(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    write_postings(
+        [
+            posting("backlog", first_seen=d(2026, 10, 1)),  # first day the board was read
+            posting("a", first_seen=d(2026, 11, 2), pay_min=30.0, pay_max=40.0, pay_period="hour", pay_currency="CAD",
+                    work_auth="citizen_pr", existing_vacancy=True),
+            posting("b", first_seen=d(2026, 11, 4), pay_min=20.0, pay_max=20.0, pay_period="hour"),
+            posting("c", first_seen=d(2026, 11, 10), status=Status.closed, pay_min=50.0, pay_max=50.0,
+                    pay_period="hour", track=Track.software),
+            posting("usd", first_seen=d(2026, 11, 10), pay_min=60.0, pay_max=60.0, pay_period="hour",
+                    pay_currency="USD"),
+            posting("other_co", employer_id="hidden", first_seen=d(2026, 11, 10)),  # not on the site
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    s = json.loads((out / "stats.json").read_text())
+    assert (s["since"], s["postings"], s["open"]) == ("2026-10-01", 5, 4)
+    assert s["weekly"] == [{"week": "2026-11-02", "n": 2}, {"week": "2026-11-09", "n": 2}]  # backlog left out
+    assert s["pay_stated"] == 4 and s["pay_hourly_n"] == 3  # the USD posting doesn't count as Canadian pay
+    assert s["pay_hourly_median"] == 35.0  # midpoints 35, 20 and 50
+    assert s["pay_by_track"] == []  # no field has 3 postings with pay
+    assert s["work_auth"] == [{"key": "citizen_pr", "n": 1}]
+    assert s["top_companies"] == [{"key": "acme", "name": "Acme Corp", "n": 5}]
+    assert s["terms"] == [{"key": "Summer 2027", "n": 5}]
