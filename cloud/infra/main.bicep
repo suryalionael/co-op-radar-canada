@@ -22,6 +22,9 @@ param sqlAdminObjectId string
 @description('Where Communication Services stores email data.')
 param emailDataLocation string = 'Canada'
 
+@description('Use the Azure SQL Database free offer. Set false where the region does not offer it: the database is then Basic (5 DTU, 2 GB), about $5 a month.')
+param sqlFreeOffer bool = true
+
 var suffix = uniqueString(resourceGroup().id)
 var storageName = take('${prefix}${suffix}', 24)
 var appName = '${prefix}-api-${suffix}'
@@ -141,14 +144,20 @@ resource sqlDatabase 'Microsoft.Sql/servers/databases@2023-08-01-preview' = {
   parent: sqlServer
   name: sqlDatabaseName
   location: location
-  sku: { name: 'GP_S_Gen5_2', tier: 'GeneralPurpose', family: 'Gen5', capacity: 2 }
-  properties: {
-    useFreeLimit: true // the Azure SQL Database free offer
-    freeLimitExhaustionBehavior: 'AutoPause' // never bill: pause until next month instead
-    autoPauseDelay: 60
-    minCapacity: json('0.5')
-    maxSizeBytes: 34359738368 // 32 GB, the free offer's limit
-  }
+  sku: sqlFreeOffer
+    ? { name: 'GP_S_Gen5_2', tier: 'GeneralPurpose', family: 'Gen5', capacity: 2 }
+    : { name: 'Basic', tier: 'Basic' }
+  properties: sqlFreeOffer
+    ? {
+        useFreeLimit: true // the Azure SQL Database free offer
+        freeLimitExhaustionBehavior: 'AutoPause' // never bill: pause until next month instead
+        autoPauseDelay: 60
+        minCapacity: json('0.5')
+        maxSizeBytes: 34359738368 // 32 GB, the free offer's limit
+      }
+    : {
+        maxSizeBytes: 2147483648 // 2 GB, the Basic limit
+      }
 }
 
 // --- Email: Communication Services with an Azure-managed sending domain ----------------------------

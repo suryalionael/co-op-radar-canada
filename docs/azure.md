@@ -22,7 +22,17 @@ for p in Microsoft.Web Microsoft.Sql Microsoft.Storage Microsoft.Communication; 
 az group create -n cooprad -l canadacentral
 ```
 
-If the student policy refuses `canadacentral`, use another region it allows (`eastus2`, `westus3`).
+Azure for Students allows only a few regions, and they differ by account: list yours with
+`az policy assignment list --disable-scope-strict-match --query "[].parameters"`. The SQL free offer is
+not available everywhere either. If the deployment in step 2 fails on the database ("not accepting
+creation of new ... SQL Database servers" or "Provisioning of free limit database is not supported"),
+delete the group, create it in another allowed region that has Flex Consumption
+(`az functionapp list-flexconsumption-locations`), and if no allowed region has the free offer, add
+`sqlFreeOffer=false` to step 2's parameters: the database is then Basic, about $5 a month.
+
+The live deployment is in `belgiumcentral` with `sqlFreeOffer=false`: in December 2026 Canada Central,
+North Central US and Norway East had no SQL capacity, and Denmark East and Belgium Central had no free
+offer.
 
 **2. Deploy everything.**
 
