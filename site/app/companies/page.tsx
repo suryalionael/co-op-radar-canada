@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { CalendarLinks } from "@/components/CalendarLinks";
 import { CompanyTable } from "@/components/CompanyTable";
 import { getCompanies, getMeta } from "@/lib/data";
 
@@ -24,6 +25,7 @@ export default function CompaniesPage() {
         </p>
       </div>
       <CompanyTable companies={companies} currentMonth={month} />
+      <CalendarLinks feed="hiring-windows" what="each company’s usual hiring months" />
       <p className="mt-6 max-w-[54ch] text-sm text-muted">
         We started reading job boards in October 2026, so most companies don&rsquo;t have enough history for a calendar
         yet. A company needs at least three postings before we draw one. The first day we read a board doesn&rsquo;t
