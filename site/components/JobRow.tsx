@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "./Icons";
+import { SaveButton } from "./SaveButton";
 import { ROW_COLUMNS } from "./TimetableHead";
 import {
   daysBetween,
@@ -108,7 +109,8 @@ export function JobRow({ posting: p, dataDate }: { posting: Posting; dataDate: s
             </abbr>
           </p>
 
-          <div className="relative z-10 flex w-full items-center justify-end md:w-auto">
+          <div className="relative z-10 flex w-full items-center justify-end gap-1 md:w-auto">
+            <SaveButton posting={p} />
             {/^https?:\/\//i.test(p.url) && (
             <a
               href={p.url}
