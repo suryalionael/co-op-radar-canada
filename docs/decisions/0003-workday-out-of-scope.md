@@ -1,6 +1,6 @@
 # 0003: Workday out of scope
 
-- **Status:** Accepted
+- **Status:** Accepted; amended by [0012](0012-workday-employer-by-employer.md) for five approved employers
 - **Date:** 2026-10-28
 - **Deciders:** Lionael Surya
 

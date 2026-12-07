@@ -30,6 +30,7 @@ from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
 from pipeline.hiring_window import badge, hiring_window, researched_window
 from pipeline.sanitize import sanitize_description
+from pipeline.sources import workday
 from pipeline.storage import read_description
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -156,6 +157,7 @@ def open_posting_hashes(con: duckdb.DuckDBPyConnection, processed: Path) -> list
         SELECT id, description_hash
         FROM read_parquet('{path.as_posix()}')
         WHERE in_canada AND is_student_role AND status = 'open'
+          AND source <> 'workday'  -- ADR 0012: facts and evidence only, never the full text
         ORDER BY id
         """,
     )
@@ -407,7 +409,9 @@ def build_companies(
                 "slug": eid,
                 "name": c["name"],
                 "sector": c["sector"] or None,
-                "board_url": BOARD_URLS[c["board_type"]].format(c["board_token"])
+                "board_url": workday.board_url(c["board_token"])
+                if c["board_type"] == "workday"
+                else BOARD_URLS[c["board_type"]].format(c["board_token"])
                 if c["board_type"] in BOARD_URLS
                 else None,
                 "open_count": len(ids),
