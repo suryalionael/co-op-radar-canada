@@ -53,7 +53,7 @@ Workday's Website Terms (workday.com/en-us/legal/site-terms.html, last updated 0
 
 ## Decision (proposed)
 
-**Approved, if the open checks below pass:** CIBC, Manulife, OTPP, PSP Investments, TMX Group and Desjardins. Their employer terms are silent on automated access, and their `robots.txt` allows the career site.
+**First proposed:** CIBC, Manulife, OTPP, PSP Investments, TMX Group and Desjardins (see the final list below). Their employer terms are silent on automated access, and their `robots.txt` allows the career site.
 
 **Excluded:** TD, Sun Life, RBC and Canada Life, because their terms forbid automated access. Even where a clause may not strictly cover the Workday host, we don't argue about it: we stay on program watch and link out.
 
@@ -70,14 +70,27 @@ It reads the way a search engine does, and never through the undocumented JSON e
 5. Stop for an employer on any 403 or 429, or on any request from the employer, and flag it for review.
 6. Label each posting with its source, and send applicants to the employer's own page.
 
-### Open checks before acceptance
+### Follow-up checks (December 7, 2026)
 
-1. Do myworkdayjobs.com career pages link to or reference Workday's Website Terms, or to other terms? Read the footer of one approved site's landing page.
-2. Does a job URL from the sitemap carry `JobPosting` structured data? Check one, using its page source.
-3. Check Desjardins's career-specific terms, beyond the general terms page.
+1. **Workday's terms don't reach the career pages.** The footer of cibc.wd3.myworkdayjobs.com/campus holds only social links and "© 2026 Workday, Inc. All rights reserved." It has no Terms, Legal or Privacy link anywhere on the page. Workday's Website Terms cover pages "that directly reference these Terms", and this page doesn't reference them. Only CIBC was checked: each employer's footer is rechecked when it is added.
+2. **The sitemap route works.** `/campus/siteMap.xml` listed 14 job URLs. The raw HTML of the first one, fetched without running scripts and so without any `/wday/cxs/` call, holds one `JobPosting` JSON-LD block with: title, `datePosted`, `validThrough`, location, `hiringOrganization`, an identifier and the full description. It has no salary or apply URL; the page URL is the apply link. Strings contain HTML entities (`&nbsp;`) that need decoding.
+3. **Desjardins forbids reproduction.** No careers-specific terms exist. Its general terms (desjardins.com/en/terms-use-legal-notes/jurisdiction.html) say: "It is prohibited to reproduce by any means whatsoever the information, data, text, software, music, sounds, photos, images, videos, communications and other materials (collectively "Content") included with the Service." Desjardins moves to **excluded**, pending written permission.
+
+### Final list
+
+**Approved on acceptance:** CIBC, Manulife, OTPP, PSP Investments and TMX Group.
+
+**Excluded:** TD, Sun Life, RBC, Canada Life and Desjardins.
+
+### What we publish for Workday postings
+
+We publish less for Workday postings than for Greenhouse, Lever and Ashby. Their terms are silent rather than permissive, so:
+
+- We publish the extracted facts (term, duration, province, pay, dates) and the short evidence sentence behind each one, with a link to the employer's page.
+- We do not publish the full description (ADR 0010's description pages). It is stored raw on the `data` branch for re-extraction only.
 
 ## Consequences
 
-- Adds six large Canadian employers, among them CIBC (one of the big five banks) and Desjardins, without touching any employer whose terms object.
-- TD, RBC and Sun Life stay out of automatic postings. The About page has to say so by name.
+- Adds five large Canadian employers, among them CIBC (one of the big five banks), without touching any employer whose terms object.
+- TD, RBC, Sun Life and Desjardins stay out of automatic postings. The About page has to say so by name.
 - `robots.txt` and the terms are rechecked whenever the employer list changes, and at least once per hiring season.
