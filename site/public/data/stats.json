@@ -1,0 +1,256 @@
+{
+ "ai_screening": [
+  {
+   "key": true,
+   "n": 62
+  }
+ ],
+ "existing_vacancy": [
+  {
+   "key": true,
+   "n": 26
+  }
+ ],
+ "length_stated": 90,
+ "lengths": [
+  {
+   "key": 4.0,
+   "n": 63
+  },
+  {
+   "key": 8.0,
+   "n": 19
+  },
+  {
+   "key": 12.0,
+   "n": 12
+  },
+  {
+   "key": 3.0,
+   "n": 3
+  },
+  {
+   "key": 16.0,
+   "n": 2
+  },
+  {
+   "key": 3.5,
+   "n": 1
+  },
+  {
+   "key": 5.0,
+   "n": 1
+  },
+  {
+   "key": 6.0,
+   "n": 1
+  }
+ ],
+ "open": 105,
+ "pay_by_track": [
+  {
+   "key": "software",
+   "median": 40.0,
+   "n": 23
+  },
+  {
+   "key": "business_ops",
+   "median": 23.5,
+   "n": 18
+  },
+  {
+   "key": "data_analytics",
+   "median": 22.0,
+   "n": 16
+  },
+  {
+   "key": "ml_ai",
+   "median": 46.25,
+   "n": 10
+  },
+  {
+   "key": "other",
+   "median": 20.0,
+   "n": 3
+  }
+ ],
+ "pay_hourly_median": 34.69,
+ "pay_hourly_n": 72,
+ "pay_stated": 84,
+ "postings": 207,
+ "provinces": [
+  {
+   "key": "ON",
+   "n": 135
+  },
+  {
+   "key": "BC",
+   "n": 36
+  },
+  {
+   "key": "QC",
+   "n": 24
+  },
+  {
+   "key": "REMOTE_CA",
+   "n": 14
+  },
+  {
+   "key": "AB",
+   "n": 2
+  },
+  {
+   "key": "SK",
+   "n": 1
+  }
+ ],
+ "since": "2026-10-29",
+ "terms": [
+  {
+   "key": "Winter 2027",
+   "n": 98
+  },
+  {
+   "key": "Summer 2027",
+   "n": 28
+  },
+  {
+   "key": "Fall 2026",
+   "n": 2
+  },
+  {
+   "key": "Summer 2028",
+   "n": 2
+  },
+  {
+   "key": "Fall 2027",
+   "n": 1
+  },
+  {
+   "key": "Summer 2024",
+   "n": 1
+  }
+ ],
+ "top_companies": [
+  {
+   "key": "equitable_bank",
+   "n": 21,
+   "name": "Equitable Bank"
+  },
+  {
+   "key": "kensington_tours",
+   "n": 19,
+   "name": "Kensington Tours"
+  },
+  {
+   "key": "lyft",
+   "n": 16,
+   "name": "Lyft"
+  },
+  {
+   "key": "geotab_internships",
+   "n": 13,
+   "name": "Geotab"
+  },
+  {
+   "key": "astera_labs",
+   "n": 12,
+   "name": "Astera Labs"
+  },
+  {
+   "key": "1password",
+   "n": 11,
+   "name": "1Password"
+  },
+  {
+   "key": "kabam",
+   "n": 9,
+   "name": "Kabam"
+  },
+  {
+   "key": "moment_energy",
+   "n": 8,
+   "name": "Moment Energy"
+  },
+  {
+   "key": "tenstorrent_university",
+   "n": 8,
+   "name": "Tenstorrent"
+  },
+  {
+   "key": "behaviour_interactive",
+   "n": 6,
+   "name": "Behaviour Interactive"
+  }
+ ],
+ "tracks": [
+  {
+   "key": "software",
+   "n": 75
+  },
+  {
+   "key": "business_ops",
+   "n": 48
+  },
+  {
+   "key": "ml_ai",
+   "n": 40
+  },
+  {
+   "key": "data_analytics",
+   "n": 24
+  },
+  {
+   "key": "other",
+   "n": 15
+  },
+  {
+   "key": "data_science",
+   "n": 4
+  },
+  {
+   "key": "data_eng",
+   "n": 1
+  }
+ ],
+ "weekly": [
+  {
+   "n": 2,
+   "week": "2026-10-26"
+  },
+  {
+   "n": 5,
+   "week": "2026-11-02"
+  },
+  {
+   "n": 9,
+   "week": "2026-11-09"
+  },
+  {
+   "n": 6,
+   "week": "2026-11-16"
+  },
+  {
+   "n": 3,
+   "week": "2026-11-23"
+  },
+  {
+   "n": 3,
+   "week": "2026-11-30"
+  }
+ ],
+ "work_auth": [
+  {
+   "key": "export_control",
+   "n": 8
+  },
+  {
+   "key": "clearance",
+   "n": 1
+  },
+  {
+   "key": "no_sponsorship",
+   "n": 1
+  }
+ ]
+}

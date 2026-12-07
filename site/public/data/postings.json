@@ -1,5 +1,6 @@
 [
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -10,16 +11,22 @@
    "term_context": "…and motivated Accounting Co-op Student to join our growing team in January 2027 and gain hands-on experience supporting our day-to-day financial…",
    "term_dates": "January 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-12-04",
   "flag_term_in_past": false,
   "id": "c16d14b8128cf751",
   "last_seen": "2026-12-06",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "energy",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -31,9 +38,11 @@
   ],
   "title": "Accounting Co-op",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4533557009"
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4533557009",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -43,16 +52,22 @@
    "term": "Summer 2027",
    "term_context": "Sales Development Representative Intern (Summer 2027, Toronto)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-12-03",
   "flag_term_in_past": false,
   "id": "72ee84aee6b7d193",
   "last_seen": "2026-12-06",
   "location_raw": "CA-Ontario-Toronto / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "ashby",
   "term": "Summer 2027",
@@ -64,25 +79,35 @@
   ],
   "title": "Sales Development Representative Intern (Summer 2027, Toronto)",
   "track": "business_ops",
-  "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221"
+  "url": "https://jobs.ashbyhq.com/snowflake/6c1db466-b22f-4f44-afd2-ff9895cec221",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Kensington Tours",
   "employer_id": "kensington_tours",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "The Range Group may use artificial intelligence throughout the recruitment process to screen, assess or select applicants for this position."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-11-30",
   "flag_term_in_past": false,
   "id": "984596a920fa3d99",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON, Canada / Kensington Back Office",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "travel",
   "source": "greenhouse",
   "term": null,
@@ -92,23 +117,34 @@
   "terms": [],
   "title": "VP, Co-op Marketing",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5312133007"
+  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5312133007",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Brave",
   "employer_id": "brave",
-  "evidence": {},
+  "evidence": {
+   "pay": "$6000.00 Canadian dollars per month",
+   "pay_context": "…tools and software solutions Competitive compensation of $6000.00 Canadian dollars per month for 4 months Great international exposure and team…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-11-23",
   "flag_term_in_past": false,
   "id": "1e281f7cc752cf22",
   "last_seen": "2026-12-06",
   "location_raw": "Canada",
+  "pay_currency": "CAD",
+  "pay_max": 6000.0,
+  "pay_min": 6000.0,
+  "pay_period": "month",
   "province": "UNKNOWN",
   "provinces": [],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": null,
@@ -118,23 +154,34 @@
   "terms": [],
   "title": "Software Development Intern - Waterloo University - Web3 Core",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/brave/jobs/8412532"
+  "url": "https://job-boards.greenhouse.io/brave/jobs/8412532",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Brave",
   "employer_id": "brave",
-  "evidence": {},
+  "evidence": {
+   "pay": "$6000.00 per month",
+   "pay_context": "…tools (Make, CMake, Ninja), or cross-compilation Compensation - $6000.00 per month for 4 months Working at Brave Industry leader in privacy, with a…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-11-23",
   "flag_term_in_past": false,
   "id": "a41a8a68899cdec1",
   "last_seen": "2026-12-06",
   "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": 6000.0,
+  "pay_min": 6000.0,
+  "pay_period": "month",
   "province": "UNKNOWN",
   "provinces": [],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": null,
@@ -144,25 +191,36 @@
   "terms": [],
   "title": "Systems Build Intern - Waterloo University year 4+ only",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/brave/jobs/8412598"
+  "url": "https://job-boards.greenhouse.io/brave/jobs/8412598",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Georgian",
   "employer_id": "georgian",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Innovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications.",
+   "vacancy": "This posting represents an active, future internship vacancy on our team."
+  },
+  "existing_vacancy": true,
   "first_seen": "2026-11-19",
   "flag_term_in_past": false,
   "id": "2a899d5017d4a804",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto Headquarters / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "ashby",
   "term": null,
@@ -172,28 +230,38 @@
   "terms": [],
   "title": "Physical AI & Robotics Intern (2027)",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228"
+  "url": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Roblox",
   "employer_id": "roblox",
   "evidence": {
+   "pay": "$52 — $52",
+   "pay_context": "…on this page may be applicable to this position. Hourly Pay Range $52 — $52 CAD Roles that are based in an office are onsite Tuesday,…",
    "term": "Summer 2027",
    "term_context": "[Summer 2027 Canada] Software Engineer Intern, Engine"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-19",
   "flag_term_in_past": false,
   "id": "a0202c608ce5b886",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver, British Columbia, Canada / Vancouver, Canada",
+  "pay_currency": "CAD",
+  "pay_max": 52.0,
+  "pay_min": 52.0,
+  "pay_period": "hour",
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "gaming",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -205,9 +273,11 @@
   ],
   "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
   "track": "software",
-  "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080"
+  "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -222,16 +292,22 @@
    "term_context": "…compliance requirements are met. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-18",
   "flag_term_in_past": false,
   "id": "b73241e9df65d10e",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -243,9 +319,11 @@
   ],
   "title": "People Operations and Payroll Co-Op",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b"
+  "url": "https://jobs.lever.co/kabam/83e8f972-f58a-4b88-bc9e-7a818b4f9a5b",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -260,16 +338,22 @@
    "term_context": "…into meaningful marketing impact. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "31001d1585f23b7a",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -281,9 +365,11 @@
   ],
   "title": "Community & Growth Marketing Co-Op",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57"
+  "url": "https://jobs.lever.co/kabam/4b3bab6c-4168-48ed-83e7-795a0ff6cd57",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -298,16 +384,22 @@
    "term_context": "…improve workflows and pipeline. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "68450690ae6f7ebc",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -319,9 +411,11 @@
   ],
   "title": "Animation Co-Op",
   "track": "other",
-  "url": "https://jobs.lever.co/kabam/50c031da-ca51-4914-8e7a-7aed72552d32"
+  "url": "https://jobs.lever.co/kabam/50c031da-ca51-4914-8e7a-7aed72552d32",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -336,16 +430,22 @@
    "term_context": "…des pipelines d’animation. Il s'agit d'un poste de 4 mois , de janvier à avril 2027 . Ce rôle est un poste à temps plein sur place , basé 5 jours par…",
    "term_dates": "janvier à avril 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "a75410f57d5b1a29",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -357,9 +457,11 @@
   ],
   "title": "Animateur Co-op",
   "track": "software",
-  "url": "https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780"
+  "url": "https://jobs.lever.co/kabam/56dfa7e6-147f-4df4-b56a-f2e3fe7f6780",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -374,16 +476,22 @@
    "term_context": "…Paid Media Marketing, and more. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-13",
   "flag_term_in_past": false,
   "id": "a8966d4a48e9e903",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -395,9 +503,11 @@
   ],
   "title": "Product Marketing Co-op",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075"
+  "url": "https://jobs.lever.co/kabam/c15f87ef-300a-4c8e-84a0-132ab5a89075",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -412,16 +522,22 @@
    "term_context": "…real ownership, not shadowing. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-11",
   "flag_term_in_past": false,
   "id": "4fbfbafe034245ad",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -433,9 +549,11 @@
   ],
   "title": "Project Coordinator Co-Op",
   "track": "software",
-  "url": "https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19"
+  "url": "https://jobs.lever.co/kabam/d8ae6abe-4199-4e29-b732-980409820c19",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -444,22 +562,29 @@
   "employer": "Equitable Bank",
   "employer_id": "equitable_bank",
   "evidence": {
+   "ai_screening": "As part of our recruitment process, EQ uses AI to help screen, assess, and/or select applicants for this position.",
    "duration": "January 2027 - April 2027",
    "duration_context": "…big opportunity. We can’t wait to get to know you! Work Term: January 2027 - April 2027 The Work Reporting to the Director, Stress Testing, TRCO, within…",
    "term": "January 2027 - April 2027",
    "term_context": "…big opportunity. We can’t wait to get to know you! Work Term: January 2027 - April 2027 The Work Reporting to the Director, Stress Testing, TRCO, within…",
    "term_dates": "January 2027 - April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-10",
   "flag_term_in_past": false,
   "id": "cb7ff9a8aeb568ad",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "lever",
   "term": "Winter 2027",
@@ -471,25 +596,37 @@
   ],
   "title": "Intern,  Stress Testing, Risk Management",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26"
+  "url": "https://jobs.lever.co/eqbank/1411252b-9a78-428f-917e-05ba38fa2c26",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Kensington Tours",
   "employer_id": "kensington_tours",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "The Range Group may use artificial intelligence throughout the recruitment process to screen, assess or select applicants for this position.",
+   "pay": "$20 per hour",
+   "pay_context": "…Details: This is a full-time, hybrid internship offering $20 per hour for 40 hours per week. We are committed to providing employment…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-11-09",
   "flag_term_in_past": false,
   "id": "856393a0d6a34ae8",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON, Canada / Kensington Back Office",
+  "pay_currency": null,
+  "pay_max": 20.0,
+  "pay_min": 20.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "travel",
   "source": "greenhouse",
   "term": null,
@@ -499,23 +636,37 @@
   "terms": [],
   "title": "BI/Data Analyst Intern",
   "track": "data_analytics",
-  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007"
+  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5289223007",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Brave",
   "employer_id": "brave",
-  "evidence": {},
+  "evidence": {
+   "pay": "$6000.00 per month",
+   "pay_context": "…tools and software solutions Competitive compensation of $6000.00 per month for 4 months. Great international exposure and team atmosphere If…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-11-07",
   "flag_term_in_past": false,
   "id": "429a113b7331a298",
   "last_seen": "2026-12-06",
   "location_raw": "Canada / Brave Canada",
+  "pay_currency": null,
+  "pay_max": 6000.0,
+  "pay_min": 6000.0,
+  "pay_period": "month",
   "province": "UNKNOWN",
   "provinces": [],
   "remote": "unknown",
+  "reposts": {
+   "count": 1,
+   "since": "2026-10-31"
+  },
   "sector": "software",
   "source": "greenhouse",
   "term": null,
@@ -525,9 +676,11 @@
   "terms": [],
   "title": "Software Engineering Intern - Waterloo University - Winter Session",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/brave/jobs/8360001"
+  "url": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -542,16 +695,22 @@
    "term_context": "…to participate in a paid full-time internship between May–August, 2027. Preferred Qualifications (A bonus, not a requirement) Previous…",
    "term_dates": "May–August, 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-06",
   "flag_term_in_past": false,
   "id": "ad8c9ef8544d2187",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -563,9 +722,11 @@
   ],
   "title": "Product Design Intern",
   "track": "business_ops",
-  "url": "https://stripe.com/jobs/search?gh_jid=8332683"
+  "url": "https://stripe.com/jobs/search?gh_jid=8332683",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -574,22 +735,29 @@
   "employer": "Equitable Bank",
   "employer_id": "equitable_bank",
   "evidence": {
+   "ai_screening": "As part of our recruitment process, EQ uses AI to help screen, assess, and/or select applicants for this position.",
    "duration": "16-week",
    "duration_context": "…make banking simpler and more rewarding for our customers. Over this 16-week internship, the intern will help uncover customer needs, shape and…",
    "term": "Winter 2027",
    "term_context": "Intern - Product Management, Winter 2027",
    "term_dates": "January - April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-05",
   "flag_term_in_past": false,
   "id": "ef9520e4045d092a",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "lever",
   "term": "Winter 2027",
@@ -601,9 +769,11 @@
   ],
   "title": "Intern - Product Management, Winter 2027",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1"
+  "url": "https://jobs.lever.co/eqbank/e4ed38f2-5de1-405f-a02d-c21f421bc7c1",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -618,16 +788,22 @@
    "term_context": "…and project development reviews. This is a 4-month position from January to April 2027. This role is a full-time, on-site position based 5 days a week at…",
    "term_dates": "January to April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-11-04",
   "flag_term_in_past": false,
   "id": "cfe9d23f48448d61",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "gaming",
   "source": "lever",
   "term": "Winter 2027",
@@ -639,9 +815,11 @@
   ],
   "title": "Operations Product Manager Co-Op",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9"
+  "url": "https://jobs.lever.co/kabam/3c37f284-4ba4-4f74-93f7-d224b910e5c9",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -651,16 +829,22 @@
    "term": "Hiver 2027",
    "term_context": "Stage rémunéré | Sur place (pas de télétravail) | [Hiver 2027] À propos de Krafton Montréal Nous sommes un studio de…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "00b96890ed191aa4",
   "last_seen": "2026-12-06",
   "location_raw": "Montréal",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "gaming",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -672,25 +856,33 @@
   ],
   "title": "Stagiaire en soutien technique TI / IT Support Intern",
   "track": "other",
-  "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8902681002"
+  "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8902681002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "ShyftLabs",
   "employer_id": "shyftlabs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "046e6b40a5b015be",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -700,25 +892,35 @@
   "terms": [],
   "title": "Business Development Intern",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/shyftlabs/402f57f4-ef06-49e2-8ec6-07bc1ea7c4ba"
+  "url": "https://jobs.lever.co/shyftlabs/402f57f4-ef06-49e2-8ec6-07bc1ea7c4ba",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "053caea8f3fc1f13",
   "last_seen": "2026-12-06",
   "location_raw": "Santa Clara, California, United States; Toronto, Ontario, Canada / Santa Clara, California, United States / Toronto, Ontario, Canada / Santa Clara / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -728,9 +930,11 @@
   "terms": [],
   "title": "GTM (FAE & Customer Success) and Product Intern",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5274249007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -742,16 +946,22 @@
    "duration": "4 month",
    "duration_context": "…drives business outcomes, this Co-Op is built for you. This is a 4 month assignment, 40 hours per week, with required on-site presence at 151…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "0b5bd27afd7274ff",
   "last_seen": "2026-12-06",
   "location_raw": "Kitchener / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -761,25 +971,33 @@
   "terms": [],
   "title": "Field Engineering Co-Op",
   "track": "software",
-  "url": "https://jobs.lever.co/acceldata/d69a1a62-284c-47d1-b74f-ea02dffad32f"
+  "url": "https://jobs.lever.co/acceldata/d69a1a62-284c-47d1-b74f-ea02dffad32f",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "TribalScale",
   "employer_id": "tribalscale",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "0d9587679215bcee",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": null,
@@ -789,9 +1007,11 @@
   "terms": [],
   "title": "Agile Software Engineer - Co-op",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/tribalscale/jobs/4687337006"
+  "url": "https://job-boards.greenhouse.io/tribalscale/jobs/4687337006",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -802,16 +1022,22 @@
    "term_context": "…seeking an Electrical Engineering Co-op to join our Engineering team starting in January 2027. In this role, you will support the development and testing of our…",
    "term_dates": "starting in January 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "12697a76f70befcb",
   "last_seen": "2026-12-06",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "energy",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -823,25 +1049,33 @@
   ],
   "title": "Electrical Engineering Co-op",
   "track": "other",
-  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4434560009"
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4434560009",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "13dc3f42b10f8bc1",
   "last_seen": "2026-12-06",
   "location_raw": "San Francisco / Toronto / California / United States",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -851,25 +1085,36 @@
   "terms": [],
   "title": "Intern - Mechanical Engineer",
   "track": "other",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/63a06836-54f4-4475-9e03-007ce5afc04c"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/63a06836-54f4-4475-9e03-007ce5afc04c",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
-  "evidence": {},
+  "evidence": {
+   "pay": "$55-70 CAD / hour",
+   "pay_context": "…relevant experience to apply. The pay range for this role is between $55-70 CAD / hour"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1512773c8a526b1d",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Canada / Toronto",
+  "pay_currency": "CAD",
+  "pay_max": 70.0,
+  "pay_min": 55.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -879,25 +1124,37 @@
   "terms": [],
   "title": "Analog Mixed Signal Engineer Intern (Toronto)",
   "track": "other",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739756005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739756005",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Cresta",
   "employer_id": "cresta",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Our use of AI in recruiting: We may use AI tools in our recruiting process, which require human review and oversight.",
+   "pay": "$30-$50 per hour",
+   "pay_context": "…in a collaborative, team-oriented environment. Perks & Benefits: $30-$50 per hour subject to taxes Lunch and Dinner can be expensed (up to $25 each)…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1ce824468c334008",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada",
+  "pay_currency": null,
+  "pay_max": 50.0,
+  "pay_min": 30.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -907,25 +1164,36 @@
   "terms": [],
   "title": "Product Design Intern for AI and Human Agents Platform",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/4476000008"
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/4476000008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
-  "evidence": {},
+  "evidence": {
+   "pay": "$35 - $55 per hour",
+   "pay_context": "…apply. Compensation and benefits The applicable hourly pay range is $35 - $55 per hour. Final rate will be specified in the offer letter. Compensation and…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "1e6c17afb91b2e2b",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver, British Columbia, Canada / Canada / Vancouver",
+  "pay_currency": null,
+  "pay_max": 55.0,
+  "pay_min": 35.0,
+  "pay_period": "hour",
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -935,25 +1203,33 @@
   "terms": [],
   "title": "Platform Applications Engineer Intern/Co-op (Tools & Validation Infrastructure)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732319005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4732319005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "211636b44b4441fb",
   "last_seen": "2026-12-06",
   "location_raw": "San Francisco / Toronto / California / United States",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -963,9 +1239,11 @@
   "terms": [],
   "title": "Intern - Controls Engineer",
   "track": "software",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/3ceb956a-f231-4238-bb2e-365515b930a7",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    8.0
@@ -977,16 +1255,22 @@
    "duration": "8 months | 8-month",
    "duration_context": "…Location: Vancouver, British Columbia, Canada (Onsite) Duration: 8 months Employment type: Internship / co-op About the role At Astera Labs,…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "22840d509d44154c",
   "last_seen": "2026-12-06",
   "location_raw": "San Jose, CA / Canada / Vancouver",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -996,26 +1280,36 @@
   "terms": [],
   "title": "System Validation Engineer Intern (Vancouver)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4729021005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "22897e327e16feaf",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada / Toronto, Ontario, Canada / Vancouver, British Columbia, Canada / Toronto / Vancouver",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON",
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1025,9 +1319,11 @@
   "terms": [],
   "title": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -1036,22 +1332,29 @@
   "employer": "Equitable Bank",
   "employer_id": "equitable_bank",
   "evidence": {
+   "ai_screening": "As part of our recruitment process, EQ uses AI to help screen, assess, and/or select applicants for this position.",
    "duration": "January - April 2027",
    "duration_context": "…big opportunity. We can’t wait to get to know you! Work Term: January - April 2027 The Intern, Credit Risk Scoring, supports the development,…",
    "term": "Winter 2027",
    "term_context": "Intern - Credit Risk, Winter 2027",
    "term_dates": "January - April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "243e127c8983cb06",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "lever",
   "term": "Winter 2027",
@@ -1063,9 +1366,11 @@
   ],
   "title": "Intern - Credit Risk, Winter 2027",
   "track": "data_analytics",
-  "url": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3"
+  "url": "https://jobs.lever.co/eqbank/de711d74-f78a-4cdd-a4a1-fdaa6e6602c3",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    8.0
@@ -1074,22 +1379,30 @@
   "employer": "Boson AI",
   "employer_id": "boson_ai",
   "evidence": {
+   "ai_screening": "Boson AI uses artificial intelligence (AI) to help screen and assess applications for this position ( we will automatically reject your application if you do not qualify for the position as an MScAC student ).",
    "duration": "8-month",
    "duration_context": "…declined. We are hiring MScAC students for the program's 8-month applied research internship, starting in May 2027; an earlier start…",
    "term": "starting in May 2027",
    "term_context": "…students for the program's 8-month applied research internship, starting in May 2027; an earlier start is possible. You will join one of the projects…",
-   "term_dates": "starting in May 2027"
+   "term_dates": "starting in May 2027",
+   "vacancy": "This posting is for an existing vacancy: a new internship position that we are hiring for in 2027."
   },
+  "existing_vacancy": true,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "2c2da8b0d3265204",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "lever",
   "term": "Summer 2027",
@@ -1101,25 +1414,36 @@
   ],
   "title": "Internship - MScAC 2027",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/bosonai/3b66f322-55eb-4c4b-9b36-028dfcdd85e9"
+  "url": "https://jobs.lever.co/bosonai/3b66f322-55eb-4c4b-9b36-028dfcdd85e9",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Waabi",
   "employer_id": "waabi",
-  "evidence": {},
+  "evidence": {
+   "pay": "$60-$65",
+   "pay_context": "…this role is: $60 USD and the Canada hourly range for this role is: $60-$65 CAD in addition to competitive perks & benefits. Waabi US Inc. and…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "338eb528a18d4d9c",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON / Pittsburgh, PA / San Francisco, CA / Canada",
+  "pay_currency": "CAD",
+  "pay_max": 65.0,
+  "pay_min": 60.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "lever",
   "term": null,
@@ -1129,25 +1453,36 @@
   "terms": [],
   "title": "2027 Intern, PhD Research Scientist",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e"
+  "url": "https://jobs.lever.co/waabi/62700386-b9db-4c78-aec3-5ef59cbe841e",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
-  "evidence": {},
+  "evidence": {
+   "pay": "CAD $45-55/hour",
+   "pay_context": "…anticipated salary range for this Canada Engineering L1 role is CAD $45-55/hour. We know that creativity and innovation happen more often when…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "37abea2df8d42c3f",
   "last_seen": "2026-12-06",
   "location_raw": "Ottawa, Canada / Canada / Toronto",
+  "pay_currency": "CAD",
+  "pay_max": 55.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1157,25 +1492,33 @@
   "terms": [],
   "title": "Firmware Engineer Intern (Ottawa)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731406005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Veeda AI",
   "employer_id": "veeda_ai",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "3d886b28f1efe98d",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "ashby",
   "term": null,
@@ -1185,25 +1528,37 @@
   "terms": [],
   "title": "Internship - Software Engineering",
   "track": "software",
-  "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb"
+  "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "pay": "$24/hr - $70/hr",
+   "pay_context": "…may vary. Compensation for all interns at Tenstorrent ranges from $24/hr - $70/hr including base and variable compensation targets. Experience,…",
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "45949c51e86b1b4d",
   "last_seen": "2026-12-06",
   "location_raw": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada / Toronto, Ontario, Canada / Santa Clara, California, United States / Toronto / United States",
+  "pay_currency": null,
+  "pay_max": 70.0,
+  "pay_min": 24.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1213,25 +1568,33 @@
   "terms": [],
   "title": "Business Operations & Program Management Intern",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Veeda AI",
   "employer_id": "veeda_ai",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "46ad1a7a752ef380",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Zürich / Seattle / California / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "ashby",
   "term": null,
@@ -1241,25 +1604,33 @@
   "terms": [],
   "title": "Internship",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/veeda-ai/31d097db-83ac-4a6d-9520-8dc29a8dbe08"
+  "url": "https://jobs.ashbyhq.com/veeda-ai/31d097db-83ac-4a6d-9520-8dc29a8dbe08",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Moment Energy",
   "employer_id": "moment_energy",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "47f2c902bff5202e",
   "last_seen": "2026-12-06",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "energy",
   "source": "greenhouse",
   "term": null,
@@ -1269,29 +1640,39 @@
   "terms": [],
   "title": "Test Engineering Co-op",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4455115009"
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4455115009",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Waabi",
   "employer_id": "waabi",
   "evidence": {
+   "pay": "$41-$53",
+   "pay_context": "…role is: $40-$52 USD and the Canada hourly range for this role is: $41-$53 CAD in addition to competitive perks & benefits. Waabi US Inc. and…",
    "term": "June 2027",
    "term_context": "…further review. - The Summer Internship is expected to start May/June 2027 and continue on a full-time basis (40 hours/week) to…",
    "term_dates": "June 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "4d669df24ba1f6e8",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON / Pittsburgh, PA / San Francisco, CA / Canada",
+  "pay_currency": "CAD",
+  "pay_max": 53.0,
+  "pay_min": 41.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "lever",
   "term": "Summer 2027",
@@ -1304,25 +1685,37 @@
   ],
   "title": "Safety Methodologies Internship/Co-op 2027",
   "track": "data_analytics",
-  "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f"
+  "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Cresta",
   "employer_id": "cresta",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Our use of AI in recruiting: We may use AI tools in our recruiting process, which require human review and oversight.",
+   "pay": "CAD $30-50/hour",
+   "pay_context": "…to prompt engineering or similar experimentation. Compensation: CAD $30-50/hour Perks: Lunch and dinner can be expensed (up to $25 each) while…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "50abc28bc7d803d4",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada (Hybrid)",
+  "pay_currency": "CAD",
+  "pay_max": 50.0,
+  "pay_min": 30.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -1332,25 +1725,36 @@
   "terms": [],
   "title": "Forward Deployed Engineering Intern (AI Agent)",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5106468008"
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/5106468008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
-  "evidence": {},
+  "evidence": {
+   "pay": "CAD $45/hour - CAD $55/hour",
+   "pay_context": "…PCIe/CXL/Ethernet is an asset. Hourly compensation ranges between CAD $45/hour - CAD $55/hour. We know that creativity and innovation happen more often when teams…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "574af7346c16d8d8",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver, BC, Canada / Canada / Vancouver",
+  "pay_currency": "CAD",
+  "pay_max": 55.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1360,25 +1764,33 @@
   "terms": [],
   "title": "Firmware Engineer Intern Summer Co-op",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739957005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "58faf2dfd0d430c6",
   "last_seen": "2026-12-06",
   "location_raw": "San Francisco / Toronto / California / United States",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -1388,25 +1800,36 @@
   "terms": [],
   "title": "Intern - Industrial Designer",
   "track": "other",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/9aa0a361-9807-404b-a87e-1460699a296d"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/9aa0a361-9807-404b-a87e-1460699a296d",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Waabi",
   "employer_id": "waabi",
-  "evidence": {},
+  "evidence": {
+   "pay": "$45-$60",
+   "pay_context": "…role is: $40- $55 USD and the Canada hourly range for this role is: $45-$60 CAD in addition to competitive perks & benefits. Waabi US Inc. and…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "5ba8676e49855a2e",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON / San Francisco, CA / Remote US / Canada",
+  "pay_currency": "CAD",
+  "pay_max": 60.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "lever",
   "term": null,
@@ -1416,9 +1839,11 @@
   "terms": [],
   "title": "Research Internship/Co-op",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb"
+  "url": "https://jobs.lever.co/waabi/0fd4e30b-9bd1-4b53-9043-6088457363cb",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": true,
   "duration_options_months": [
    8.0,
@@ -1430,20 +1855,29 @@
   "evidence": {
    "duration": "12 Months | 8 - 12 month",
    "duration_context": "Solutions Delivery Intern, Maintenance Domain, (Winter/ January 2027, 12 Months)",
+   "pay": "$24 — $36",
+   "pay_context": "…the individual's ability to pass a background check. Hourly Rate $24 — $36 CAD",
    "term": "January 2027",
    "term_context": "Solutions Delivery Intern, Maintenance Domain, (Winter/ January 2027, 12 Months)",
-   "term_dates": "January 2027"
+   "term_dates": "January 2027",
+   "vacancy": "This posting is for an existing vacancy."
   },
+  "existing_vacancy": true,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "60fc5aa1bae67877",
   "last_seen": "2026-11-26",
   "location_raw": "Oakville, Ontario - Canada / Oakville",
+  "pay_currency": "CAD",
+  "pay_max": 36.0,
+  "pay_min": 24.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -1455,25 +1889,36 @@
   ],
   "title": "Solutions Delivery Intern, Maintenance Domain, (Winter/ January 2027, 12 Months)",
   "track": "data_analytics",
-  "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5367565008"
+  "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5367565008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "ShyftLabs",
   "employer_id": "shyftlabs",
-  "evidence": {},
+  "evidence": {
+   "pay": "$20 - $30/Hr (CAD)",
+   "pay_context": "…hackathons, or technically strong personal projects. Hourly Pay $20 - $30/Hr (CAD) Why You’ll Love Working at ShyftLabs At ShyftLabs, your work…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "64604f13369444b0",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario / Canada",
+  "pay_currency": "CAD",
+  "pay_max": 30.0,
+  "pay_min": 20.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -1483,9 +1928,11 @@
   "terms": [],
   "title": "AI Engineer Intern",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd"
+  "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0,
@@ -1500,16 +1947,22 @@
    "term": "Winter 2027",
    "term_context": "Supply Chain Operations Intern - Winter 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "677df86842e11342",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal, QC / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ecommerce",
   "source": "lever",
   "term": "Winter 2027",
@@ -1521,25 +1974,37 @@
   ],
   "title": "Supply Chain Operations Intern - Winter 2027",
   "track": "business_ops",
-  "url": "https://jobs.lever.co/gomaterials/eeb48651-bf40-439e-8274-315afd1161fe"
+  "url": "https://jobs.lever.co/gomaterials/eeb48651-bf40-439e-8274-315afd1161fe",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Kensington Tours",
   "employer_id": "kensington_tours",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "The Range Group may use artificial intelligence throughout the recruitment process to screen, assess or select applicants for this position.",
+   "pay": "$20 per hour",
+   "pay_context": "…Position Details This is a full-time, hybrid internship offering $20 per hour for 40 hours per week. We are committed to providing employment…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "6a2aaa09ca3f180b",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON, Canada / Kensington Tours",
+  "pay_currency": null,
+  "pay_max": 20.0,
+  "pay_min": 20.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "travel",
   "source": "greenhouse",
   "term": null,
@@ -1549,25 +2014,33 @@
   "terms": [],
   "title": "Intern - Sales Support",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5264871007"
+  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5264871007",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "KRAFTON Montréal Studio",
   "employer_id": "krafton_montreal",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "720d0843c25ad062",
   "last_seen": "2026-12-06",
   "location_raw": "Montréal",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "gaming",
   "source": "greenhouse",
   "term": null,
@@ -1577,25 +2050,33 @@
   "terms": [],
   "title": "Stagiaire en programmation UI / UI programming intern",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002"
+  "url": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "ShyftLabs",
   "employer_id": "shyftlabs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "73d79f67f880ae9d",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -1605,9 +2086,11 @@
   "terms": [],
   "title": "Graphic Design Intern",
   "track": "data_analytics",
-  "url": "https://jobs.lever.co/shyftlabs/b9de405d-1a6b-401e-b093-6a6f81d1ecde"
+  "url": "https://jobs.lever.co/shyftlabs/b9de405d-1a6b-401e-b093-6a6f81d1ecde",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -1617,16 +2100,22 @@
    "term": "Summer 2027",
    "term_context": "Software Engineering Intern/Co-op (Canada) - Summer 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "75d20dbaf5e6f769",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver / British Columbia / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "software",
   "source": "ashby",
   "term": "Summer 2027",
@@ -1638,25 +2127,36 @@
   ],
   "title": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
   "track": "software",
-  "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2"
+  "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
-  "evidence": {},
+  "evidence": {
+   "pay": "CAD $45/hour - CAD $55/hour",
+   "pay_context": "…PCIe/CXL/Ethernet is an asset. Hourly compensation ranges between CAD $45/hour - CAD $55/hour. We know that creativity and innovation happen more often when teams…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "886f834a1e242806",
   "last_seen": "2026-12-06",
   "location_raw": "Vancouver. BC, Canada / Canada / Vancouver",
+  "pay_currency": "CAD",
+  "pay_max": 55.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1666,25 +2166,33 @@
   "terms": [],
   "title": "Firmware Engineer Intern Fall Co-op",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "99818f1d4c42e611",
   "last_seen": "2026-12-06",
   "location_raw": "San Francisco / Toronto / California / United States",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -1694,25 +2202,33 @@
   "terms": [],
   "title": "Intern - Electrical Engineer",
   "track": "other",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/004ff3a2-7e38-4959-8bd7-48489cbc78f4",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9e3ef444d22b16fc",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1722,25 +2238,33 @@
   "terms": [],
   "title": "Physical Design Engineer Intern (Toronto)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731401005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731401005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Yotta Labs",
   "employer_id": "yotta_labs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9efb00d401390612",
   "last_seen": "2026-12-06",
   "location_raw": "United States / Hong Kong / Canada / Singapore",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "REMOTE_CA",
   "provinces": [
    "REMOTE_CA"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "ashby",
   "term": null,
@@ -1750,25 +2274,33 @@
   "terms": [],
   "title": "Research Engineer Intern - AI Systems",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3"
+  "url": "https://jobs.ashbyhq.com/yotta/09821a51-fbe6-42a7-a566-0d2b5d40fae3",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "9f5a2e68b3fea647",
   "last_seen": "2026-12-06",
   "location_raw": "San Francisco / Toronto / California / United States",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -1778,25 +2310,33 @@
   "terms": [],
   "title": "Intern - Software/ML Engineer",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a54586870245b7f1",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1806,9 +2346,11 @@
   "terms": [],
   "title": "Design Verification Engineer Intern (Toronto)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731392005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731392005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -1820,16 +2362,22 @@
    "duration": "4 month",
    "duration_context": "…unlock the full potential of the open-source community. This is a 4 month assignment, 40 hours per week, with required on-site presence at 151…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a65997a6286cf931",
   "last_seen": "2026-12-06",
   "location_raw": "Kitchener / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -1839,25 +2387,37 @@
   "terms": [],
   "title": "Software Engineering Co-op",
   "track": "software",
-  "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4"
+  "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Cresta",
   "employer_id": "cresta",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Our use of AI in recruiting: We may use AI tools in our recruiting process, which require human review and oversight.",
+   "pay": "$30-$50 per hour",
+   "pay_context": "…curiosity about how intelligent systems behave. Perks & Benefits: $30-$50 per hour subject to taxes Lunch can be expensed (up to $25) while working in…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a867a65904068ed4",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario",
+  "pay_currency": null,
+  "pay_max": 50.0,
+  "pay_min": 30.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -1867,25 +2427,35 @@
   "terms": [],
   "title": "AI Quality Assurance Intern",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5047247008"
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/5047247008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "a91f67903167b2ab",
   "last_seen": "2026-12-06",
   "location_raw": "Ottawa, Ontario, Canada; Toronto, Ontario, Canada / Ottawa, Ontario, Canada / Toronto, Ontario, Canada / Ottawa / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -1895,9 +2465,11 @@
   "terms": [],
   "title": "Hardware Intern - AI HW & SoC (Canada)",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -1908,16 +2480,22 @@
    "term_context": "…seeking a Mechanical Engineering Co-op to join our Engineering team starting in January 2027. In this role, you will support the design, development, and testing…",
    "term_dates": "starting in January 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "af681646938ed56b",
   "last_seen": "2026-12-06",
   "location_raw": "Surrey, BC / Surrey, British Columbia, Canada / Surrey",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "energy",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -1929,9 +2507,11 @@
   ],
   "title": "Mechanical Engineering Co-op",
   "track": "other",
-  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4434573009"
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4434573009",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    8.0
@@ -1940,22 +2520,29 @@
   "employer": "Equitable Bank",
   "employer_id": "equitable_bank",
   "evidence": {
+   "ai_screening": "As part of our recruitment process, EQ uses AI to help screen, assess, and/or select applicants for this position.",
    "duration": "8-month",
    "duration_context": "…you! The Core Responsibilities of the Job Over the course of this 8-month term, you’ll have the opportunity to work with frontend and backend…",
    "term": "Winter 2027",
    "term_context": "Intern - Software Engineer, Winter 2027",
    "term_dates": "January - August 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b35c53178c0e1acb",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "lever",
   "term": "Winter 2027",
@@ -1967,25 +2554,33 @@
   ],
   "title": "Intern - Software Engineer, Winter 2027",
   "track": "software",
-  "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3"
+  "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Human Computer Lab",
   "employer_id": "human_computer_lab",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b3fd0d193980ceb6",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / San Francisco / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "hardware",
   "source": "ashby",
   "term": null,
@@ -1995,25 +2590,37 @@
   "terms": [],
   "title": "Intern - Mechatronics Engineer",
   "track": "software",
-  "url": "https://jobs.ashbyhq.com/human-computer-lab/1363a714-0195-4620-9fbd-bbf2e4fdf9ae"
+  "url": "https://jobs.ashbyhq.com/human-computer-lab/1363a714-0195-4620-9fbd-bbf2e4fdf9ae",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Cresta",
   "employer_id": "cresta",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Our use of AI in recruiting: We may use AI tools in our recruiting process, which require human review and oversight.",
+   "pay": "$45-$70 per hour",
+   "pay_context": "…the country of employment at the time of hire. Perks & Benefits: $45-$70 per hour subject to taxes Lunch can be expensed (up to $25) while working in…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b80f83425ff7bae6",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada (Hybrid)",
+  "pay_currency": null,
+  "pay_max": 70.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -2023,9 +2630,11 @@
   "terms": [],
   "title": "Machine Learning Engineering Intern",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/4123863008"
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/4123863008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2035,16 +2644,22 @@
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "b91a251cf63771d2",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "ashby",
   "term": "Summer 2027",
@@ -2056,25 +2671,35 @@
   ],
   "title": "Software Engineer Intern (Summer 2027)",
   "track": "software",
-  "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c"
+  "url": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "bca5aedeac980293",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -2084,25 +2709,37 @@
   "terms": [],
   "title": "AI Software Intern (Canada)",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "InstaLILY",
   "employer_id": "instalily",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "We use AI to assist with parts of our application review process.",
+   "pay": "$6,000 - 7,000 CAD per month",
+   "pay_context": "…Growth: The learning curve is steep Compensation Salary Range: $6,000 - 7,000 CAD per month Benefits: in-office Lunch reimbursement, Wellness Stipend, sick…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c1ac8a9b13a11759",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada",
+  "pay_currency": "CAD",
+  "pay_max": 7000.0,
+  "pay_min": 6000.0,
+  "pay_period": "month",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -2112,9 +2749,11 @@
   "terms": [],
   "title": "Software Engineer I, Toronto Co-op",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009"
+  "url": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    8.0
@@ -2129,16 +2768,22 @@
    "term_context": "…— Block Applied R&D Location: Remote (US / Canada) Duration: Fall/Winter 2026 co-op — 8 months, flexible start September 2026 Level: Graduate…",
    "term_dates": "start September 2026"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c975acc509358f66",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario , Canada / CA - ON - Toronto - Remote",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": "Fall 2026",
@@ -2151,9 +2796,11 @@
   ],
   "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
   "track": "ml_ai",
-  "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008"
+  "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": true,
   "duration_options_months": [
    5.0,
@@ -2164,18 +2811,25 @@
   "employer_id": "epic_games",
   "evidence": {
    "duration": "5-12 months",
-   "duration_context": "…experience in either C++ or C# Internship Details Duration : 5-12 months initially (depending on your location), with flexible start-dates…"
+   "duration_context": "…experience in either C++ or C# Internship Details Duration : 5-12 months initially (depending on your location), with flexible start-dates…",
+   "work_auth": "Employment Authorization: You must hold an existing right to work in your given location for the full duration of the internship - visa sponsorship or support is unavailable for this role"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "c9c454b4688b79cc",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal,Quebec,Canada / Manchester, England, United Kingdom / Manchester",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "gaming",
   "source": "greenhouse",
   "term": null,
@@ -2185,25 +2839,35 @@
   "terms": [],
   "title": "Machine Learning Intern",
   "track": "ml_ai",
-  "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004"
+  "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
+  "work_auth": "no_sponsorship"
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Tenstorrent",
   "employer_id": "tenstorrent_university",
-  "evidence": {},
+  "evidence": {
+   "work_auth": "As the position offered will have direct and/or indirect access to information, systems, or technologies subject to these laws, the offer may be contingent upon your citizenship/permanent residency status or ability to obtain prior license approval from the U.S."
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "cc27e70d3f364e9e",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -2213,9 +2877,11 @@
   "terms": [],
   "title": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
   "track": "ml_ai",
-  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007"
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+  "work_auth": "export_control"
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    8.0
@@ -2230,16 +2896,22 @@
    "term_context": "…— Block Applied R&D Location: Remote (US / Canada) Duration: Fall/Winter 2026 co-op — 8 months, flexible start September 2026 Level: Graduate…",
    "term_dates": "start September 2026"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d426584e1fb9b986",
   "last_seen": "2026-12-06",
   "location_raw": "Bay Area, CA, United States of America / CA - ON - Toronto - Remote",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": "Fall 2026",
@@ -2252,9 +2924,11 @@
   ],
   "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
   "track": "ml_ai",
-  "url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008"
+  "url": "http://block.xyz/careers/jobs/5108007008?gh_jid=5108007008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2264,16 +2938,22 @@
    "term": "Winter 2027",
    "term_context": "Growth Intern (Winter 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d6bcea7e3a6d9458",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "ashby",
   "term": "Winter 2027",
@@ -2285,9 +2965,11 @@
   ],
   "title": "Growth Intern (Winter 2027)",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/steel/8b6c641d-f98d-4138-8ca9-f7a00cea2298"
+  "url": "https://jobs.ashbyhq.com/steel/8b6c641d-f98d-4138-8ca9-f7a00cea2298",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    12.0
@@ -2298,20 +2980,29 @@
   "evidence": {
    "duration": "12 Months | 12 month",
    "duration_context": "Marketing Intern, Latin America (Winter/January 2027, 12 Months)",
+   "pay": "$20 — $27",
+   "pay_context": "…the individual's ability to pass a background check. Hourly Rate $20 — $27 CAD",
    "term": "January 2027",
    "term_context": "Marketing Intern, Latin America (Winter/January 2027, 12 Months)",
-   "term_dates": "January 2027"
+   "term_dates": "January 2027",
+   "vacancy": "This posting is for an existing vacancy."
   },
+  "existing_vacancy": true,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d71db94bafac318a",
   "last_seen": "2026-11-25",
   "location_raw": "Oakville, Ontario - Canada / Oakville",
+  "pay_currency": "CAD",
+  "pay_max": 27.0,
+  "pay_min": 20.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": "Winter 2027",
@@ -2323,25 +3014,36 @@
   ],
   "title": "Marketing Intern, Latin America (Winter/January 2027, 12 Months)",
   "track": "business_ops",
-  "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5358560008"
+  "url": "https://job-boards.greenhouse.io/internshiplist2000/jobs/5358560008",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Georgian",
   "employer_id": "georgian",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Innovation is at our core and we use artificial intelligence (AI) to support parts of our hiring process, such as screening and evaluating applications.",
+   "vacancy": "This posting represents an active, future internship vacancy on our team."
+  },
+  "existing_vacancy": true,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "d81b6d01c375ab8f",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto Headquarters / Ontario / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "ashby",
   "term": null,
@@ -2351,9 +3053,11 @@
   "terms": [],
   "title": "AI/ML Engineer Intern (2027)",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab"
+  "url": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -2365,16 +3069,22 @@
    "duration": "4 month",
    "duration_context": "…to unlock the full potential of data observability. This is a 4 month assignment, 40 hours per week, with required on-site presence at 151…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "e6f27645f4410c7d",
   "last_seen": "2026-12-06",
   "location_raw": "Kitchener / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "onsite",
+  "reposts": null,
   "sector": "software",
   "source": "lever",
   "term": null,
@@ -2384,9 +3094,11 @@
   "terms": [],
   "title": "Sales Engineering Co-Op",
   "track": "software",
-  "url": "https://jobs.lever.co/acceldata/ffd01330-b32f-4868-9390-3af135335ab0"
+  "url": "https://jobs.lever.co/acceldata/ffd01330-b32f-4868-9390-3af135335ab0",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -2395,23 +3107,30 @@
   "employer": "Equitable Bank",
   "employer_id": "equitable_bank",
   "evidence": {
+   "ai_screening": "As part of our recruitment process, EQ uses AI to help screen, assess, and/or select applicants for this position.",
    "duration": "January - April 2027",
    "duration_context": "…big opportunity. We can’t wait to get to know you! Work Term: January - April 2027 The Strategic Sourcing & Third-Party Management (SS&TM) team is…",
    "term": "Winter 2027",
    "term_context": "Intern - Strategic Sourcing & Third-Party Management , Winter 2027",
    "term_dates": "January - April 2027"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "f077b2ad2d0f7900",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Saskatoon / Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON",
    "SK"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "fintech",
   "source": "lever",
   "term": "Winter 2027",
@@ -2423,25 +3142,37 @@
   ],
   "title": "Intern - Strategic Sourcing & Third-Party Management , Winter 2027",
   "track": "ml_ai",
-  "url": "https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556"
+  "url": "https://jobs.lever.co/eqbank/46175add-4a8e-4427-b269-8c84517b2556",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Cresta",
   "employer_id": "cresta",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Our use of AI in recruiting: We may use AI tools in our recruiting process, which require human review and oversight.",
+   "pay": "CAD $30-50/hour",
+   "pay_context": "…mandate, but we encourage in-person collaboration ) Compensation: CAD $30-50/hour Outstanding performers are eligible for return co-op and full-time…"
+  },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fb92bf0fa7ab65d8",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto Canada",
+  "pay_currency": "CAD",
+  "pay_max": 50.0,
+  "pay_min": 30.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "greenhouse",
   "term": null,
@@ -2451,25 +3182,33 @@
   "terms": [],
   "title": "Software Engineer Intern",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/4123841008"
+  "url": "https://job-boards.greenhouse.io/cresta/jobs/4123841008",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Astera Labs",
   "employer_id": "astera_labs",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fba32629c509357b",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Ontario, Canada / Canada / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "hardware",
   "source": "greenhouse",
   "term": null,
@@ -2479,9 +3218,11 @@
   "terms": [],
   "title": "Digital Design Engineer Intern (Toronto)",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731399005"
+  "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731399005",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    3.0
@@ -2496,16 +3237,22 @@
    "term_context": "Software Engineer, Intern (Summer 2027) - TOR",
    "term_dates": "June 2027 start"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-31",
   "flag_term_in_past": false,
   "id": "fbb23206b786d9db",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON / Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "ecommerce",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2518,9 +3265,11 @@
   ],
   "title": "Software Engineer, Intern (Summer 2027) - TOR",
   "track": "software",
-  "url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944"
+  "url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2530,16 +3279,22 @@
    "term": "summer of 2027",
    "term_context": "…to offer Master's machine learning engineering internships for the summer of 2027. This is an exceptional opportunity to contribute to critical…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-30",
   "flag_term_in_past": false,
   "id": "36ae68470273a9e5",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2551,9 +3306,11 @@
   ],
   "title": "Master's Machine Learning Engineer, Intern",
   "track": "ml_ai",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2563,16 +3320,22 @@
    "term": "summer of 2027",
    "term_context": "…to offer PhD machine learning engineering internships for the summer of 2027. This is an exceptional opportunity to contribute to critical…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-30",
   "flag_term_in_past": false,
   "id": "552a49e8ca55e48b",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2584,28 +3347,39 @@
   ],
   "title": "PhD Machine Learning Engineer, Intern",
   "track": "ml_ai",
-  "url": "https://stripe.com/jobs/search?gh_jid=8328664"
+  "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $45 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $45 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern, Backend (Summer 2027 - Toronto)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "0c33e9d8bc096695",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
+  "pay_currency": "CAD",
+  "pay_max": 45.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2617,25 +3391,33 @@
   ],
   "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
   "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Stripe",
   "employer_id": "stripe",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "14765a714e7f8c52",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": null,
@@ -2645,9 +3427,11 @@
   "terms": [],
   "title": "PhD Data Scientist, Intern",
   "track": "data_science",
-  "url": "https://stripe.com/jobs/search?gh_jid=8194285"
+  "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [
    3.0,
@@ -2662,16 +3446,22 @@
    "term": "summer 2027",
    "term_context": "…products. You will have a dedicated mentor and will join our summer 2027 intern cohort where you'll connect with engineers, other interns,…"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "147d9e10a6beeb00",
   "last_seen": "2026-12-06",
   "location_raw": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada / Mountain View, California",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "BC",
   "provinces": [
    "BC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "software",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2683,9 +3473,11 @@
   ],
   "title": "Software Engineering Intern (2027)",
   "track": "software",
-  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2695,16 +3487,22 @@
    "term": "été 2027",
    "term_context": "Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "37773045e35aa743",
   "last_seen": "2026-12-06",
   "location_raw": "Longueuil, Canada / Montreal, Canada, Montreal / Montreal Office",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2717,28 +3515,39 @@
   ],
   "title": "Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)",
   "track": "other",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8862007002?gh_jid=8862007002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $45 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $45 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "4555ac8e946a1713",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
+  "pay_currency": "CAD",
+  "pay_max": 45.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2750,9 +3559,11 @@
   ],
   "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
   "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -2762,16 +3573,22 @@
    "term": "été 2027",
    "term_context": "Stagiaire en ingénierie d'industrialisation (été 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "518ad23e9671dad9",
   "last_seen": "2026-12-06",
   "location_raw": "Longueuil, Canada / Longueuil, Quebec, Canada / Longueuil Office",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2784,9 +3601,11 @@
   ],
   "title": "Stagiaire en ingénierie d'industrialisation (été 2027)",
   "track": "other",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8817932002?gh_jid=8817932002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -2795,22 +3614,29 @@
   "employer": "Cohere",
   "employer_id": "cohere",
   "evidence": {
+   "ai_screening": "We may use AI-enabled tools to screen and assess applicants against the criteria for this position.",
    "duration": "4 months",
    "duration_context": "…You need to be available for a full-time internship that lasts for 4 months. As a Cohere Research Intern, you will: Conduct cutting-edge…",
    "term": "Winter 2027",
    "term_context": "Research Internship (Winter 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "5aef43857a1b3172",
   "last_seen": "2026-12-06",
   "location_raw": "Canada / San Francisco / Europe / London / United States / United Kingdom / Toronto / Montreal",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON",
    "QC"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "ashby",
   "term": "Winter 2027",
@@ -2822,28 +3648,38 @@
   ],
   "title": "Research Internship (Winter 2027)",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785"
+  "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "pay": "$34-$36/hour CAD",
+   "pay_context": "…expected base pay range for this position in the Montreal area is $34-$36/hour CAD. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern, Test Automation (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "647ff56f14830548",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
+  "pay_currency": "CAD",
+  "pay_max": 36.0,
+  "pay_min": 34.0,
+  "pay_period": "hour",
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2855,25 +3691,38 @@
   ],
   "title": "Software Engineer Intern, Test Automation (Summer 2027)",
   "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Pinterest",
   "employer_id": "pinterest",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Please note that the company utilizes artificial intelligence to screen applicants for the positions.",
+   "pay": "CA$6000 - CA$7500",
+   "pay_context": "…applicants only The minimum and maximum salary for this position is CA$6000 - CA$7500 monthly. #LI-HYBRID #LI-AG4 Our Commitment to Inclusion: Pinterest…",
+   "vacancy": "This job posting is for an open vacancy."
+  },
+  "existing_vacancy": true,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "6551999a74291408",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON, CA / Toronto",
+  "pay_currency": "CAD",
+  "pay_max": 7500.0,
+  "pay_min": 6000.0,
+  "pay_period": "month",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "media",
   "source": "greenhouse",
   "term": null,
@@ -2883,28 +3732,39 @@
   "terms": [],
   "title": "Software Engineering Intern 2027 (Toronto)",
   "track": "software",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039"
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $45 - CAD $48 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $45 - CAD $48 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Data Science Intern, Algorithms (Summer 2027 - Toronto)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "6a9ab99b66109f15",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
+  "pay_currency": "CAD",
+  "pay_max": 48.0,
+  "pay_min": 45.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2916,28 +3776,39 @@
   ],
   "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
   "track": "data_science",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $48 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $48 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "UX Research Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "72a0c71680e9e969",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
+  "pay_currency": "CAD",
+  "pay_max": 48.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2949,28 +3820,39 @@
   ],
   "title": "UX Research Intern (Summer 2027)",
   "track": "data_analytics",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $46 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $46 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Content Design Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "7369006c3d80c2c1",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
+  "pay_currency": "CAD",
+  "pay_max": 46.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -2982,28 +3864,39 @@
   ],
   "title": "Content Design Intern (Summer 2027)",
   "track": "ml_ai",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $43 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $43 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Business Systems Engineer Intern, Finance Technology (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "78930bbe3223db3c",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
+  "pay_currency": "CAD",
+  "pay_max": 43.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3015,28 +3908,38 @@
   ],
   "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
   "track": "business_ops",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "pay": "$34-$36/hour CAD",
+   "pay_context": "…expected base pay range for this position in the Longueuil area is $34-$36/hour CAD. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Hardware Field Quality Engineer Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "9a3c60880c35810b",
   "last_seen": "2026-12-06",
   "location_raw": "Longueuil, Canada / Montreal, Canada, Montreal / Montreal Office",
+  "pay_currency": "CAD",
+  "pay_max": 36.0,
+  "pay_min": 34.0,
+  "pay_period": "hour",
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3048,28 +3951,38 @@
   ],
   "title": "Hardware Field Quality Engineer Intern (Summer 2027)",
   "track": "data_analytics",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8862215002?gh_jid=8862215002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "pay": "$34-$36/hour CAD",
+   "pay_context": "…expected base pay range for this position in the Longueuil area is $34-$36/hour CAD. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Industrialization Engineer Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "9f81a5d75e504e25",
   "last_seen": "2026-12-06",
   "location_raw": "Longueuil, Canada / Longueuil, Quebec, Canada / Longueuil Office",
+  "pay_currency": "CAD",
+  "pay_max": 36.0,
+  "pay_min": 34.0,
+  "pay_period": "hour",
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3081,28 +3994,39 @@
   ],
   "title": "Industrialization Engineer Intern (Summer 2027)",
   "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8817930002?gh_jid=8817930002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $40 - CAD $45 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $40 - CAD $45 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Data Engineer Intern (Summer 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ae3fc07c3ad011b1",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Canada, Toronto / Toronto Office",
+  "pay_currency": "CAD",
+  "pay_max": 45.0,
+  "pay_min": 40.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3114,25 +4038,38 @@
   ],
   "title": "Data Engineer Intern (Summer 2027)",
   "track": "data_eng",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Pinterest",
   "employer_id": "pinterest",
-  "evidence": {},
+  "evidence": {
+   "ai_screening": "Please note that the company utilizes artificial intelligence to screen applicants for the positions.",
+   "pay": "CA$8000 - CA$8600",
+   "pay_context": "…applicants only The minimum and maximum salary for this position is CA$8000 - CA$8600 monthly. #LI-HYBRID #LI-AG4 At Pinterest we believe the workplace…",
+   "vacancy": "This job posting is for an open vacancy."
+  },
+  "existing_vacancy": true,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "b1949a038291eae1",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, ON, CA / Toronto",
+  "pay_currency": "CAD",
+  "pay_max": 8600.0,
+  "pay_min": 8000.0,
+  "pay_period": "month",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "media",
   "source": "greenhouse",
   "term": null,
@@ -3142,25 +4079,33 @@
   "terms": [],
   "title": "Machine Learning Intern 2027 (Toronto)",
   "track": "ml_ai",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080"
+  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Stripe",
   "employer_id": "stripe",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "b9c52250b631b583",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": null,
@@ -3170,28 +4115,39 @@
   "terms": [],
   "title": "Data Analyst, Intern",
   "track": "data_analytics",
-  "url": "https://stripe.com/jobs/search?gh_jid=8194287"
+  "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Lyft",
   "employer_id": "lyft",
   "evidence": {
+   "ai_screening": "Lyft may use artificial intelligence to screen applicants, however, Lyft employees make the ultimate selection and hiring decisions.",
+   "pay": "CAD $46 - CAD $53 per hour",
+   "pay_context": "…The expected base pay range for this position in the Toronto area is CAD $46 - CAD $53 per hour. Salary ranges are dependent on a variety of factors, including…",
    "term": "Summer 2027",
    "term_context": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ba80139f0da63d34",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto, Canada / Toronto, Ontario, Canada / Toronto Coworking",
+  "pay_currency": "CAD",
+  "pay_max": 53.0,
+  "pay_min": 46.0,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3203,28 +4159,39 @@
   ],
   "title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
   "track": "ml_ai",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Magnet Forensics",
   "employer_id": "magnet_forensics",
   "evidence": {
+   "pay": "$23.33 - $35.18",
+   "pay_context": "…completed work terms recognized by your academic institution. $23.33 - $35.18 (Currency i.e. “CDN”) per hour Salary Range (min - max) Position…",
    "term": "Winter 2027",
-   "term_context": "Software Developer Co-op (Winter 2027)"
+   "term_context": "Software Developer Co-op (Winter 2027)",
+   "vacancy": "Position Type: Current Vacancy"
   },
+  "existing_vacancy": true,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ccb9c4f453859d02",
   "last_seen": "2026-12-06",
   "location_raw": "Waterloo / Ottawa / Ontario / Canada",
+  "pay_currency": "CAD",
+  "pay_max": 35.18,
+  "pay_min": 23.33,
+  "pay_period": "hour",
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "hybrid",
+  "reposts": null,
   "sector": "security",
   "source": "lever",
   "term": "Winter 2027",
@@ -3236,9 +4203,11 @@
   ],
   "title": "Software Developer Co-op (Winter 2027)",
   "track": "software",
-  "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52"
+  "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
+  "work_auth": null
  },
  {
+  "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
    4.0
@@ -3247,21 +4216,28 @@
   "employer": "Cohere",
   "employer_id": "cohere",
   "evidence": {
+   "ai_screening": "We may use AI-enabled tools to screen and assess applicants against the criteria for this position.",
    "duration": "4 month",
    "duration_context": "…enrolled in a post-secondary program, available for a full-time4 month internship. As a Machine Learning Intern, you will: Design, train…",
    "term": "Winter 2027",
    "term_context": "Machine Learning Intern/Co-op (Winter 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "d3264c45622979d7",
   "last_seen": "2026-12-06",
   "location_raw": "Canada / Europe / United States / United Kingdom",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "REMOTE_CA",
   "provinces": [
    "REMOTE_CA"
   ],
   "remote": "remote",
+  "reposts": null,
   "sector": "ml_ai",
   "source": "ashby",
   "term": "Winter 2027",
@@ -3273,25 +4249,33 @@
   ],
   "title": "Machine Learning Intern/Co-op  (Winter 2027)",
   "track": "ml_ai",
-  "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b"
+  "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Stripe",
   "employer_id": "stripe",
   "evidence": {},
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "e7189473b4506a27",
   "last_seen": "2026-12-06",
   "location_raw": "Toronto / Toronto, Ontario, Canada / CA-Toronto",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "ON",
   "provinces": [
    "ON"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "fintech",
   "source": "greenhouse",
   "term": null,
@@ -3301,9 +4285,11 @@
   "terms": [],
   "title": "Software Engineer, Intern (Summer)",
   "track": "software",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130805"
+  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+  "work_auth": null
  },
  {
+  "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
@@ -3313,16 +4299,22 @@
    "term": "été 2027",
    "term_context": "Développeur Logiciels (Stagiaire), Automatisation des tests (l'été 2027)"
   },
+  "existing_vacancy": null,
   "first_seen": "2026-10-29",
   "flag_term_in_past": false,
   "id": "ff21e2e6eb033364",
   "last_seen": "2026-12-06",
   "location_raw": "Montreal, Canada / Montreal, Canada, Montreal / Montreal Office",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
   "province": "QC",
   "provinces": [
    "QC"
   ],
   "remote": "unknown",
+  "reposts": null,
   "sector": "transportation",
   "source": "greenhouse",
   "term": "Summer 2027",
@@ -3334,6 +4326,7 @@
   ],
   "title": "Développeur Logiciels (Stagiaire), Automatisation des tests (l'été 2027)",
   "track": "software",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002"
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002",
+  "work_auth": null
  }
 ]
