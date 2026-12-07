@@ -77,7 +77,10 @@ def test_blank_rows_are_skipped() -> None:
         (row(id="Has Space"), "id"),
         (row(name=""), "name"),
         (row(show="maybe"), "show"),
-        (row(board_type="workday", board_token="x"), "board_type"),
+        (row(board_type="smartrecruiters", board_token="x"), "board_type"),
+        (row(board_type="workday", board_token="x"), "board_token"),
+        (row(board_type="workday", board_token="td.wd3.TD_Bank_Careers"), "not approved"),
+        (row(board_type="workday", board_token="cibc.wd3.campus/../x"), "board_token"),
         (row(board_type="lever", board_token=""), "board_token"),
         (row(board_type="lever", board_token="a/../b"), "board_token"),
         (row(board_type="lever", board_token="a?b=c"), "board_token"),
@@ -91,6 +94,11 @@ def test_bad_cells_are_rejected_with_the_row_number(bad_row: str, message: str) 
     with pytest.raises(SheetError) as err:
         parse_companies(sheet(row(id="ok", name="Ok"), bad_row))
     assert any("row 3" in p and message in p for p in err.value.problems), err.value.problems
+
+
+def test_an_approved_workday_board_is_accepted() -> None:
+    rows = parse_companies(sheet(row(board_type="Workday", board_token="cibc.wd3.campus+search")))
+    assert rows[0]["board_type"] == "workday"
 
 
 def test_duplicate_id_names_both_rows() -> None:

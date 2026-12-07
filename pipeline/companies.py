@@ -13,7 +13,8 @@ Columns (extra columns are ignored):
     website, careers_url
                     optional https links
     board_type, board_token
-                    greenhouse, lever or ashby, and the board's token; blank means no postings feed
+                    greenhouse, lever, ashby or workday, and the board's token; blank means no postings feed.
+                    A workday token is tenant.wdN.site[+site], for ADR 0012's approved tenants only
     hq_province     optional
     hiring_months   researched months, e.g. "Sep-Oct", "9,10", "Nov-Jan" (wraps the year)
     hiring_note, hiring_source
@@ -31,6 +32,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from pipeline.sources import workday
+
 COLUMNS = [
     "id",
     "name",
@@ -46,7 +49,7 @@ COLUMNS = [
     "hiring_source",
     "notes",
 ]
-BOARD_TYPES = {"greenhouse", "lever", "ashby"}
+BOARD_TYPES = {"greenhouse", "lever", "ashby", "workday"}
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 TOKEN_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")  # goes into board URLs, so no "/", "?" or ".."
 MONTH_NAMES = {
@@ -143,6 +146,11 @@ def parse_companies(csv_text: str) -> list[dict[str, str]]:
             bad("board_type", f"must be one of {', '.join(sorted(BOARD_TYPES))} (got {row['board_type']!r})")
         if row["board_type"] and not row["board_token"]:
             bad("board_token", "is required when board_type is set")
+        elif row["board_type"] == "workday":
+            try:
+                workday.parse_token(row["board_token"])
+            except ValueError as err:
+                bad("board_token", str(err))
         elif row["board_token"] and not TOKEN_PATTERN.match(row["board_token"]):
             bad("board_token", f"may only use letters, digits, . _ - (got {row['board_token']!r})")
         for column in ("website", "careers_url"):

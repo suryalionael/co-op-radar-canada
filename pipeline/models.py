@@ -19,6 +19,7 @@ class Source(StrEnum):
     greenhouse = "greenhouse"
     lever = "lever"
     ashby = "ashby"
+    workday = "workday"  # ADR 0012: approved employers only, read from sitemaps
     submission = "submission"
 
 

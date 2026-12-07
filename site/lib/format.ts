@@ -38,6 +38,7 @@ export const SOURCES: Record<string, string> = {
   greenhouse: "Greenhouse",
   lever: "Lever",
   ashby: "Ashby",
+  workday: "Workday",
   submission: "Submission",
 };
 

@@ -8,7 +8,7 @@ from typing import Any
 
 from pipeline.geo import passes_loose_filter
 from pipeline.models import BoardFetch, RawPosting, Source
-from pipeline.sources import ashby, greenhouse, lever
+from pipeline.sources import ashby, greenhouse, lever, workday
 from pipeline.sources.common import JobFields
 from pipeline.sources.http import FetchError, PoliteClient
 from pipeline.text import content_hash, html_to_text
@@ -25,6 +25,7 @@ JOB_FIELDS: dict[Source, Callable[[dict[str, Any]], JobFields]] = {
     Source.greenhouse: greenhouse.job_fields,
     Source.lever: lever.job_fields,
     Source.ashby: ashby.job_fields,
+    Source.workday: workday.job_fields,
 }
 
 
@@ -49,10 +50,14 @@ def fetch_board(
     """Fetch one board. Never raises for source problems: failures come back as ok=False."""
     source = Source(employer["board_type"])
     token, employer_id = employer["board_token"], employer["id"]
-    board_url, parse = PLATFORMS[source]
     fetched_at = now or dt.datetime.now(dt.UTC)
     try:
-        postings = parse(client.get_json(board_url(token)), employer_id, token)
+        if source is Source.workday:
+            job_count, postings = workday.fetch(client, employer_id, token)
+        else:
+            board_url, parse = PLATFORMS[source]
+            postings = parse(client.get_json(board_url(token)), employer_id, token)
+            job_count = len(postings)
     except (FetchError, ValueError, KeyError, TypeError) as e:
         status = BoardFetch(
             source=source, board_token=token, employer_id=employer_id, fetched_at=fetched_at, ok=False, error=str(e)
@@ -65,7 +70,7 @@ def fetch_board(
         employer_id=employer_id,
         fetched_at=fetched_at,
         ok=True,
-        job_count=len(postings),
+        job_count=job_count,
         kept_count=len(kept),
     )
     return status, kept

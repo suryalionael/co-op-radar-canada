@@ -1,6 +1,6 @@
 # 0012: Workday, employer by employer
 
-- **Status:** Proposed (not accepted; no fetcher code until it is)
+- **Status:** Accepted 2026-12-07
 - **Date:** 2026-12-07
 - **Deciders:** Lionael Surya
 - **Amends:** [0003](0003-workday-out-of-scope.md), which stays in force for every employer not approved here
@@ -51,7 +51,7 @@ All eight Workday `robots.txt` files:
 
 Workday's Website Terms (workday.com/en-us/legal/site-terms.html, last updated 08/13/2026) forbid scraping and ignoring `robots.txt` on its "Sites". Those Sites are workday.com plus "any web pages … that directly reference these Terms". Whether myworkdayjobs.com career pages reference these Terms has **not** been checked.
 
-## Decision (proposed)
+## Decision
 
 **First proposed:** CIBC, Manulife, OTPP, PSP Investments, TMX Group and Desjardins (see the final list below). Their employer terms are silent on automated access, and their `robots.txt` allows the career site.
 
@@ -78,7 +78,7 @@ It reads the way a search engine does, and never through the undocumented JSON e
 
 ### Final list
 
-**Approved on acceptance:** CIBC, Manulife, OTPP, PSP Investments and TMX Group.
+**Approved:** CIBC, Manulife, OTPP, PSP Investments and TMX Group.
 
 **Excluded:** TD, Sun Life, RBC, Canada Life and Desjardins.
 
@@ -88,6 +88,22 @@ We publish less for Workday postings than for Greenhouse, Lever and Ashby. Their
 
 - We publish the extracted facts (term, duration, province, pay, dates) and the short evidence sentence behind each one, with a link to the employer's page.
 - We do not publish the full description (ADR 0010's description pages). It is stored raw on the `data` branch for re-extraction only.
+
+## Implementation
+
+`pipeline/sources/workday.py`. Board tokens in the company sheet:
+
+| Employer | board_token |
+|---|---|
+| CIBC | `cibc.wd3.campus+search` |
+| Manulife | `manulife.wd3.MFCJH_Jobs` |
+| OTPP | `otppb.wd3.OntarioTeachers_Careers` |
+| PSP Investments | `investpsp.wd3.psp_careers` |
+| TMX Group | `tmx.wd3.TMX_Careers` |
+
+- The host is always built as `<tenant>.<pod>.myworkdayjobs.com`, and the tenant must be in `APPROVED_TENANTS`, so a sheet edit can't add an employer that hasn't been checked.
+- The fetcher runs in the existing daily job, not hourly. Only job URLs whose title (read from the URL) looks like a student role or names a season are fetched, up to 150 per board per day.
+- `validThrough` is kept in the raw record but not shown as a deadline. In the one page checked it was seven days after `datePosted`, which looks like a site default rather than a real closing date.
 
 ## Consequences
 

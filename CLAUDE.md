@@ -4,7 +4,7 @@ A free tracker of Canadian tech co-op and internship postings: a Python pipeline
 
 ## Rules
 
-- Public, permitted sources only. Never fetch from LinkedIn, Indeed, Glassdoor, Reddit or Workday career sites. Ask before adding any new source.
+- Public, permitted sources only. Never fetch from LinkedIn, Indeed, Glassdoor or Reddit. Workday career sites only for the tenants approved in ADR 0012 (`APPROVED_TENANTS` in `pipeline/sources/workday.py`), via their sitemaps and job pages, never `/wday/cxs/`. Ask before adding any new source or Workday employer.
 - Never invent numbers: metrics, counts and evaluation results come from the data.
 - Commits are authored by Lio. Do not add Claude as a co-author or contributor.
 - Checks before pushing: `ruff check .`, `ruff format --check .`, `mypy` (pipeline and tests, as CI runs it), `pytest -q`, and in `site/`: `npm run typecheck`, `npm run build`.

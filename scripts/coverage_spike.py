@@ -514,7 +514,8 @@ def markdown_report(summary: dict[str, Any], results: list[BoardResult]) -> str:
 
 
 def load_employers(path: Path) -> list[dict[str, Any]]:
-    return companies.load_employers(path, include_hidden=True)
+    """API boards only: this October 2026 measurement predates the Workday sitemap source (ADR 0012)."""
+    return [e for e in companies.load_employers(path, include_hidden=True) if e["board_type"] in NORMALIZERS]
 
 
 def main(argv: list[str] | None = None) -> int:
