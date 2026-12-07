@@ -1480,7 +1480,7 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
+  "board_url": "https://cibc.wd3.myworkdayjobs.com/campus",
   "careers_url": "https://www.cibc.com/en/about-cibc/careers/students-and-graduates/internships-and-co-op-students.html",
   "hiring_note": "",
   "hiring_source": "",
@@ -2619,6 +2619,23 @@
  {
   "badge": "quiet",
   "basis": "",
+  "board_url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Manulife",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "insurance",
+  "slug": "manulife",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
   "board_url": "https://jobs.lever.co/getmaple",
   "careers_url": "",
   "hiring_note": "",
@@ -2939,7 +2956,7 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
+  "board_url": "https://otppb.wd3.myworkdayjobs.com/OntarioTeachers_Careers",
   "careers_url": "https://www.otpp.com/en-ca/careers/early-talent/interns/",
   "hiring_note": "",
   "hiring_source": "",
@@ -3215,7 +3232,7 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
+  "board_url": "https://investpsp.wd3.myworkdayjobs.com/psp_careers",
   "careers_url": "https://www.investpsp.com/en/work/",
   "hiring_note": "",
   "hiring_source": "",
@@ -3757,7 +3774,7 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
+  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
   "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
   "hiring_note": "",
   "hiring_source": "",
