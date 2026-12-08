@@ -2,7 +2,7 @@
 
 import MiniSearch from "minisearch";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Cross } from "./Icons";
+import { ArrowUpRight, Cross } from "./Icons";
 import { JobRow } from "./JobRow";
 import { alertsEnabled, alertsHref } from "@/lib/alerts";
 import { TimetableHead } from "./TimetableHead";
@@ -417,6 +417,7 @@ export function JobBoard({
                   <span className="figures font-semibold">({results.length - limit} left)</span>
                 </button>
               )}
+              <ElsewhereSearch filters={filters} />
             </>
           ) : (
             <div className="border-2 border-dashed border-border px-6 py-10">
@@ -446,12 +447,55 @@ export function JobBoard({
                   Clear all
                 </button>
               </div>
+              <ElsewhereSearch filters={filters} />
             </div>
           )}
         </section>
         {aside}
       </div>
     </>
+  );
+}
+
+/**
+ * The same search on LinkedIn and Indeed, opened in the visitor's browser. We fetch nothing from
+ * either site (ADR 0004): these are plain links with the visitor's filters filled in.
+ */
+function elsewhereLinks(f: Filters): { name: string; href: string }[] {
+  const what = [f.q.trim() || (f.track ? TRACKS[f.track] : ""), f.term].filter(Boolean).join(" ");
+  const where = f.province && f.province !== "REMOTE_CA" ? `${PROVINCES[f.province]}, Canada` : "Canada";
+  const linkedin = new URLSearchParams({
+    keywords: `${what} (co-op OR intern OR internship)`.trim(),
+    location: where,
+    f_E: "1", // LinkedIn's "Internship" experience level
+  });
+  const indeed = new URLSearchParams({ q: `${what} (co-op or intern or internship)`.trim(), l: where });
+  return [
+    { name: "LinkedIn", href: `https://www.linkedin.com/jobs/search/?${linkedin}` },
+    { name: "Indeed", href: `https://ca.indeed.com/jobs?${indeed}` },
+  ];
+}
+
+function ElsewhereSearch({ filters }: { filters: Filters }) {
+  return (
+    <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-border pt-4 text-sm">
+      <span className="text-muted">
+        We list only postings we can read from employers&rsquo; own job sites. Run the same search on
+      </span>
+      {elsewhereLinks(filters).map((l) => (
+        <a
+          key={l.name}
+          href={l.href}
+          target="_blank"
+          rel="noopener noreferrer nofollow"
+          className="min-h-11 content-center font-bold text-link underline"
+        >
+          {l.name}
+          <ArrowUpRight />
+          <span className="sr-only"> (opens in a new tab)</span>
+        </a>
+      ))}
+    </p>
   );
 }
 
