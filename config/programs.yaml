@@ -204,11 +204,6 @@ programs:
     name: "Brookfield student programs"
     url: https://www.brookfield.com/careers/student-programs
     verified: 2026-11-30
-  - id: moneris_students
-    employer_id: moneris
-    name: "Moneris students"
-    url: https://www.moneris.com/en/careers/students
-    verified: 2026-11-30
   - id: tmx_campus
     employer_id: tmx_group
     name: "TMX Group campus recruitment"
@@ -315,4 +310,5 @@ programs:
 #   Laurentian Bank:   laurentianbank.ca/en/about-us/careers (malformed response header)
 #   Equifax, Marsh:    no student page found; careers sites redirect to general job search
 #   CI Financial, Meridian, Payments Canada, CDIC: careers pages have no student section
+#   Moneris:           moneris.com/en/careers/students (added 2026-11-30; 403 on every Daily run from Dec 6; removed 2026-12-08)
 #   Simplii:           no careers site of its own (hires through CIBC, already watched)
