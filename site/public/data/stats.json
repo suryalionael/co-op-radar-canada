@@ -8,30 +8,30 @@
  "existing_vacancy": [
   {
    "key": true,
-   "n": 26
+   "n": 30
   }
  ],
- "length_stated": 90,
+ "length_stated": 94,
  "lengths": [
   {
    "key": 4.0,
-   "n": 63
+   "n": 65
   },
   {
    "key": 8.0,
-   "n": 19
+   "n": 22
   },
   {
    "key": 12.0,
-   "n": 12
+   "n": 13
+  },
+  {
+   "key": 16.0,
+   "n": 4
   },
   {
    "key": 3.0,
    "n": 3
-  },
-  {
-   "key": 16.0,
-   "n": 2
   },
   {
    "key": 3.5,
@@ -46,17 +46,17 @@
    "n": 1
   }
  ],
- "open": 105,
+ "open": 100,
  "pay_by_track": [
   {
    "key": "software",
-   "median": 40.0,
-   "n": 23
+   "median": 36.0,
+   "n": 26
   },
   {
    "key": "business_ops",
    "median": 23.5,
-   "n": 18
+   "n": 19
   },
   {
    "key": "data_analytics",
@@ -74,14 +74,14 @@
    "n": 3
   }
  ],
- "pay_hourly_median": 34.69,
- "pay_hourly_n": 72,
- "pay_stated": 84,
- "postings": 207,
+ "pay_hourly_median": 34.38,
+ "pay_hourly_n": 76,
+ "pay_stated": 88,
+ "postings": 211,
  "provinces": [
   {
    "key": "ON",
-   "n": 135
+   "n": 139
   },
   {
    "key": "BC",
@@ -112,7 +112,7 @@
   },
   {
    "key": "Summer 2027",
-   "n": 28
+   "n": 32
   },
   {
    "key": "Fall 2026",
@@ -164,6 +164,11 @@
    "name": "Kabam"
   },
   {
+   "key": "kepler_communications",
+   "n": 8,
+   "name": "Kepler Communications"
+  },
+  {
    "key": "moment_energy",
    "n": 8,
    "name": "Moment Energy"
@@ -172,21 +177,16 @@
    "key": "tenstorrent_university",
    "n": 8,
    "name": "Tenstorrent"
-  },
-  {
-   "key": "behaviour_interactive",
-   "n": 6,
-   "name": "Behaviour Interactive"
   }
  ],
  "tracks": [
   {
    "key": "software",
-   "n": 75
+   "n": 78
   },
   {
    "key": "business_ops",
-   "n": 48
+   "n": 49
   },
   {
    "key": "ml_ai",
@@ -233,6 +233,10 @@
   {
    "n": 3,
    "week": "2026-11-30"
+  },
+  {
+   "n": 4,
+   "week": "2026-12-07"
   }
  ],
  "work_auth": [
@@ -242,7 +246,7 @@
   },
   {
    "key": "clearance",
-   "n": 1
+   "n": 2
   },
   {
    "key": "no_sponsorship",

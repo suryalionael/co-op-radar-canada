@@ -39,10 +39,9 @@
   "hiring_note": "",
   "hiring_source": "",
   "name": "Astera Labs",
-  "open_count": 9,
+  "open_count": 8,
   "posting_ids": [
    "1512773c8a526b1d",
-   "1e6c17afb91b2e2b",
    "22840d509d44154c",
    "37abea2df8d42c3f",
    "574af7346c16d8d8",
@@ -57,54 +56,6 @@
   "typical_open": null,
   "website": "",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 7 postings, 2026",
-  "board_url": "https://jobs.lever.co/kabam",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kabam",
-  "open_count": 7,
-  "posting_ids": [
-   "b73241e9df65d10e",
-   "31001d1585f23b7a",
-   "68450690ae6f7ebc",
-   "a75410f57d5b1a29",
-   "a8966d4a48e9e903",
-   "4fbfbafe034245ad",
-   "cfe9d23f48448d61"
-  ],
-  "program_ids": [],
-  "sector": "gaming",
-  "slug": "kabam",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    7,
-    0
-   ],
-   "n_dates": 7,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -249,6 +200,51 @@
  },
  {
   "badge": "open",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 4,
+  "posting_ids": [
+   "04800806ae5f3d0f",
+   "69305c4a3640a7c9",
+   "8ab068372080dc92",
+   "a3b08e920cda5773"
+  ],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
   "basis": "from 2 postings, 2026",
   "board_url": "https://job-boards.greenhouse.io/momentenergy",
   "careers_url": "",
@@ -336,50 +332,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 4 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kensington Tours",
-  "open_count": 3,
-  "posting_ids": [
-   "984596a920fa3d99",
-   "856393a0d6a34ae8",
-   "6a2aaa09ca3f180b"
-  ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    0
-   ],
-   "n_dates": 4,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.lever.co/shyftlabs",
   "careers_url": "",
@@ -442,26 +394,6 @@
  },
  {
   "badge": "open",
-  "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/cohere",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Cohere",
-  "open_count": 2,
-  "posting_ids": [
-   "5aef43857a1b3172",
-   "d3264c45622979d7"
-  ],
-  "program_ids": [],
-  "sector": "ml_ai",
-  "slug": "cohere",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.ashbyhq.com/georgian",
   "careers_url": "",
@@ -499,6 +431,98 @@
   "typical_open": null,
   "website": "",
   "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 7 postings, 2026",
+  "board_url": "https://jobs.lever.co/kabam",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kabam",
+  "open_count": 2,
+  "posting_ids": [
+   "31001d1585f23b7a",
+   "a8966d4a48e9e903"
+  ],
+  "program_ids": [],
+  "sector": "gaming",
+  "slug": "kabam",
+  "typical_open": {
+   "closed": 5,
+   "days": 24
+  },
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0
+   ],
+   "n_dates": 7,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "from 4 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kensington Tours",
+  "open_count": 2,
+  "posting_ids": [
+   "984596a920fa3d99",
+   "6a2aaa09ca3f180b"
+  ],
+  "program_ids": [],
+  "sector": "travel",
+  "slug": "kensington_tours",
+  "typical_open": {
+   "closed": 3,
+   "days": 16
+  },
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0
+   ],
+   "n_dates": 4,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -1567,6 +1591,23 @@
  {
   "badge": "quiet",
   "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/cohere",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Cohere",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "ml_ai",
+  "slug": "cohere",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/coinbase",
   "careers_url": "",
   "hiring_note": "",
@@ -2387,23 +2428,6 @@
   "program_ids": [],
   "sector": "software",
   "slug": "justworks",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
   "typical_open": null,
   "website": "",
   "window": null

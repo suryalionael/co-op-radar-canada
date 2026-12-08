@@ -1,18 +1,18 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 105,
-  "duration_from_dates": 5,
-  "duration_stated": 23,
+  "descriptions": 100,
+  "duration_from_dates": 4,
+  "duration_stated": 21,
   "employer_boards_tracked": 177,
   "employers_with_postings": 34,
-  "new_today": 0,
-  "open_student_postings": 105,
-  "pay_stated": 38,
+  "new_today": 4,
+  "open_student_postings": 100,
+  "pay_stated": 40,
   "programs_watched": 50
  },
  "data_as_of": {
-  "postings": "2026-12-07",
-  "programs": "2026-12-07"
+  "postings": "2026-12-08",
+  "programs": "2026-12-08"
  }
 }
