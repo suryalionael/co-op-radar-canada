@@ -7,6 +7,8 @@ Reads data/processed/*.parquet with DuckDB and writes site/public/data/:
     meta.json       data date per source, counts, and the site's coverage numbers
     companies.json  every tracked company with its open count and hiring window
 
+and site/public/feed.xml, an RSS feed of the newest postings.
+
 Output depends only on the data (no "generated at" clock time), so a day with
 no new data produces identical files and no deploy. (Company badges use today's date,
 so they can change when a hiring window comes near.)
@@ -29,6 +31,7 @@ import duckdb
 from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
 from pipeline.hiring_window import badge, hiring_window, researched_window
+from pipeline.rss_feed import postings_rss
 from pipeline.sanitize import sanitize_description
 from pipeline.sources import workday
 from pipeline.storage import read_description
@@ -494,6 +497,7 @@ def build(
         ("hiring-windows", windows_ics(companies, SITE_URL, stamp, day)),
     ):
         (calendar_dir / f"{name}.ics").write_bytes(text.encode("utf-8"))
+    (out_dir.parent / "feed.xml").write_text(postings_rss(postings, SITE_URL, stamp), encoding="utf-8")
     return meta
 
 

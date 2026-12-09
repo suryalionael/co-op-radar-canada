@@ -1,0 +1,45 @@
+name: Check submission
+
+# Runs on "Submit a posting" issues: checks the form and comments with what needs fixing.
+# The issue body is untrusted: it reaches the script only through an environment variable.
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    if: contains(github.event.issue.labels.*.name, 'submission') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: check
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          result=$(python -m pipeline.submission "$RUNNER_TEMP/comment.md")  # a crash fails the step here
+          echo "result=$result" >> "$GITHUB_OUTPUT"
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          RESULT: ${{ steps.check.outputs.result }}
+        run: |
+          gh label create needs-changes --color d93f0b --description "Submission check found something to fix" --force
+          gh label create ready-for-review --color 0e8a16 --description "Submission passed the automatic checks" --force
+          # One comment per issue, updated on each edit instead of a new one each time.
+          gh issue comment "$NUMBER" --edit-last --create-if-none --body-file "$RUNNER_TEMP/comment.md"
+          if [ "$RESULT" = ready ]; then
+            gh issue edit "$NUMBER" --add-label ready-for-review --remove-label needs-changes
+          else
+            gh issue edit "$NUMBER" --add-label needs-changes --remove-label ready-for-review
+          fi

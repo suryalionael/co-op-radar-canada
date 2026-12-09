@@ -10,6 +10,7 @@ export const metadata: Metadata = {
   title: { default: "Co-op Radar Canada", template: "%s · Co-op Radar Canada" },
   description:
     "Canadian tech co-op and internship postings with the term and length quoted from the posting, plus when each company usually hires.",
+  alternates: { types: { "application/rss+xml": [{ url: "/feed.xml", title: "Co-op Radar Canada: new postings" }] } },
 };
 
 export const viewport: Viewport = {
@@ -71,6 +72,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             confirm details on the original posting.{" "}
             <a className="text-link underline" href="https://github.com/suryalionael/co-op-radar-canada">
               Source code and data
+            </a>
+            {" · "}
+            <a className="text-link underline" href="/feed.xml">
+              RSS feed of new postings
             </a>
             .
           </p>
