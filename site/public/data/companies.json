@@ -547,26 +547,6 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/pinterest",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Pinterest",
-  "open_count": 2,
-  "posting_ids": [
-   "6551999a74291408",
-   "b1949a038291eae1"
-  ],
-  "program_ids": [],
-  "sector": "media",
-  "slug": "pinterest",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/steel",
   "careers_url": "",
   "hiring_note": "",
@@ -733,6 +713,25 @@
   "program_ids": [],
   "sector": "security",
   "slug": "magnet_forensics",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/pinterest",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Pinterest",
+  "open_count": 1,
+  "posting_ids": [
+   "6551999a74291408"
+  ],
+  "program_ids": [],
+  "sector": "media",
+  "slug": "pinterest",
   "typical_open": null,
   "website": "",
   "window": null
