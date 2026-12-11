@@ -218,3 +218,9 @@
 {"command": "process-postings", "open_canadian_student": 99, "postings": 14402, "with_stated_duration": 21}
 {"changes": 12, "command": "process-programs", "pages": 50}
 {"command": "build-site-data", "companies": 219, "descriptions": 99, "duration_from_dates": 4, "duration_stated": 21, "employer_boards_tracked": 177, "employers_with_postings": 34, "new_today": 0, "open_student_postings": 99, "pay_stated": 39, "programs_watched": 50}
+{"changed": false, "command": "sync-companies", "ok": true, "reason": null, "rows": 219}
+{"boards": 177, "boards_failed": 7, "command": "fetch-postings", "day": "2026-12-11", "failed": ["greenhouse/aperaaiinc: HTTP 404", "greenhouse/cribl: HTTP 404", "workday/cibc.wd3.campus+search: stopped: HTTP 429", "workday/otppb.wd3.OntarioTeachers_Careers: stopped: HTTP 429", "workday/investpsp.wd3.psp_careers: stopped: HTTP 429", "workday/tmx.wd3.TMX_Careers: stopped: HTTP 429", "workday/manulife.wd3.MFCJH_Jobs: stopped: HTTP 429"], "new_description_gz_bytes": 1471723, "postings_gz_bytes": 1361754, "postings_kept": 8258}
+{"command": "fetch-programs", "day": "2026-12-11", "failed": ["justice_coop: ConnectTimeout: timed out", "bcps_coop: RemoteProtocolError: Server disconnected without sending a response.", "bcps_students: RemoteProtocolError: Server disconnected without sending a response.", "bc_hydro_students: no main text found", "manitoba_hydro_students: TooManyRedirects: Exceeded maximum allowed redirects."], "pages": 50}
+{"command": "process-postings", "open_canadian_student": 90, "postings": 14567, "with_stated_duration": 21}
+{"changes": 14, "command": "process-programs", "pages": 50}
+{"command": "build-site-data", "companies": 219, "descriptions": 90, "duration_from_dates": 3, "duration_stated": 21, "employer_boards_tracked": 177, "employers_with_postings": 35, "new_today": 1, "open_student_postings": 90, "pay_stated": 38, "programs_watched": 50}

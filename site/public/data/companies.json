@@ -7,13 +7,12 @@
   "hiring_note": "",
   "hiring_source": "",
   "name": "Lyft",
-  "open_count": 14,
+  "open_count": 12,
   "posting_ids": [
    "0c33e9d8bc096695",
    "37773045e35aa743",
    "4555ac8e946a1713",
    "518ad23e9671dad9",
-   "647ff56f14830548",
    "6a9ab99b66109f15",
    "72a0c71680e9e969",
    "7369006c3d80c2c1",
@@ -21,8 +20,7 @@
    "9a3c60880c35810b",
    "9f81a5d75e504e25",
    "ae3fc07c3ad011b1",
-   "ba80139f0da63d34",
-   "ff21e2e6eb033364"
+   "ba80139f0da63d34"
   ],
   "program_ids": [],
   "sector": "transportation",
@@ -53,30 +51,6 @@
   "program_ids": [],
   "sector": "hardware",
   "slug": "astera_labs",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Human Computer Lab",
-  "open_count": 6,
-  "posting_ids": [
-   "13dc3f42b10f8bc1",
-   "211636b44b4441fb",
-   "58faf2dfd0d430c6",
-   "99818f1d4c42e611",
-   "9f5a2e68b3fea647",
-   "b3fd0d193980ceb6"
-  ],
-  "program_ids": [],
-  "sector": "hardware",
-  "slug": "human_computer_lab",
   "typical_open": null,
   "website": "",
   "window": null
@@ -183,9 +157,8 @@
   "hiring_note": "",
   "hiring_source": "",
   "name": "Equitable Bank",
-  "open_count": 5,
+  "open_count": 4,
   "posting_ids": [
-   "cb7ff9a8aeb568ad",
    "ef9520e4045d092a",
    "243e127c8983cb06",
    "b35c53178c0e1acb",
@@ -197,51 +170,6 @@
   "typical_open": null,
   "website": "",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 4,
-  "posting_ids": [
-   "04800806ae5f3d0f",
-   "69305c4a3640a7c9",
-   "8ab068372080dc92",
-   "a3b08e920cda5773"
-  ],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 12,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 12,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -324,6 +252,50 @@
    "n_dates": 3,
    "source": "postings",
    "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 3,
+  "posting_ids": [
+   "69305c4a3640a7c9",
+   "8ab068372080dc92",
+   "a3b08e920cda5773"
+  ],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 12,
    "years": [
     2026,
     2026
@@ -547,26 +519,6 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/steel",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Steel",
-  "open_count": 2,
-  "posting_ids": [
-   "b91a251cf63771d2",
-   "d6bcea7e3a6d9458"
-  ],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "steel",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/veeda-ai",
   "careers_url": "",
   "hiring_note": "",
@@ -580,6 +532,25 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "veeda_ai",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/asana",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Asana",
+  "open_count": 1,
+  "posting_ids": [
+   "bdcf0bb6d4931a9e"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "asana",
   "typical_open": null,
   "website": "",
   "window": null
@@ -682,6 +653,25 @@
  {
   "badge": "open",
   "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Human Computer Lab",
+  "open_count": 1,
+  "posting_ids": [
+   "b3fd0d193980ceb6"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "human_computer_lab",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/instalilyai",
   "careers_url": "",
   "hiring_note": "",
@@ -770,6 +760,25 @@
   "program_ids": [],
   "sector": "software",
   "slug": "snowflake",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/steel",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Steel",
+  "open_count": 1,
+  "posting_ids": [
+   "b91a251cf63771d2"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "steel",
   "typical_open": null,
   "website": "",
   "window": null
@@ -1118,23 +1127,6 @@
   "program_ids": [],
   "sector": "software",
   "slug": "appdirect",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/asana",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Asana",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "asana",
   "typical_open": null,
   "website": "",
   "window": null

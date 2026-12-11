@@ -11,7 +11,7 @@
    "n": 30
   }
  ],
- "length_stated": 94,
+ "length_stated": 95,
  "lengths": [
   {
    "key": 4.0,
@@ -31,7 +31,7 @@
   },
   {
    "key": 3.0,
-   "n": 3
+   "n": 4
   },
   {
    "key": 3.5,
@@ -46,12 +46,12 @@
    "n": 1
   }
  ],
- "open": 99,
+ "open": 90,
  "pay_by_track": [
   {
    "key": "software",
    "median": 36.0,
-   "n": 26
+   "n": 27
   },
   {
    "key": "business_ops",
@@ -75,9 +75,9 @@
   }
  ],
  "pay_hourly_median": 34.38,
- "pay_hourly_n": 76,
- "pay_stated": 88,
- "postings": 211,
+ "pay_hourly_n": 77,
+ "pay_stated": 89,
+ "postings": 212,
  "provinces": [
   {
    "key": "ON",
@@ -85,7 +85,7 @@
   },
   {
    "key": "BC",
-   "n": 36
+   "n": 37
   },
   {
    "key": "QC",
@@ -112,7 +112,7 @@
   },
   {
    "key": "Summer 2027",
-   "n": 32
+   "n": 33
   },
   {
    "key": "Fall 2026",
@@ -182,7 +182,7 @@
  "tracks": [
   {
    "key": "software",
-   "n": 78
+   "n": 79
   },
   {
    "key": "business_ops",
