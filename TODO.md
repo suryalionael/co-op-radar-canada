@@ -42,7 +42,7 @@ Checklists per person. Each item links to its GitHub issue; the order of work is
 
 ### v1 — by Dec 13
 - [x] **[V1-1](https://github.com/suryalionael/co-op-radar-canada/issues/9)** (Done: 30 pages verified, #21 merged; Daily runs on Oct 31 and Nov 1 show `pages: 30`) For each page in `config/programs.yaml`: open it, confirm it is the student-program page, fix the URL if needed, set `verified: YYYY-MM-DD`. Add pages until there are ~30 (priority: banks, insurers, utilities, governments). Due Nov 15.
-- [ ] **[V1-8](https://github.com/suryalionael/co-op-radar-canada/issues/13)** Label the 40 postings in `data/labels/postings_second.csv` (ready in #31; same columns as `postings.csv`), without opening Lio's labels. Lio then runs `python -m pipeline.cli agreement`. Due Dec 6.
+- [ ] **[V1-8](https://github.com/suryalionael/co-op-radar-canada/issues/13)** Label the 40 postings in `data/labels/postings_second.csv` (ready in #31; same columns as `postings.csv`), without opening Lio's labels. Lio then runs `python -m pipeline.cli agreement`. Due Dec 6. In progress Dec 8: 3 of 40 rows labelled. Don't run `agreement` until the sheet is complete: it scores blank rows as answers
 - [ ] **[V1-12](https://github.com/suryalionael/co-op-radar-canada/issues/16)** Phone QA of the site: under 2 s to load and filter; every card links to its posting and says "verified from posting text" or "duration not stated". File an issue per problem. Due Dec 12.
 - [ ] **[V1-14](https://github.com/suryalionael/co-op-radar-canada/issues/17)** Share the launch with Seneca classmates and clubs. Dec 13.
 
