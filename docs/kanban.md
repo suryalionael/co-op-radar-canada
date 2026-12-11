@@ -19,8 +19,6 @@ Columns: **Backlog** → **This week** → **In progress** → **Review** (PR op
 
 | ID | Card | Owner | Est. | Due |
 |---|---|---|---|---|
-| [V1-5](https://github.com/suryalionael/co-op-radar-canada/issues/11) | Program-watch dry run: day 1 was Oct 31 (`pages: 30`), so day 7 is Nov 6. Then review every change. The 2 BC Public Service pages have failed every run from GitHub's runners (Oct 31 to Nov 2, server disconnects) but load fine from a home connection with the same client, so the site is most likely refusing cloud servers: replace them with another BC page or drop them | Lio | 1 h | Nov 7 |
-| [V1-2](https://github.com/suryalionael/co-op-radar-canada/issues/8) | Create the Vercel project (root `site/`), connect the repo, turn on Web Analytics | Lio | 0.5 h | Nov 10 |
 
 ## Backlog
 
@@ -29,8 +27,6 @@ Columns: **Backlog** → **This week** → **In progress** → **Review** (PR op
 | ID | Card | Owner | Est. | Due |
 |---|---|---|---|---|
 | [V1-4](https://github.com/suryalionael/co-op-radar-canada/issues/7) | Daily Action: 7 consecutive green days (must start by Dec 6); re-measure storage for ADR 0002 by Nov 7 | Lio | 0.5 h | Dec 12 |
-| [V1-5](https://github.com/suryalionael/co-op-radar-canada/issues/11) | Review the 7-day program-watch dry run; fix noisy pages | Lio | 1 h | Nov 24 |
-| [V1-7](https://github.com/suryalionael/co-op-radar-canada/issues/12) | Hand-label postings: fill the 200 rows in `data/labels/postings.csv` (sheet in #31). Label soon: postings close | Lio | 3 h | Dec 6 |
 | [V1-8](https://github.com/suryalionael/co-op-radar-canada/issues/13) | Second labeller: independently label the 40 rows in `data/labels/postings_second.csv` (sheet in #31) | Ei | 1 h | Dec 6 |
 | [V1-9](https://github.com/suryalionael/co-op-radar-canada/issues/14) | Publish evaluation (counts, Wilson intervals, agreement) in README and `docs/evaluation.md` | Lio | 0.5 h | Dec 8 |
 | [V1-11](https://github.com/suryalionael/co-op-radar-canada/issues/15) | Final About page wording. Coverage gap added in #30; still to check: "How accurate is it?" must match what V1-9 publishes | Lio | 0.25 h | Dec 11 |
@@ -93,3 +89,6 @@ Weekly market page · StatCan vacancy chart · coverage-over-season chart · rec
 | V1-10 | "Term unclear" for Spring-only postings; warning when the stated term had already ended ([#29](https://github.com/suryalionael/co-op-radar-canada/pull/29)) | Lio | Nov 2 |
 | V1-11 | About page gives the measured coverage gap (ADR 0009) ([#30](https://github.com/suryalionael/co-op-radar-canada/pull/30)) | Lio | Nov 2 |
 | V1-7 | Blank label sheets (200 rows, 40 for Ei), shuffled so the order hides our student-role call ([#31](https://github.com/suryalionael/co-op-radar-canada/pull/31)) | Lio | Nov 2 |
+| [V1-2](https://github.com/suryalionael/co-op-radar-canada/issues/8) | Vercel project live at co-op-radar-canada.vercel.app (URL in README, #35) | Lio | Nov 23 |
+| [V1-7](https://github.com/suryalionael/co-op-radar-canada/issues/12) | 200-row evaluation sheet labelled (by Claude; results provisional until V1-8), #35 | Lio | Nov 23 |
+| [V1-5](https://github.com/suryalionael/co-op-radar-canada/issues/11) | Program-watch review: BC pages kept with one retry, NRCan replaced (#38); false alerts fixed (#42) | Lio, Ei | Dec 6 |

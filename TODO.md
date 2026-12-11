@@ -9,13 +9,13 @@ Checklists per person. Each item links to its GitHub issue; the order of work is
 - [x] **[P0-3](https://github.com/suryalionael/co-op-radar-canada/issues/6)** Bytes per day into ADR 0002; mark it Accepted (Oct 30: about 0.83 GB a year at 171 boards; re-measure by Nov 7)
 
 ### v1 — by Dec 13
-- [ ] **[V1-2](https://github.com/suryalionael/co-op-radar-canada/issues/8)** Vercel project: follow [docs/deploy.md](docs/deploy.md)
+- [x] **[V1-2](https://github.com/suryalionael/co-op-radar-canada/issues/8)** (Done: live at co-op-radar-canada.vercel.app, URL in README since #35) Vercel project: follow [docs/deploy.md](docs/deploy.md)
 - [x] **V1-3** Merge to `main`, run the Daily workflow by hand once (Oct 29: green, 46 postings published)
-- [ ] **[V1-4](https://github.com/suryalionael/co-op-radar-canada/issues/7)** 7 consecutive green Daily runs (start no later than Dec 6). Oct 31 and Nov 1 green with 171 boards; recall re-run Nov 1 (64/70 = 0.91). By Nov 7, re-measure storage for ADR 0002
-- [ ] **[V1-5](https://github.com/suryalionael/co-op-radar-canada/issues/11)** Review the program-watch dry run: day 1 Oct 31, review on Nov 7. Fix or drop the 2 BC Public Service pages, which fail from GitHub's runners
+- [ ] **[V1-4](https://github.com/suryalionael/co-op-radar-canada/issues/7)** 7 consecutive green Daily runs (start no later than Dec 6). Oct 31 and Nov 1 green with 171 boards; recall re-run Nov 1 (64/70 = 0.91). By Nov 7, re-measure storage for ADR 0002. Dec 8: the main job has been green daily, but the optional Azure `warehouse` job failed on Dec 7 (SQL firewall refuses the runner's IP), which marks the run red
+- [x] **[V1-5](https://github.com/suryalionael/co-op-radar-canada/issues/11)** (Done: BC pages kept with one retry and NRCan replaced in #38; false alerts fixed in #42 (#11)) Review the program-watch dry run: day 1 Oct 31, review on Nov 7. Fix or drop the 2 BC Public Service pages, which fail from GitHub's runners
 - [x] **[V1-6](https://github.com/suryalionael/co-op-radar-canada/issues/10)** Tune extractors on real postings; every fix gets a test (Oct 30: graduation dates, month-and-year terms, duration ranges on the site)
-- [ ] **[V1-7](https://github.com/suryalionael/co-op-radar-canada/issues/12)** Label postings: the 200-row sheet `data/labels/postings.csv` is ready (#31); fill it in, opening each URL
-- [ ] **[V1-9](https://github.com/suryalionael/co-op-radar-canada/issues/14)** `python -m pipeline.cli evaluate`; publish in README and `docs/evaluation.md`, with agreement from V1-8
+- [x] **[V1-7](https://github.com/suryalionael/co-op-radar-canada/issues/12)** (Done in #35: 200 rows labelled by Claude, so results stay provisional until V1-8) Label postings: the 200-row sheet `data/labels/postings.csv` is ready (#31); fill it in, opening each URL
+- [ ] **[V1-9](https://github.com/suryalionael/co-op-radar-canada/issues/14)** `python -m pipeline.cli evaluate`; publish in README and `docs/evaluation.md`, with agreement from V1-8. Provisional results published in #35; agreement still waits on V1-8
 - [ ] **[V1-10](https://github.com/suryalionael/co-op-radar-canada/issues/15)** Review and polish the site draft (`cd site && npm install && npm run dev:sample`)
 - [ ] **[V1-11](https://github.com/suryalionael/co-op-radar-canada/issues/15)** Final About page wording
 - [ ] **[V1-13](https://github.com/suryalionael/co-op-radar-canada/issues/17)** LinkedIn launch post (only real numbers)
