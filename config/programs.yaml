@@ -243,6 +243,8 @@ programs:
     name: "Deloitte Canada students"
     url: https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html
     verified: 2026-10-30
+    note: "Deloitte Canada posted its 2027 student roles on careers.deloitte.ca on Dec 10: 16 Summer/Co-op 2027 intern postings (e.g. Corporate Finance, Analytic Insights, Software Engineering, Cyber, Tax) and 11 New Grad 2027 postings. Search careers.deloitte.ca for \"2027\" to apply."
+    note_date: 2026-12-10
   - id: pwc_ca_students
     employer_id: pwc_canada
     name: "PwC Canada campus careers"
