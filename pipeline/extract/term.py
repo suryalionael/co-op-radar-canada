@@ -30,10 +30,11 @@ term. Any date with a graduation word shortly before it in the same sentence is
 skipped.
 
 A season with no year ("Summer Co-op", "Intern (Summer)", "Winter Session") is
-used only when nothing above matched. It becomes the next term of that season after
-a reference date (the day the posting was last seen open), or that season of a bare
-year the title gives ("Intern (Summer) - 2027"). Its status is `inferred`, never
-`stated`. Without a reference date nothing is inferred.
+used only when nothing above matched, and from the description only when it names
+one season (several are a program blurb, not this role's term). It becomes the next
+term of that season after a reference date (the day the posting was last seen open),
+or that season of a bare year the title gives ("Intern (Summer) - 2027"). Its status
+is `inferred`, never `stated`. Without a reference date nothing is inferred.
 
 A bare year with no season ("Intern 2027", "(2027)") names no term, so it adds none;
 it is kept as `year`.
@@ -321,10 +322,15 @@ def _infer(title: str, description: str, result: TermResult, reference: dt.date)
     found: list[tuple[str, str]] = []  # (season, matched text)
     for m in SEASON_WORD.finditer(title):
         found.append((SEASONS[m["season"].lower()], m.group(0)))
+    from_description = []
     for m in SEASON_ONLY.finditer(description):
         if not _about_graduation(description, m.start()):
             word = m["season"] or m["season2"] or m["season3"]
-            found.append((SEASONS[word.lower()], m.group(0)))
+            from_description.append((SEASONS[word.lower()], m.group(0)))
+    # A description naming several seasons ("Winter Term: Jan-Apr... Summer Term: May-Aug") describes a
+    # program, not this role's term; one season is used only when it is the only one named.
+    if not found and len({season for season, _ in from_description}) == 1:
+        found = from_description
     for season, matched in found:
         if season in AMBIGUOUS_SEASONS:
             if matched not in result.ambiguous:

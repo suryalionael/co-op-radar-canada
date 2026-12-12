@@ -600,3 +600,9 @@ def test_term_started() -> None:
 )
 def test_senior_titles_need_a_student_word(title: str, employment_type: str | None, student: bool) -> None:
     assert extract_role_type(title, "", employment_type).is_student_role is student
+
+
+def test_description_listing_every_season_infers_nothing() -> None:
+    blurb = "We hire for 3 terms. Winter Term: Jan-Apr. Summer Term: May-Aug. Fall Term: Sep-Dec."
+    assert extract_term("Business Operations Intern", blurb, reference=DEC_12).terms == []
+    assert extract_term("Intern", "This is a fall term placement.", reference=DEC_12).terms == ["Fall 2027"]
