@@ -169,6 +169,7 @@ def postings_table(postings: list[Posting]) -> pa.Table:
             ("work_auth", pa.string()),
             ("existing_vacancy", pa.bool_()),
             ("ai_screening", pa.bool_()),
+            ("skills", pa.list_(pa.string())),
         ]
     )
     return pa.Table.from_pylist(rows, schema=schema)

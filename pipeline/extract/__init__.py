@@ -10,6 +10,7 @@ from pipeline.extract.duration import extract_duration
 from pipeline.extract.pay import extract_pay
 from pipeline.extract.province import extract_location
 from pipeline.extract.role_type import extract_role_type
+from pipeline.extract.skills import extract_skills
 from pipeline.extract.term import extract_term
 from pipeline.extract.track import extract_track
 from pipeline.extract.work_auth import extract_work_auth
@@ -128,4 +129,5 @@ def extract_posting(raw: RawPosting, description_html: str, reference: dt.date |
         "work_auth": work_auth,
         "existing_vacancy": disclosures.existing_vacancy,
         "ai_screening": disclosures.ai_screening,
+        "skills": extract_skills(raw.title, description, raw.employer_id),
     }

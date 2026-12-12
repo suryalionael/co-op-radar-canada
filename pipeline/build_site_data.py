@@ -72,6 +72,7 @@ POSTING_FIELDS = [
     "work_auth",
     "existing_vacancy",
     "ai_screening",
+    "skills",
 ]
 FACT_FIELDS = ["pay_min", "pay_max", "pay_period", "pay_currency", "work_auth", "existing_vacancy", "ai_screening"]
 EVIDENCE_KEYS = (
@@ -85,6 +86,7 @@ DEFAULTS = {  # columns added after the first processed files
     "flag_term_in_past": "FALSE",
     "term_year": "NULL",
     **dict.fromkeys(FACT_FIELDS, "NULL"),
+    "skills": "CAST([] AS VARCHAR[])",
 }
 
 

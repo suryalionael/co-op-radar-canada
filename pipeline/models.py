@@ -160,6 +160,7 @@ class Posting(BaseModel):
     status: Status
     # The term had started or ended before today, or every stated term ended before the posting date.
     flag_term_in_past: bool = False
+    skills: list[str] = Field(default_factory=list)  # canonical names from pipeline/extract/skills.py
     term_year: int | None = None  # year of the first term, or a bare year ("Intern 2027") when no term is named
     deadline: dt.date | None = None
     # The board's own structured fields, verbatim (ADR 0008).
