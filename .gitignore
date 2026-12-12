@@ -14,3 +14,6 @@ data/reference/raw/
 
 # superpowers plan workspaces
 .superpowers/
+
+# Posting texts for hand labelling (scripts/score_labels.py export); descriptions stay on the data branch
+data/labels/sample_text.md
