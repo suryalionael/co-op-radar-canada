@@ -13,7 +13,7 @@ Labelling sheet columns (one row per posting, filled in by hand from the posting
   A range ("4-16 months") is labelled by its two ends ("4;16"), the same way the
   extractor stores it with duration_is_range set (ADR 0008).
 - province: ON, BC, ..., REMOTE_CA, or UNKNOWN; several separated by ";" in posting order.
-- track: data_science | data_analytics | data_eng | ml_ai | software | business_ops | other
+- track: data_science | data_analytics | data_eng | ml_ai | software | business_ops | design | hardware | other
 - is_student_role: yes or no
 
 The sheet is exported without the extractor's answers, so labels are not

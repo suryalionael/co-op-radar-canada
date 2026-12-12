@@ -23,7 +23,8 @@ PROVINCES = {
 }  # fmt: skip
 TRACKS = {
     "software": "Software", "data_science": "Data science", "data_analytics": "Data analytics",
-    "data_eng": "Data engineering", "ml_ai": "ML / AI", "business_ops": "Business and operations", "other": "Other",
+    "data_eng": "Data engineering", "ml_ai": "ML / AI", "business_ops": "Business and operations",
+    "design": "Design and UX", "hardware": "Hardware and electrical", "other": "Other",
 }  # fmt: skip
 TERM_PATTERN = re.compile(r"^(Winter|Spring|Summer|Fall) 20\d\d$")
 COMPANY_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_-]{0,99}$")

@@ -352,7 +352,8 @@ def test_remote(location: str, hint: str, remote: Remote) -> None:
         ("Business Intelligence Intern", Track.data_analytics),
         ("Software Developer Co-op", Track.software),
         ("Backend Engineering Intern", Track.software),
-        ("Mechanical Engineering Intern", Track.other),
+        ("Mechanical Engineering Intern", Track.hardware),
+        ("Civil Engineering Intern", Track.other),
         ("Marketing Co-op", Track.business_ops),
         ("Finance Intern", Track.business_ops),
     ],
@@ -362,9 +363,59 @@ def test_track_from_title(title: str, track: Track) -> None:
 
 
 def test_track_falls_back_to_description() -> None:
-    description = "You will build data pipelines and ETL jobs. Experience with ETL tools is a plus."
+    description = "You will build data pipelines and ETL jobs. Experience with ETL tools and Airflow is a plus."
     assert extract_track("Co-op Student, Summer 2027", description)[0] is Track.data_eng
     assert extract_track("Co-op Student", "One mention of software.")[0] is Track.other
+
+
+AI_BOILERPLATE = "We use AI everywhere. AI tools, AI agents and AI-first teams. Data drives our analytics."
+
+
+@pytest.mark.parametrize(
+    ("title", "track"),
+    [
+        # Known errors in the Dec 12 data (the old rules gave the track in the comment).
+        ("Graphic Design Intern", Track.design),  # data_analytics
+        ("UX Research Intern (Summer 2027)", Track.design),  # data_analytics
+        ("Content Design Intern (Summer 2027)", Track.design),  # ml_ai
+        ("Intern - Strategic Sourcing & Third-Party Management , Winter 2027", Track.business_ops),  # ml_ai
+        ("Hardware Field Quality Engineer Intern (Summer 2027)", Track.hardware),  # data_analytics
+        ("Industrialization Engineer Intern (Summer 2027)", Track.hardware),  # software
+        # Design beats AI in the title; chip design is hardware, not design.
+        ("Product Design Intern for AI and Human Agents Platform", Track.design),
+        ("Product Graphic Designer - Internship Winter 2027", Track.design),
+        ("Design Verification Engineer Intern (Toronto)", Track.hardware),
+        ("FPGA Digital Design Engineering Intern (May 2027)", Track.hardware),
+        ("Hardware Intern - AI HW & SoC (Canada)", Track.hardware),
+        ("Stagiaire en ingénierie de la qualité terrain, matériel (été 2027)", Track.hardware),
+        ("Systems Intern - Validation, Software, Design, Architecture & Packaging", Track.software),
+        ("Stagiaire en programmation UI / UI programming intern", Track.software),
+        # Generic words no longer decide.
+        ("Developer Intern, Data Security - Winter 2027", Track.software),
+        ("Intern - Marketing (Web)", Track.business_ops),
+        ("Intern - Office Experience and Facilities Winter 2027", Track.business_ops),
+        ("IT Intern, IT Support - Winter 2027", Track.other),
+        ("Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)", Track.ml_ai),
+    ],
+)
+def test_track_title_decides(title: str, track: Track) -> None:
+    assert extract_track(title, AI_BOILERPLATE)[0] is track
+
+
+def test_track_ai_boilerplate_in_description_is_not_ml() -> None:
+    assert extract_track("Internship", AI_BOILERPLATE)[0] is Track.other
+    assert extract_track("Growth Intern (Winter 2027)", AI_BOILERPLATE)[0] is Track.business_ops
+
+
+def test_track_description_breaks_a_tie_within_the_title_family() -> None:
+    chips = "Validate silicon bring-up. Debug the SoC, read schematics and use an oscilloscope on the PCB."
+    assert extract_track("System Validation Engineer Intern", chips)[0] is Track.hardware
+    assert extract_track("System Validation Engineer Intern", "Write tests.")[0] is Track.software
+    # The description cannot leave the family the title names: "Engineer" never becomes design.
+    figma = "Figma prototypes, wireframes, usability tests, Figma, Figma."
+    assert extract_track("Test Engineering Co-op", figma)[0] is Track.software
+    # CAD in a description is usually Canadian dollars, not drafting software.
+    assert extract_track("Test Engineering Co-op", "Pay: $25 CAD. CAD 30. CAD hourly.")[0] is Track.software
 
 
 @pytest.mark.parametrize(

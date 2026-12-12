@@ -24,6 +24,8 @@ export const TRACKS: Record<string, string> = {
   data_eng: "Data engineering",
   ml_ai: "ML / AI",
   business_ops: "Business and operations",
+  design: "Design and UX",
+  hardware: "Hardware and electrical",
   other: "Other",
 };
 

@@ -67,6 +67,8 @@ class Track(StrEnum):
     ml_ai = "ml_ai"
     software = "software"
     business_ops = "business_ops"
+    design = "design"  # graphic, UX/UI, product and content design, UX research, animation
+    hardware = "hardware"  # chips, circuits, electrical, mechanical and manufacturing engineering
     other = "other"
 
 
