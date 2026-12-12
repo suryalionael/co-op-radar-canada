@@ -581,3 +581,22 @@ def test_term_started() -> None:
     assert term_started(["Fall 2026"], None, DEC_12)
     assert not term_started(["Fall 2026", "Winter 2027"], None, DEC_12)  # Winter has not started yet
     assert not term_started([], None, DEC_12)
+
+
+@pytest.mark.parametrize(
+    ("title", "employment_type", "student"),
+    [
+        ("VP, Co-op Marketing", None, False),  # inflated Kensington Tours in top_companies
+        ("Team Lead, Co-op Program", None, False),
+        ("Director, Student Programs", None, False),
+        ("Senior Software Engineer", None, False),
+        ("Head of Internship Recruiting", None, False),
+        ("Co-op Marketing Specialist", None, False),
+        ("Operations Product Manager Co-Op", None, True),  # Kabam: a real co-op
+        ("Product Manager Intern", None, True),
+        ("Influencer Manager Coordinator - Internship Winter 2027", None, True),
+        ("Senior Analyst", "Intern", True),  # the board's structured field says intern
+    ],
+)
+def test_senior_titles_need_a_student_word(title: str, employment_type: str | None, student: bool) -> None:
+    assert extract_role_type(title, "", employment_type).is_student_role is student

@@ -26,6 +26,13 @@ Every rule matches whole words only:
   and English "Early Stage" do not match.
 - student: "student(s)" unless it names a service for students ("Student
   Success", "Student Services") or follows "for/to/with" ("Advisor for students").
+
+Co-op marketing and co-op advertising are a kind of marketing, not a co-op term.
+
+A senior title is never a student role from the title alone: one with a senior word
+(VP, director, manager, senior, lead, head of, principal, staff, chief) needs a
+student word beside it ("Product Manager Intern", "Operations Product Manager
+Co-Op"), or a structured field that says student. "VP, Co-op Marketing" is not.
 """
 
 from __future__ import annotations
@@ -35,7 +42,7 @@ from dataclasses import dataclass
 
 from pipeline.models import RoleType
 
-COOP = re.compile(r"\bco[-‐‑ ]?ops?\b", re.IGNORECASE)
+COOP = re.compile(r"\bco[-‐‑ ]?ops?\b(?!\s+(?:marketing|advertising|ads)\b)", re.IGNORECASE)
 INTERN = re.compile(
     r"\binterns?\b|\binternships?\b|\bstagiaires?\b|\bstages?\b(?=\s+(?:en|de|du|d['’]|à)\b)|"
     r"\bsummer (?:analyst|associate|engineer|developer)s?\b",
@@ -52,6 +59,15 @@ PATTERNS: list[tuple[RoleType, re.Pattern[str]]] = [
     (RoleType.intern, INTERN),
     (RoleType.student, STUDENT),
 ]
+SENIOR = re.compile(
+    r"\b(?:VP|SVP|AVP|vice[- ]president|director|manager|senior|sr\.?|lead|head of|principal|staff|chief)\b",
+    re.IGNORECASE,
+)
+# Student words that name a program or office a senior person runs ("Team Lead, Co-op Program").
+PROGRAM_NAME = re.compile(
+    r"\b(?:co[-‐‑ ]?ops?|intern(?:ship)?s?|students?)\s+(?:programs?|office|relations|recruit\w*|team)\b",
+    re.IGNORECASE,
+)
 SPECIFICITY = {RoleType.coop: 3, RoleType.intern: 2, RoleType.student: 1, RoleType.none: 0}
 
 
@@ -81,6 +97,8 @@ def extract_role_type(title: str, description: str = "", employment_type: str | 
     best = structured
     if SPECIFICITY[from_title.role_type] > SPECIFICITY[best.role_type]:
         best = from_title
+    if best is from_title and SENIOR.search(title) and match(PROGRAM_NAME.sub(" ", title))[0] is RoleType.none:
+        return RoleTypeResult()  # "Director, Student Programs": the student word names the program, not the role
     if not best.is_student_role:
         return RoleTypeResult()
     if best.role_type is RoleType.student and description:
