@@ -303,6 +303,17 @@ def posting_history(
 
 
 MIN_FOR_MEDIAN = 3
+MIN_FOR_QUARTILES = 5
+HOURS_PER_YEAR = 2080  # 40 hours a week, 52 weeks: how a stated weekly, monthly or yearly wage becomes hourly
+TO_HOURLY = {"hour": 1.0, "week": 1 / 40, "month": 12 / HOURS_PER_YEAR, "year": 1 / HOURS_PER_YEAR}
+TOP_EMPLOYERS = 20
+TOP_SKILLS = 15
+STATS_COLUMNS = {  # read for the stats when the column exists; older files get the default
+    "remote": "'unknown'",
+    "term_status": "NULL",
+    "duration_is_range": "FALSE",
+    "skills": "CAST([] AS VARCHAR[])",
+}
 
 
 def _count(values: list[Any]) -> list[dict[str, Any]]:
@@ -323,6 +334,7 @@ def build_stats(con: duckdb.DuckDBPyConnection, processed: Path, names: dict[str
         return {"since": None, "postings": 0}
     columns = {row["column_name"] for row in _rows(con, f"DESCRIBE SELECT * FROM read_parquet('{path.as_posix()}')")}
     facts = ", ".join(f if f in columns else f"NULL AS {f}" for f in FACT_FIELDS)
+    facts += "".join(f", {c}" if c in columns else f", {d} AS {c}" for c, d in STATS_COLUMNS.items())
     rows = [
         r
         for r in _rows(
@@ -372,6 +384,94 @@ def build_stats(con: duckdb.DuckDBPyConnection, processed: Path, names: dict[str
         "existing_vacancy": _count([r["existing_vacancy"] for r in rows if r["existing_vacancy"] is not None]),
         "ai_screening": _count([r["ai_screening"] for r in rows if r["ai_screening"] is not None]),
         "top_companies": [{"key": e["key"], "name": names[e["key"]], "n": e["n"]} for e in employers],
+    } | analytics_stats(rows, names, first_read)
+
+
+def _share(n: int, of: int) -> dict[str, Any]:
+    return {"n": n, "of": of, "share": round(n / of, 3) if of else None}
+
+
+def hourly_pay(row: dict[str, Any]) -> float | None:
+    """The midpoint of a stated Canadian (or unmarked) wage, as an hourly rate; None if there is none."""
+    factor = TO_HOURLY.get(row["pay_period"] or "")
+    if row["pay_min"] is None or factor is None or row["pay_currency"] not in ("CAD", None):
+        return None
+    high = row["pay_max"] if row["pay_max"] is not None else row["pay_min"]
+    return float((row["pay_min"] + high) / 2 * factor)
+
+
+def _distribution(key: str, values: list[float]) -> dict[str, Any]:
+    """min, quartiles and max; quartiles need MIN_FOR_QUARTILES values, else only n, min and max are given."""
+    out: dict[str, Any] = {"key": key, "n": len(values), "min": None, "p25": None, "median": None, "p75": None,
+                           "max": None}  # fmt: skip
+    if values:
+        out |= {"min": round(min(values), 2), "max": round(max(values), 2)}
+    if len(values) >= MIN_FOR_QUARTILES:
+        p25, median, p75 = statistics.quantiles(values, n=4, method="inclusive")
+        out |= {"p25": round(p25, 2), "median": round(median, 2), "p75": round(p75, 2)}
+    return out
+
+
+def duration_label(options: list[float] | None, is_range: bool) -> str:
+    """How a posting states its length: "4", "4|8" (either), "4-16" (a range) or "not_stated"."""
+    if not options:
+        return "not_stated"
+    text = [f"{m:g}" for m in options]
+    return f"{text[0]}-{text[-1]}" if is_range else "|".join(text)
+
+
+def analytics_stats(
+    rows: list[dict[str, Any]], names: dict[str, str], first_read: dict[str, dt.date]
+) -> dict[str, Any]:
+    """Stats for the analytics views, documented in docs/analytics.md. Same postings as build_stats."""
+    total = len(rows)
+    weekly_by_track: dict[tuple[dt.date, str], int] = {}
+    for r in rows:
+        if r["first_seen"] != first_read[r["employer_id"]]:
+            monday = r["first_seen"] - dt.timedelta(days=r["first_seen"].weekday())
+            weekly_by_track[(monday, r["track"])] = weekly_by_track.get((monday, r["track"]), 0) + 1
+
+    hourly: dict[str, list[float]] = {}
+    for r in rows:
+        rate = hourly_pay(r)
+        if rate is not None:
+            hourly.setdefault(r["track"], []).append(rate)
+    pay_distribution = [_distribution(t, v) for t, v in sorted(hourly.items(), key=lambda kv: (-len(kv[1]), kv[0]))]
+    pay_distribution.append(_distribution("all", [v for vs in hourly.values() for v in vs]))
+
+    by_employer = _count([r["employer_id"] for r in rows])
+    top = by_employer[:TOP_EMPLOYERS]
+
+    by_track: dict[str, list[dict[str, Any]]] = {}
+    for r in rows:
+        by_track.setdefault(r["track"], []).append(r)
+    skills_by_track = {
+        track: [
+            {"key": c["key"], "n": c["n"], "share": round(c["n"] / len(group), 3)}
+            for c in _count([sk for r in group for sk in (r["skills"] or [])])[:TOP_SKILLS]
+        ]
+        for track, group in sorted(by_track.items())
+    }
+    return {
+        "weekly_by_track": [
+            {"week": w.isoformat(), "track": t, "n": n} for (w, t), n in sorted(weekly_by_track.items())
+        ],
+        "pay_hourly_distribution": pay_distribution,
+        "stated_share": {
+            "term": _share(sum(r["term_status"] == "stated" for r in rows), total),
+            "term_inferred": _share(sum(r["term_status"] == "inferred" for r in rows), total),
+            "length": _share(sum(bool(r["duration_options_months"]) for r in rows), total),
+            "pay": _share(sum(r["pay_min"] is not None for r in rows), total),
+        },
+        "remote": _count([r["remote"] for r in rows]),
+        "durations": _count([duration_label(r["duration_options_months"], r["duration_is_range"]) for r in rows]),
+        "work_auth_not_stated": sum(not r["work_auth"] for r in rows),
+        "top_employers": [
+            {"key": e["key"], "name": names[e["key"]], "n": e["n"], "share": round(e["n"] / total, 3)} for e in top
+        ],
+        "top_employers_share": _share(sum(e["n"] for e in top), total) | {"top": TOP_EMPLOYERS},
+        "skills": _count([sk for r in rows for sk in (r["skills"] or [])])[:30],
+        "skills_by_track": skills_by_track,
     }
 
 

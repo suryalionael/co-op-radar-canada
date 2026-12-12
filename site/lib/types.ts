@@ -64,6 +64,7 @@ export interface Posting {
   term_status?: TermStatus | null; // absent in older data
   flag_term_in_past?: boolean; // the term had started before the data date, or ended before the posting date
   term_year?: number | null; // year of the first term, or a bare year ("Intern 2027") with no season
+  skills?: string[]; // canonical skill names (pipeline/extract/skills.py)
   term_start: string | null;
   term_end: string | null;
   duration_options_months: number[];

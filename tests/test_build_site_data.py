@@ -478,3 +478,63 @@ def test_season_stats(tmp_path: Path) -> None:
     assert s["work_auth"] == [{"key": "citizen_pr", "n": 1}]
     assert s["top_companies"] == [{"key": "acme", "name": "Acme Corp", "n": 5}]
     assert s["terms"] == [{"key": "Summer 2027", "n": 5}]
+
+
+def test_analytics_stats(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    d = dt.date
+    hourly = {"pay_period": "hour", "pay_currency": "CAD"}
+    write_postings(
+        [
+            posting("backlog", first_seen=d(2026, 10, 1), skills=["SQL"]),  # first day the board was read
+            posting("a", first_seen=d(2026, 11, 2), pay_min=20.0, pay_max=20.0, **hourly, skills=["SQL", "Python"]),
+            posting("b", first_seen=d(2026, 11, 3), pay_min=30.0, pay_max=30.0, **hourly, remote=Remote.remote),
+            posting("c", first_seen=d(2026, 11, 4), pay_min=40.0, pay_max=40.0, **hourly,
+                    term_status=TermStatus.inferred),
+            posting("d", first_seen=d(2026, 11, 10), pay_min=50.0, pay_max=60.0, **hourly,
+                    duration_options_months=[4.0, 8.0]),
+            # $4,160 a month is $24 an hour at 40 hours a week.
+            posting("e", first_seen=d(2026, 11, 10), pay_min=4160.0, pay_max=4160.0, pay_period="month",
+                    duration_options_months=[4.0, 16.0], duration_is_range=True),
+            posting("usd", first_seen=d(2026, 11, 11), pay_min=99.0, pay_max=99.0, pay_period="hour",
+                    pay_currency="USD", track=Track.software, duration_options_months=[], work_auth="citizen_pr"),
+        ],
+        processed / "postings.parquet",
+    )  # fmt: skip
+    build(processed, out, employers, tmp_path / "none.jsonl")
+    s = json.loads((out / "stats.json").read_text())
+    assert s["weekly_by_track"] == [
+        {"week": "2026-11-02", "track": "data_science", "n": 3},
+        {"week": "2026-11-09", "track": "data_science", "n": 2},
+        {"week": "2026-11-09", "track": "software", "n": 1},
+    ]
+    # Hourly midpoints 20, 24, 30, 40, 55; the USD posting is left out.
+    assert s["pay_hourly_distribution"] == [
+        {"key": "data_science", "n": 5, "min": 20.0, "p25": 24.0, "median": 30.0, "p75": 40.0, "max": 55.0},
+        {"key": "all", "n": 5, "min": 20.0, "p25": 24.0, "median": 30.0, "p75": 40.0, "max": 55.0},
+    ]
+    assert s["stated_share"]["term"] == {"n": 6, "of": 7, "share": 0.857}
+    assert s["stated_share"]["term_inferred"] == {"n": 1, "of": 7, "share": 0.143}
+    assert s["stated_share"]["length"]["n"] == 6 and s["stated_share"]["pay"]["n"] == 6
+    assert s["remote"] == [{"key": "hybrid", "n": 6}, {"key": "remote", "n": 1}]
+    assert s["durations"] == [
+        {"key": "4", "n": 4}, {"key": "4-16", "n": 1}, {"key": "4|8", "n": 1}, {"key": "not_stated", "n": 1}
+    ]  # fmt: skip
+    assert s["work_auth_not_stated"] == 6
+    assert s["top_employers"] == [{"key": "acme", "name": "Acme Corp", "n": 7, "share": 1.0}]
+    assert s["top_employers_share"] == {"n": 7, "of": 7, "share": 1.0, "top": 20}
+    assert s["skills_by_track"]["data_science"] == [
+        {"key": "SQL", "n": 2, "share": 0.333}, {"key": "Python", "n": 1, "share": 0.167}
+    ]  # fmt: skip
+    assert s["skills_by_track"]["software"] == []
+    # Existing keys keep their meaning: pay_by_track is still hourly-stated pay only.
+    assert s["pay_by_track"] == [{"key": "data_science", "median": 35.0, "n": 4}]
+
+
+def test_duration_label() -> None:
+    from pipeline.build_site_data import duration_label
+
+    assert duration_label([], False) == "not_stated"
+    assert duration_label([3.5], False) == "3.5"
+    assert duration_label([4.0, 8.0, 12.0], False) == "4|8|12"
+    assert duration_label([4.0, 16.0], True) == "4-16"
