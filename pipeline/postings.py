@@ -21,7 +21,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from pipeline.extract import extract_posting
-from pipeline.extract.term import term_in_past
+from pipeline.extract.term import term_in_past, term_started
 from pipeline.models import BoardFetch, Posting, RawPosting, Status
 from pipeline.storage import posting_days, read_description, read_postings_day
 
@@ -79,7 +79,9 @@ class PostingLedger:
                     tracked.missed_fetches += 1
 
 
-def build_postings(data_root: Path) -> list[Posting]:
+def build_postings(data_root: Path, today: dt.date | None = None) -> list[Posting]:
+    """Every posting ever seen. `today` (default: the real date) decides whether a term has started."""
+    today = today or dt.date.today()
     ledger = PostingLedger()
     for day in posting_days(data_root):
         boards, raw = read_postings_day(data_root, day)
@@ -88,9 +90,11 @@ def build_postings(data_root: Path) -> list[Posting]:
     out = []
     for pid, t in sorted(ledger.postings.items()):
         p = t.latest
-        fields = extract_posting(p, read_description(data_root, p.description_hash))
+        fields = extract_posting(p, read_description(data_root, p.description_hash), reference=t.last_seen)
         posted = fields["posted_on"] or t.first_seen
-        fields["flag_term_in_past"] = term_in_past(fields["terms"], fields["term_end"], posted)
+        fields["flag_term_in_past"] = term_in_past(fields["terms"], fields["term_end"], posted) or term_started(
+            fields["terms"], fields["term_start"], today
+        )
         out.append(
             Posting(
                 id=pid,
@@ -151,6 +155,7 @@ def postings_table(postings: list[Posting]) -> pa.Table:
             ("missed_fetches", pa.int32()),
             ("status", pa.string()),
             ("flag_term_in_past", pa.bool_()),
+            ("term_year", pa.int32()),
             ("deadline", pa.date32()),
             ("employment_type_raw", pa.string()),
             ("department", pa.string()),

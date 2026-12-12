@@ -135,9 +135,14 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
                 schools (May to August at Waterloo, January to April at SFU). Check the dates with the employer.
               </p>
             )}
+            {p.term_status === "inferred" && (
+              <p className="mt-1 text-sm text-muted">
+                The posting names the season but not the year; we assume the next one. Check with the employer.
+              </p>
+            )}
             {p.flag_term_in_past && (
               <p className="mt-1 text-sm text-warning">
-                The term named here had already ended when this was posted. Check the dates with the employer.
+                This term has already started or ended. Check the dates with the employer.
               </p>
             )}
           </div>

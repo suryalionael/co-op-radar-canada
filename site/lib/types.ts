@@ -1,6 +1,6 @@
 // Shapes of the JSON written by pipeline/build_site_data.py. Keep in sync with it.
 
-export type TermStatus = "stated" | "ambiguous" | "not_stated";
+export type TermStatus = "stated" | "inferred" | "ambiguous" | "not_stated";
 export type DurationStatus = "stated" | "inferred_from_dates" | "not_stated";
 export type RemoteMode = "onsite" | "hybrid" | "remote" | "unknown";
 
@@ -62,7 +62,8 @@ export interface Posting {
   term: string | null;
   terms: string[];
   term_status?: TermStatus | null; // absent in older data
-  flag_term_in_past?: boolean; // every stated term had ended before the posting date
+  flag_term_in_past?: boolean; // the term had started before the data date, or ended before the posting date
+  term_year?: number | null; // year of the first term, or a bare year ("Intern 2027") with no season
   term_start: string | null;
   term_end: string | null;
   duration_options_months: number[];

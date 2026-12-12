@@ -55,6 +55,7 @@ POSTING_FIELDS = [
     "terms",
     "term_status",
     "flag_term_in_past",
+    "term_year",
     "term_start",
     "term_end",
     "duration_options_months",
@@ -82,6 +83,7 @@ DEFAULTS = {  # columns added after the first processed files
     "duration_is_range": "FALSE",
     "term_status": "NULL",
     "flag_term_in_past": "FALSE",
+    "term_year": "NULL",
     **dict.fromkeys(FACT_FIELDS, "NULL"),
 }
 

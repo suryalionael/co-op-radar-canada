@@ -332,3 +332,11 @@ def test_term_in_past_is_flagged_not_corrected(tmp_path: Path) -> None:
     assert p.term == "Winter 2026"  # kept exactly as stated
     assert p.flag_term_in_past is True
     assert p.term_status == "stated"
+
+
+def test_term_started_is_flagged_on_the_processing_day(tmp_path: Path) -> None:
+    write_fixture_days(tmp_path)  # a Summer 2027 co-op
+    [before] = build_postings(tmp_path, today=dt.date(2026, 12, 12))
+    [after] = build_postings(tmp_path, today=dt.date(2027, 5, 2))
+    assert before.term == after.term == "Summer 2027" and before.term_year == 2027
+    assert not before.flag_term_in_past and after.flag_term_in_past

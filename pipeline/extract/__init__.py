@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import datetime as dt
 from typing import Any
 
 from pipeline.extract.disclosures import extract_disclosures
@@ -41,13 +42,16 @@ def quote_context(span: str, *texts: str, width: int = CONTEXT_CHARS) -> str | N
     return None
 
 
-def extract_posting(raw: RawPosting, description_html: str) -> dict[str, Any]:
-    """Every extracted Posting field for one raw posting."""
+def extract_posting(raw: RawPosting, description_html: str, reference: dt.date | None = None) -> dict[str, Any]:
+    """Every extracted Posting field for one raw posting.
+
+    `reference` is the day the posting was last seen open; a season with no year is read as the next one after it.
+    """
     description = html_to_text(description_html)
     job = job_fields(raw)
     evidence: dict[str, str] = {}
 
-    term = extract_term(raw.title, description)
+    term = extract_term(raw.title, description, reference)
     if term.evidence:
         evidence["term"] = term.evidence
     if term.dates_evidence:
@@ -104,6 +108,7 @@ def extract_posting(raw: RawPosting, description_html: str) -> dict[str, Any]:
         "term_status": term.status,
         "term_start": term.start,
         "term_end": term.end,
+        "term_year": term.year,
         "duration_options_months": duration.options_months,
         "duration_is_range": duration.is_range,
         "duration_status": duration.status,

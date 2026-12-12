@@ -10,7 +10,7 @@ from pipeline.extract.duration import extract_duration, find_stated
 from pipeline.extract.province import extract_location
 from pipeline.extract.role_type import extract_role_type
 from pipeline.extract.student import is_student_role
-from pipeline.extract.term import extract_term, term_end_date, term_in_past
+from pipeline.extract.term import extract_term, term_end_date, term_in_past, term_started
 from pipeline.extract.track import extract_track
 from pipeline.models import DurationStatus, Province, Remote, RoleType, Track
 
@@ -516,3 +516,68 @@ def test_extract_posting_adds_contexts() -> None:
     fields = extract_posting(raw, "<p>This is a 4-month co-op on our analytics team.</p>")
     assert fields["evidence"]["term_context"] == "Data Co-op (Summer 2027)"
     assert fields["evidence"]["duration_context"] == "This is a 4-month co-op on our analytics team."
+
+
+# --- Seasons without a year, bare years, old years, terms already started --------
+
+DEC_12 = dt.date(2026, 12, 12)
+
+
+@pytest.mark.parametrize(
+    ("title", "description", "terms"),
+    [
+        ("Firmware Engineer Intern Summer Co-op", "", ["Summer 2027"]),
+        ("Firmware Engineer Intern Fall Co-op", "", ["Fall 2027"]),
+        ("Software Engineer, Intern (Summer)", "", ["Summer 2027"]),
+        ("Software Engineering Intern - Waterloo University - Winter Session", "", ["Winter 2027"]),
+        ("Intern", "This is a summer internship on our payments team.", ["Summer 2027"]),
+        ("Intern (Summer) - 2027", "", ["Summer 2027"]),  # the bare year gives the season its year
+    ],
+)
+def test_season_without_year_is_inferred(title: str, description: str, terms: list[str]) -> None:
+    r = extract_term(title, description, reference=DEC_12)
+    assert r.terms == terms and r.status == "inferred"
+
+
+def test_season_inference_counts_from_the_reference_day() -> None:
+    assert extract_term("Summer Co-op", "", reference=dt.date(2026, 3, 1)).terms == ["Summer 2026"]
+    assert extract_term("Summer Co-op", "", reference=dt.date(2026, 5, 1)).terms == ["Summer 2027"]
+    assert extract_term("Summer Co-op", "").terms == []  # no reference, no guess
+
+
+def test_season_inference_never_overrides_a_stated_term_or_maps_spring() -> None:
+    r = extract_term("Fall Co-op", "The term runs January to April 2027.", reference=DEC_12)
+    assert r.terms == ["Winter 2027"] and r.status == "stated"
+    r = extract_term("Firmware Engineer Intern Spring Co-Op", "", reference=DEC_12)
+    assert r.terms == [] and r.status == "ambiguous"
+    # A program blurb in the plural is not this role's term.
+    assert extract_term("Intern", "We hire summer interns every year.", reference=DEC_12).terms == []
+
+
+@pytest.mark.parametrize(
+    ("title", "description", "year"),
+    [
+        ("Software Engineering Intern 2027 (Toronto)", "", 2027),
+        ("AI/ML Engineer Intern (2027)", "", 2027),
+        ("Research Intern", "Our 2027 internship program runs in Toronto.", 2027),
+        ("Software Intern", "Founded in 2019.", None),
+    ],
+)
+def test_bare_year_is_kept_without_a_term(title: str, description: str, year: int | None) -> None:
+    r = extract_term(title, description, reference=DEC_12)
+    assert r.terms == [] and r.status == "not_stated" and r.year == year
+
+
+def test_years_before_2026_are_ignored() -> None:
+    r = extract_term("Software Engineer, Intern (Summer 2027) - TOR", "Our team grew a lot since Summer 2024.")
+    assert r.terms == ["Summer 2027"] and r.year == 2027
+    assert extract_term("Intern", "This co-op runs May to August 2025.").terms == []
+
+
+def test_term_started() -> None:
+    # Block: an 8-month Fall/Winter term starting 2026-09-01 is flagged on Dec 12.
+    assert term_started(["Fall 2026", "Winter 2027"], dt.date(2026, 9, 1), DEC_12)
+    assert not term_started(["Winter 2027"], dt.date(2027, 1, 4), DEC_12)
+    assert term_started(["Fall 2026"], None, DEC_12)
+    assert not term_started(["Fall 2026", "Winter 2027"], None, DEC_12)  # Winter has not started yet
+    assert not term_started([], None, DEC_12)

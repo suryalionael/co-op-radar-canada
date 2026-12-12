@@ -52,6 +52,7 @@ class TermStatus(StrEnum):
     stated = "stated"
     ambiguous = "ambiguous"  # e.g. "Spring 2027": evidence kept, never mapped to a term
     not_stated = "not_stated"
+    inferred = "inferred"  # a season with no year, read as its next term (pipeline/extract/term.py)
 
 
 class DurationStatus(StrEnum):
@@ -157,7 +158,9 @@ class Posting(BaseModel):
     last_seen: dt.date
     missed_fetches: int
     status: Status
-    flag_term_in_past: bool = False  # every stated term ended before the posting date; the term is kept as stated
+    # The term had started or ended before today, or every stated term ended before the posting date.
+    flag_term_in_past: bool = False
+    term_year: int | None = None  # year of the first term, or a bare year ("Intern 2027") when no term is named
     deadline: dt.date | None = None
     # The board's own structured fields, verbatim (ADR 0008).
     employment_type_raw: str | None = None
