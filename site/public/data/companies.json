@@ -216,94 +216,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 3 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/brave",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Brave",
-  "open_count": 3,
-  "posting_ids": [
-   "1e281f7cc752cf22",
-   "a41a8a68899cdec1",
-   "429a113b7331a298"
-  ],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "brave",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0
-   ],
-   "n_dates": 3,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "open",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 3,
-  "posting_ids": [
-   "69305c4a3640a7c9",
-   "8ab068372080dc92",
-   "a3b08e920cda5773"
-  ],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 12,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 12,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.lever.co/shyftlabs",
   "careers_url": "",
@@ -363,6 +275,49 @@
   "typical_open": null,
   "website": "",
   "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 3 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/brave",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Brave",
+  "open_count": 2,
+  "posting_ids": [
+   "1e281f7cc752cf22",
+   "429a113b7331a298"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "brave",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "n_dates": 3,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -499,26 +454,6 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/studiokraftonboard",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "KRAFTON Montréal Studio",
-  "open_count": 2,
-  "posting_ids": [
-   "00b96890ed191aa4",
-   "720d0843c25ad062"
-  ],
-  "program_ids": [],
-  "sector": "gaming",
-  "slug": "krafton_montreal",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/veeda-ai",
   "careers_url": "",
   "hiring_note": "",
@@ -532,6 +467,25 @@
   "program_ids": [],
   "sector": "ml_ai",
   "slug": "veeda_ai",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://job-boards.greenhouse.io/alayacare",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "AlayaCare",
+  "open_count": 1,
+  "posting_ids": [
+   "7b4bfe978b17cec9"
+  ],
+  "program_ids": [],
+  "sector": "healthtech",
+  "slug": "alayacare",
   "typical_open": null,
   "website": "",
   "window": null
@@ -687,6 +641,51 @@
   "typical_open": null,
   "website": "",
   "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 1,
+  "posting_ids": [
+   "69305c4a3640a7c9"
+  ],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "typical_open": {
+   "closed": 4,
+   "days": 3
+  },
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -972,23 +971,6 @@
   "program_ids": [],
   "sector": "insurtech",
   "slug": "alan",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/alayacare",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "AlayaCare",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "healthtech",
-  "slug": "alayacare",
   "typical_open": null,
   "website": "",
   "window": null
@@ -2530,6 +2512,23 @@
  {
   "badge": "quiet",
   "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/studiokraftonboard",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "KRAFTON Montréal Studio",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "gaming",
+  "slug": "krafton_montreal",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/later",
   "careers_url": "",
   "hiring_note": "",
@@ -2745,9 +2744,7 @@
   "name": "Moneris",
   "open_count": 0,
   "posting_ids": [],
-  "program_ids": [
-   "moneris_students"
-  ],
+  "program_ids": [],
   "sector": null,
   "slug": "moneris",
   "typical_open": null,
