@@ -4,7 +4,7 @@ Reads data/processed/*.parquet with DuckDB and writes site/public/data/:
 
     postings.json   open student postings in Canada, newest first
     programs.json   program-watch status and the change history
-    meta.json       data date per source, counts, and the site's coverage numbers
+    meta.json       data date per source, counts, the site's coverage numbers and the last fetch's failed boards
     companies.json  every tracked company with its open count and hiring window
 
 Output depends only on the data (no "generated at" clock time), so a day with
@@ -113,6 +113,33 @@ def last_fetch_days(run_log: Path) -> dict[str, str | None]:
         if key and entry.get("day"):
             days[key] = max(days[key] or "", entry["day"])
     return days
+
+
+def last_fetch(run_log: Path, companies: list[dict[str, str]]) -> dict[str, Any] | None:
+    """The latest postings fetch: day, boards read, and the employers whose board failed, from run_log.jsonl."""
+    if not run_log.exists():
+        return None
+    entry = None
+    for line in run_log.read_text(encoding="utf-8").splitlines():
+        if line.strip() and (row := json.loads(line)).get("command") == "fetch-postings":
+            entry = row
+    if entry is None:
+        return None
+    names = {f"{c['board_type']}/{c['board_token']}": c["name"] for c in companies if c["board_type"]}
+    failed = []
+    for text in entry.get("failed") or []:
+        board, _, error = text.partition(": ")
+        failed.append({"employer": names.get(board, board), "error": error.removeprefix("stopped: ")})
+    return {"day": entry.get("day"), "boards": entry.get("boards"), "failed": failed}
+
+
+def tracked_since(con: duckdb.DuckDBPyConnection, processed: Path) -> dict[str, str]:
+    """The first day each employer's board was read: the earliest first_seen of any of its postings, any role."""
+    path = processed / "postings.parquet"
+    if not path.exists():
+        return {}
+    sql = f"SELECT employer_id, min(first_seen) AS day FROM read_parquet('{path.as_posix()}') GROUP BY employer_id"
+    return {row["employer_id"]: str(row["day"]) for row in _rows(con, sql)}
 
 
 def build_postings(con: duckdb.DuckDBPyConnection, processed: Path, employers: dict[str, dict[str, Any]]) -> list[Any]:
@@ -385,6 +412,7 @@ def build_companies(
     dates: dict[str, list[dt.date]],
     today: dt.date,
     typical: dict[str, dict[str, int]] | None = None,
+    since: dict[str, str] | None = None,
 ) -> list[Any]:
     """One record per company row (already filtered to show = yes), with its open postings and calendar."""
     open_ids: dict[str, list[str]] = {}
@@ -425,6 +453,7 @@ def build_companies(
                 "hiring_source": c["hiring_source"],
                 "badge": badge(window, len(ids), today),
                 "typical_open": (typical or {}).get(eid),  # {"days", "closed"}, or None
+                "tracked_since": (since or {}).get(eid),  # first day its board was read, or None
             }
         )
     return sorted(out, key=lambda c: (BADGE_ORDER[c["badge"]], -c["open_count"], c["name"].casefold()))
@@ -456,9 +485,15 @@ def build(
     for p in postings:
         p["reposts"] = reposts.get(p["id"])
     companies = build_companies(
-        rows, postings, programs["programs"], student_first_seen(con, processed), today or dt.date.today(), typical
+        rows,
+        postings,
+        programs["programs"],
+        student_first_seen(con, processed),
+        today or dt.date.today(),
+        typical,
+        tracked_since(con, processed),
     )
-    meta = {
+    meta: dict[str, Any] = {
         "data_as_of": days,
         "counts": {
             "open_student_postings": len(postings),
@@ -471,6 +506,7 @@ def build(
             "new_today": sum(p["first_seen"] == days["postings"] for p in postings),
             "pay_stated": sum(p["pay_min"] is not None for p in postings),
         },
+        "last_fetch": last_fetch(run_log, rows),
     }
     if data_root is not None and (data_root / "raw").is_dir():  # no checkout means no text: keep what we have
         meta["counts"]["descriptions"] = write_descriptions(

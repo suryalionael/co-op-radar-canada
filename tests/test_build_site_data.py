@@ -478,3 +478,31 @@ def test_season_stats(tmp_path: Path) -> None:
     assert s["work_auth"] == [{"key": "citizen_pr", "n": 1}]
     assert s["top_companies"] == [{"key": "acme", "name": "Acme Corp", "n": 5}]
     assert s["terms"] == [{"key": "Summer 2027", "n": 5}]
+
+
+def test_tracked_since_and_last_fetch(tmp_path: Path) -> None:
+    processed, out = tmp_path / "processed", tmp_path / "out"
+    companies = write_companies(
+        tmp_path / "companies.csv",
+        {"id": "acme", "name": "Acme Corp", "board_type": "greenhouse", "board_token": "acme"},
+        {"id": "bank", "name": "Big Bank", "board_type": "workday", "board_token": "tmx.wd3.TMX_Careers"},
+    )
+    write_postings(
+        [
+            posting("a", first_seen=dt.date(2026, 11, 2)),
+            posting("senior", is_student_role=False, title="Senior Engineer", first_seen=dt.date(2026, 10, 29)),
+        ],
+        processed / "postings.parquet",
+    )
+    run_log = tmp_path / "run_log.jsonl"
+    run_log.write_text(
+        '{"command": "fetch-postings", "day": "2026-11-02", "boards": 2, "failed": []}\n'
+        '{"command": "fetch-postings", "day": "2026-11-03", "boards": 2,'
+        ' "failed": ["workday/tmx.wd3.TMX_Careers: stopped: HTTP 429"]}\n'
+    )
+    meta = build(processed, out, companies, run_log, today=dt.date(2026, 11, 3))
+    rows = {c["slug"]: c for c in json.loads((out / "companies.json").read_text())}
+    assert rows["acme"]["tracked_since"] == "2026-10-29"  # any role counts: the board was read that day
+    assert rows["bank"]["tracked_since"] is None
+    assert meta["last_fetch"] == {"day": "2026-11-03", "boards": 2,
+                                  "failed": [{"employer": "Big Bank", "error": "HTTP 429"}]}  # fmt: skip
