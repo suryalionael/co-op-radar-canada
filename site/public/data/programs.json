@@ -366,7 +366,7 @@
    "expected_open_src": null,
    "last_changed": null,
    "last_checked": "2026-12-13",
-   "last_fetch_ok": true,
+   "last_fetch_ok": false,
    "name": "Canada Life students and new graduates",
    "program_id": "canada_life_students",
    "url": "https://www.careers.canadalife.com/students-new-graduates.html"
@@ -405,7 +405,7 @@
    "expected_open_src": null,
    "last_changed": null,
    "last_checked": "2026-12-13",
-   "last_fetch_ok": true,
+   "last_fetch_ok": false,
    "name": "Department of Justice Canada co-op/internship program",
    "program_id": "justice_coop",
    "url": "https://justice.gc.ca/eng/abt-apd/recru/coop.html"
