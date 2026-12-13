@@ -14,7 +14,7 @@ ami,AMI,ml_ai,yes,,,ashby,ami,,,,,verified 2026-10-30; source: reference-list
 amplitude,Amplitude,software,yes,,,ashby,amplitude,,,,,verified 2026-10-28; HQ US
 anchorage,Anchorage Digital,fintech,yes,,,lever,anchorage,,,,,verified 2026-10-30; HQ US
 anthropic,Anthropic,ml_ai,yes,,,greenhouse,anthropic,,,,,verified 2026-10-30; HQ US; source: reference-list
-apera_ai,Apera AI,ml_ai,yes,,,greenhouse,aperaaiinc,BC,,,,verified 2026-10-30; HQ CA; source: reference-list
+apera_ai,Apera AI,ml_ai,yes,,,,,BC,,,,"verified 2026-10-30; HQ CA; source: reference-list; board removed 2026-12-13: Greenhouse aperaaiinc 404 since Nov 26, not found on Lever or Ashby"
 appdirect,AppDirect,software,yes,,,greenhouse,appdirect,,,,,verified 2026-10-28; HQ US
 asana,Asana,software,yes,,,greenhouse,asana,,,,,verified 2026-10-28; HQ US
 ashby,Ashby,software,yes,,,ashby,ashby,,,,,verified 2026-10-30; HQ US
@@ -41,7 +41,7 @@ consensys,Consensys (MetaMask),fintech,yes,,,greenhouse,consensys,,,,,verified 2
 coreweave,CoreWeave,software,yes,,,greenhouse,coreweave,,,,,verified 2026-10-30; HQ US
 coursera,Coursera,edtech,yes,,,greenhouse,coursera,,,,,verified 2026-10-30; HQ US
 cresta,Cresta,ml_ai,yes,,,greenhouse,cresta,,,,,verified 2026-10-30; HQ US; source: reference-list
-cribl,Cribl,software,yes,,,greenhouse,cribl,,,,,verified 2026-10-30; HQ US
+cribl,Cribl,software,yes,,,ashby,cribl,,,,,verified 2026-10-30; HQ US; moved Greenhouse -> Ashby 2026-12-13 (Greenhouse board 404 since Dec 7)
 d2l,D2L,edtech,yes,,,greenhouse,d2l,ON,,,,verified 2026-10-28; HQ CA
 databricks,Databricks,software,yes,,,greenhouse,databricks,,,,,verified 2026-10-28; HQ US
 datadog,Datadog,software,yes,,,greenhouse,datadog,,,,,verified 2026-10-28; HQ US
