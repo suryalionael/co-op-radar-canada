@@ -152,28 +152,6 @@
  {
   "badge": "open",
   "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Equitable Bank",
-  "open_count": 4,
-  "posting_ids": [
-   "ef9520e4045d092a",
-   "243e127c8983cb06",
-   "b35c53178c0e1acb",
-   "f077b2ad2d0f7900"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 2 postings, 2026",
   "board_url": "https://job-boards.greenhouse.io/momentenergy",
   "careers_url": "",
   "hiring_note": "",
@@ -321,6 +299,26 @@
  },
  {
   "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Equitable Bank",
+  "open_count": 2,
+  "posting_ids": [
+   "b35c53178c0e1acb",
+   "f077b2ad2d0f7900"
+  ],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.ashbyhq.com/georgian",
   "careers_url": "",
@@ -358,52 +356,6 @@
   "typical_open": null,
   "website": "",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 7 postings, 2026",
-  "board_url": "https://jobs.lever.co/kabam",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kabam",
-  "open_count": 2,
-  "posting_ids": [
-   "31001d1585f23b7a",
-   "a8966d4a48e9e903"
-  ],
-  "program_ids": [],
-  "sector": "gaming",
-  "slug": "kabam",
-  "typical_open": {
-   "closed": 5,
-   "days": 24
-  },
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    7,
-    0
-   ],
-   "n_dates": 7,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -588,25 +540,6 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://jobs.lever.co/gomaterials",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "GoMaterials",
-  "open_count": 1,
-  "posting_ids": [
-   "677df86842e11342"
-  ],
-  "program_ids": [],
-  "sector": "ecommerce",
-  "slug": "gomaterials",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
   "careers_url": "",
   "hiring_note": "",
@@ -641,51 +574,6 @@
   "typical_open": null,
   "website": "",
   "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 1,
-  "posting_ids": [
-   "69305c4a3640a7c9"
-  ],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
-  "typical_open": {
-   "closed": 4,
-   "days": 3
-  },
-  "website": "",
-  "window": {
-   "end": 12,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 12,
-   "years": [
-    2026,
-    2026
-   ]
-  }
  },
  {
   "badge": "open",
@@ -2052,6 +1940,23 @@
  {
   "badge": "quiet",
   "basis": "",
+  "board_url": "https://jobs.lever.co/gomaterials",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "GoMaterials",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "ecommerce",
+  "slug": "gomaterials",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/gorgias",
   "careers_url": "",
   "hiring_note": "",
@@ -2404,6 +2309,92 @@
   "typical_open": null,
   "website": "",
   "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "from 7 postings, 2026",
+  "board_url": "https://jobs.lever.co/kabam",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kabam",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "gaming",
+  "slug": "kabam",
+  "typical_open": {
+   "closed": 7,
+   "days": 24
+  },
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0
+   ],
+   "n_dates": 7,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "quiet",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "typical_open": {
+   "closed": 5,
+   "days": 3
+  },
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    4
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "quiet",
