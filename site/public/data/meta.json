@@ -14,5 +14,31 @@
  "data_as_of": {
   "postings": "2026-12-13",
   "programs": "2026-12-13"
+ },
+ "last_fetch": {
+  "boards": 176,
+  "day": "2026-12-13",
+  "failed": [
+   {
+    "employer": "CIBC",
+    "error": "HTTP 429"
+   },
+   {
+    "employer": "Ontario Teachers' Pension Plan",
+    "error": "HTTP 429"
+   },
+   {
+    "employer": "PSP Investments",
+    "error": "HTTP 429"
+   },
+   {
+    "employer": "TMX Group",
+    "error": "HTTP 429"
+   },
+   {
+    "employer": "Manulife",
+    "error": "HTTP 429"
+   }
+  ]
  }
 }
