@@ -149,8 +149,35 @@ jobs:
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
 
+      # Some runners come from outside Azure, so "Allow Azure services" does not let them in. Open the
+      # firewall to this runner's IP for the load only. Needs SQL Server Contributor on the server
+      # (docs/azure.md, step 3); without it the load still runs and works on Azure-hosted runners.
+      - name: Let this runner through the SQL firewall
+        id: firewall
+        env:
+          AZURE_SQL_SERVER: ${{ vars.AZURE_SQL_SERVER }}
+        run: |
+          server="${AZURE_SQL_SERVER%%.*}"
+          group=$(az sql server list --query "[?name=='$server'].resourceGroup | [0]" -o tsv || true)
+          ip=$(curl -sSf --max-time 10 https://api.ipify.org || true)
+          rule="github-run-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          if [ -n "$group" ] && [ -n "$ip" ] && az sql server firewall-rule create -g "$group" -s "$server" \
+              -n "$rule" --start-ip-address "$ip" --end-ip-address "$ip" -o none; then
+            echo "Opened the firewall to $ip."
+            { echo "group=$group"; echo "server=$server"; echo "rule=$rule"; } >> "$GITHUB_OUTPUT"
+            sleep 30 # a new rule can take a moment to apply
+          else
+            echo "::warning::Could not open the SQL firewall to this runner (role missing?). Trying anyway."
+          fi
+
       - name: Load the warehouse
         env:
           AZURE_SQL_SERVER: ${{ vars.AZURE_SQL_SERVER }}
           AZURE_SQL_DATABASE: ${{ vars.AZURE_SQL_DATABASE }}
         run: python -m pipeline.cli load-warehouse
+
+      - name: Close the firewall again
+        if: ${{ always() && steps.firewall.outputs.rule != '' }}
+        run: >-
+          az sql server firewall-rule delete -g "${{ steps.firewall.outputs.group }}"
+          -s "${{ steps.firewall.outputs.server }}" -n "${{ steps.firewall.outputs.rule }}"

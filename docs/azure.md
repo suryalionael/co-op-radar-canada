@@ -56,12 +56,18 @@ az identity federated-credential create -g cooprad --identity-name cooprad-githu
   --issuer https://token.actions.githubusercontent.com \
   --subject repo:suryalionael/co-op-radar-canada:ref:refs/heads/main \
   --audiences api://AzureADTokenExchange
-# Deploy rights on the Function App only. The warehouse load needs no Azure role: it signs in to SQL
-# as its own database user (step 4).
+# Deploy rights on the Function App. The warehouse load signs in to SQL as its own database user
+# (step 4).
 az role assignment create --assignee-principal-type ServicePrincipal \
   --assignee-object-id "$(az identity show -g cooprad -n cooprad-github --query principalId -o tsv)" \
   --role "Website Contributor" \
   --scope "$(az functionapp show -g cooprad -n <functionAppName> --query id -o tsv)"
+# Firewall rights on the SQL server only. Some GitHub runners are outside Azure, so the warehouse job
+# adds a rule for its own IP before the load and deletes it after.
+az role assignment create --assignee-principal-type ServicePrincipal \
+  --assignee-object-id "$(az identity show -g cooprad -n cooprad-github --query principalId -o tsv)" \
+  --role "SQL Server Contributor" \
+  --scope "$(az sql server show -g cooprad -n <sqlServerName> --query id -o tsv)"
 echo "AZURE_CLIENT_ID=$APP_ID"
 echo "AZURE_TENANT_ID=$(az account show --query tenantId -o tsv)"
 echo "AZURE_SUBSCRIPTION_ID=$(az account show --query id -o tsv)"
@@ -97,7 +103,8 @@ Expected spend is a few cents a month.
 ## When something breaks
 
 - **The `warehouse` job fails:** the site is unaffected. Read the job log; `load-warehouse` prints the
-  error. A firewall error means the server's "Allow Azure services" rule was removed.
+  error. A firewall error ("Client with IP address ... is not allowed") with the warning "Could not
+  open the SQL firewall" means the GitHub identity lacks SQL Server Contributor on the server (step 3).
 - **No emails arrive:** Application Insights, Failures (or Logs). The Azure-managed sending domain allows
   only a few emails an hour, so digests go out in hourly batches of 8 from 14:05 UTC, and the sign-up
   form caps confirmation emails at 5 an hour across everyone. A custom sending domain raises the limit.
