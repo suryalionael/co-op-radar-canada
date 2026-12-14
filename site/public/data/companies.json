@@ -156,29 +156,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/momentenergy",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Moment Energy",
-  "open_count": 4,
-  "posting_ids": [
-   "c16d14b8128cf751",
-   "12697a76f70befcb",
-   "47f2c902bff5202e",
-   "af681646938ed56b"
-  ],
-  "program_ids": [],
-  "sector": "energy",
-  "slug": "moment_energy",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "",
   "board_url": "https://jobs.lever.co/acceldata",
   "careers_url": "",
@@ -194,6 +171,28 @@
   "program_ids": [],
   "sector": "software",
   "slug": "acceldata",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/momentenergy",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Moment Energy",
+  "open_count": 3,
+  "posting_ids": [
+   "c16d14b8128cf751",
+   "47f2c902bff5202e",
+   "af681646938ed56b"
+  ],
+  "program_ids": [],
+  "sector": "energy",
+  "slug": "moment_energy",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
