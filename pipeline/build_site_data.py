@@ -187,7 +187,7 @@ def open_posting_hashes(con: duckdb.DuckDBPyConnection, processed: Path) -> list
         SELECT id, description_hash
         FROM read_parquet('{path.as_posix()}')
         WHERE in_canada AND is_student_role AND status = 'open'
-          AND source NOT IN ('workday', 'deloitte')  -- ADR 0012/0013: facts and evidence only, never the full text
+          AND source NOT IN ('workday', 'deloitte', 'submission')  -- ADR 0012/0013; submissions carry no text
         ORDER BY id
         """,
     )

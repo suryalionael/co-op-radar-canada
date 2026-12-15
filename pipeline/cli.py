@@ -44,13 +44,14 @@ from pipeline.evaluate import (
 )
 from pipeline.postings import build_postings, write_postings
 from pipeline.reference_list import fetch_raw, load_rows
-from pipeline.sources import fetch_board
+from pipeline.sources import fetch_board, keep_canadian, submissions
 from pipeline.sources.http import PoliteClient
 from pipeline.storage import iter_programs_days, posting_days, read_postings_day, write_postings_day, write_programs_day
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES = ROOT / "config" / "companies.csv"
 PROGRAMS = ROOT / "config" / "programs.yaml"
+SUBMISSIONS = ROOT / "config" / "submissions.csv"
 PROCESSED = ROOT / "data" / "processed"
 RUN_LOG = ROOT / "data" / "run_log.jsonl"
 LABELS = ROOT / "data" / "labels" / "postings.csv"
@@ -80,8 +81,16 @@ def fetch_postings(data_root: Path, day: dt.date) -> int:
                 )
     finally:
         client.close()
+    try:
+        sub_boards, sub_postings = submissions.load(SUBMISSIONS, day)
+        boards.extend(sub_boards)
+        postings.extend(keep_canadian(sub_postings))
+        bad_submissions = []
+    except ValueError as e:  # a bad row keeps every submission out today; the boards above still count
+        bad_submissions = [f"submissions: {e}"]
+        print(f"submissions not read: {e}", file=sys.stderr)
     sizes = write_postings_day(data_root, day, boards, postings)
-    failed = [f"{b.source}/{b.board_token}: {b.error}" for b in boards if not b.ok]
+    failed = [f"{b.source}/{b.board_token}: {b.error}" for b in boards if not b.ok] + bad_submissions
     log_run(
         {
             "command": "fetch-postings",
