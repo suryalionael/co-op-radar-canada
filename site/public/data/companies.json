@@ -1,11 +1,11 @@
 [
  {
   "badge": "open",
-  "basis": "",
+  "basis": "Researched",
   "board_url": null,
   "careers_url": "https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html",
-  "hiring_note": "",
-  "hiring_source": "",
+  "hiring_note": "Summer 2027 student postings opened in December 2026.",
+  "hiring_source": "Site owner, from the December 2026 postings",
   "name": "Scotiabank",
   "open_count": 40,
   "posting_ids": [
@@ -58,7 +58,30 @@
   "tracked_since": "2026-12-15",
   "typical_open": null,
   "website": "",
-  "window": null
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n_dates": 0,
+   "source": "researched",
+   "start": 12,
+   "years": [
+    0,
+    0
+   ]
+  }
  },
  {
   "badge": "open",
@@ -105,11 +128,11 @@
  },
  {
   "badge": "open",
-  "basis": "",
+  "basis": "Researched",
   "board_url": null,
   "careers_url": "https://jobs.rbc.com/ca/en/students-graduates",
-  "hiring_note": "",
-  "hiring_source": "",
+  "hiring_note": "Summer 2027 student postings opened in December 2026.",
+  "hiring_source": "Site owner, from the December 2026 postings",
   "name": "RBC",
   "open_count": 13,
   "posting_ids": [
@@ -136,7 +159,30 @@
   "tracked_since": "2026-12-15",
   "typical_open": null,
   "website": "",
-  "window": null
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n_dates": 0,
+   "source": "researched",
+   "start": 12,
+   "years": [
+    0,
+    0
+   ]
+  }
  },
  {
   "badge": "open",

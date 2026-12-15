@@ -55,6 +55,30 @@ RRULE:FREQ=YEARLY
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261215T000000Z
+UID:window-rbc@co-op-radar-canada
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:RBC usually hires students (Dec)
+URL:https://co-op-radar-canada.vercel.app/companies/rbc/
+DESCRIPTION:Researched by the Co-op Radar team.\nOpen roles and the hiring 
+ calendar: https://co-op-radar-canada.vercel.app/companies/rbc/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T000000Z
+UID:window-scotiabank@co-op-radar-canada
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Scotiabank usually hires students (Dec)
+URL:https://co-op-radar-canada.vercel.app/companies/scotiabank/
+DESCRIPTION:Researched by the Co-op Radar team.\nOpen roles and the hiring 
+ calendar: https://co-op-radar-canada.vercel.app/companies/scotiabank/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261215T000000Z
 UID:window-stripe@co-op-radar-canada
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002
