@@ -2,6 +2,67 @@
  {
   "badge": "open",
   "basis": "",
+  "board_url": null,
+  "careers_url": "https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Scotiabank",
+  "open_count": 40,
+  "posting_ids": [
+   "0328a311f9df77e4",
+   "067e4ccb2b6a4859",
+   "07714fe8387f5f50",
+   "0ed7e4406f937071",
+   "105026fbfb03d820",
+   "11f439dd791b4c0c",
+   "16358a77741ee2ba",
+   "384cb76141a401a0",
+   "3ba3876691048d4d",
+   "4594f5cad1293233",
+   "491a6a37b59b65b5",
+   "493df1c63f52846f",
+   "4fbe55bdccb2d0dd",
+   "5a02e72914cc2dba",
+   "6400f2b7a1c40ead",
+   "70e026abc25a728b",
+   "71d24d9074904d00",
+   "7ae66f158833e5be",
+   "8459e4183d321f6e",
+   "8dc407cfbd5dfe94",
+   "8f967db5147e62f0",
+   "937a041b72f6c637",
+   "9b340648d5e40c2a",
+   "a70461cfb0b01088",
+   "ac0ccdca196940df",
+   "b275ef4a076b0efd",
+   "b35dc95eec546d0d",
+   "b56821e5c0697ef4",
+   "bcb8684a13c7b686",
+   "bea70604a5f4303f",
+   "c65d456751d8cbfd",
+   "ce5efb4c53f723cf",
+   "d27c8c7f1ee4cf89",
+   "d5c23c52c47c4a34",
+   "d7b62833b02f0c41",
+   "dfa524aed0da84fb",
+   "ea7ba150574101ff",
+   "f3b35d4842d5eb8d",
+   "fa63ac65ad5d1abe",
+   "fa8a0ec12489c9a3"
+  ],
+  "program_ids": [
+   "scotiabank_students"
+  ],
+  "sector": null,
+  "slug": "scotiabank",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
   "board_url": "https://careers.deloitte.ca/",
   "careers_url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html",
   "hiring_note": "",
@@ -37,6 +98,41 @@
   ],
   "sector": null,
   "slug": "deloitte_canada",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": null,
+  "careers_url": "https://jobs.rbc.com/ca/en/students-graduates",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "RBC",
+  "open_count": 13,
+  "posting_ids": [
+   "16c40b1574d2e1bd",
+   "1cea1bfff2b6d4cd",
+   "31d9dba3fccdc9c7",
+   "370eab61fb3fb251",
+   "660099c12dbc1bb6",
+   "7c52f63c053447e2",
+   "80d88cdc9433a520",
+   "8bd33e9e39df9d52",
+   "94ab8a8cc7fc781b",
+   "ab6d95ded257cf4c",
+   "b7b8657d490463e1",
+   "dba8a395dce57be0",
+   "ed7d6e2221f9e0da"
+  ],
+  "program_ids": [
+   "rbc_borealis_coops",
+   "rbc_students"
+  ],
+  "sector": null,
+  "slug": "rbc",
   "tracked_since": "2026-12-15",
   "typical_open": null,
   "website": "",
@@ -242,6 +338,31 @@
     2026
    ]
   }
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": null,
+  "careers_url": "https://www.tangerine.ca/en/careers",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Tangerine",
+  "open_count": 4,
+  "posting_ids": [
+   "0051d3990c2baa8e",
+   "0609af1222b22b83",
+   "673f2f4905f8065b",
+   "eb43eac8c4d62d7c"
+  ],
+  "program_ids": [
+   "tangerine_careers"
+  ],
+  "sector": null,
+  "slug": "tangerine",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": null
  },
  {
   "badge": "open",
@@ -3544,27 +3665,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
-  "careers_url": "https://jobs.rbc.com/ca/en/students-graduates",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "RBC",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "rbc_borealis_coops",
-   "rbc_students"
-  ],
-  "sector": null,
-  "slug": "rbc",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/reddit",
   "careers_url": "",
   "hiring_note": "",
@@ -3745,26 +3845,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
-  "careers_url": "https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Scotiabank",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "scotiabank_students"
-  ],
-  "sector": null,
-  "slug": "scotiabank",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/sentry",
   "careers_url": "",
   "hiring_note": "",
@@ -3904,26 +3984,6 @@
   "sector": "software",
   "slug": "tailscale",
   "tracked_since": "2026-10-29",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": null,
-  "careers_url": "https://www.tangerine.ca/en/careers",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Tangerine",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "tangerine_careers"
-  ],
-  "sector": null,
-  "slug": "tangerine",
-  "tracked_since": null,
   "typical_open": null,
   "website": "",
   "window": null

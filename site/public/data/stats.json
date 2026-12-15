@@ -11,23 +11,23 @@
    "n": 30
   }
  ],
- "length_stated": 98,
+ "length_stated": 117,
  "lengths": [
   {
    "key": 4.0,
-   "n": 67
+   "n": 76
+  },
+  {
+   "key": 12.0,
+   "n": 24
   },
   {
    "key": 8.0,
    "n": 23
   },
   {
-   "key": 12.0,
-   "n": 14
-  },
-  {
    "key": 16.0,
-   "n": 4
+   "n": 5
   },
   {
    "key": 3.0,
@@ -46,7 +46,7 @@
    "n": 1
   }
  ],
- "open": 104,
+ "open": 161,
  "pay_by_track": [
   {
    "key": "software",
@@ -77,19 +77,19 @@
  "pay_hourly_median": 34.38,
  "pay_hourly_n": 78,
  "pay_stated": 112,
- "postings": 237,
+ "postings": 294,
  "provinces": [
   {
    "key": "ON",
-   "n": 161
+   "n": 199
   },
   {
    "key": "BC",
-   "n": 51
+   "n": 53
   },
   {
    "key": "QC",
-   "n": 37
+   "n": 41
   },
   {
    "key": "REMOTE_CA",
@@ -97,7 +97,7 @@
   },
   {
    "key": "AB",
-   "n": 11
+   "n": 12
   },
   {
    "key": "NS",
@@ -124,15 +124,15 @@
  "terms": [
   {
    "key": "Winter 2027",
-   "n": 99
+   "n": 100
   },
   {
    "key": "Summer 2027",
-   "n": 46
+   "n": 89
   },
   {
    "key": "Fall 2027",
-   "n": 3
+   "n": 13
   },
   {
    "key": "Fall 2026",
@@ -144,6 +144,11 @@
   }
  ],
  "top_companies": [
+  {
+   "key": "scotiabank",
+   "n": 40,
+   "name": "Scotiabank"
+  },
   {
    "key": "deloitte_canada",
    "n": 22,
@@ -170,6 +175,11 @@
    "name": "Geotab"
   },
   {
+   "key": "rbc",
+   "n": 13,
+   "name": "RBC"
+  },
+  {
    "key": "astera_labs",
    "n": 12,
    "name": "Astera Labs"
@@ -183,42 +193,32 @@
    "key": "kabam",
    "n": 9,
    "name": "Kabam"
-  },
-  {
-   "key": "kepler_communications",
-   "n": 8,
-   "name": "Kepler Communications"
-  },
-  {
-   "key": "moment_energy",
-   "n": 8,
-   "name": "Moment Energy"
   }
  ],
  "tracks": [
   {
    "key": "software",
-   "n": 83
+   "n": 85
   },
   {
    "key": "business_ops",
-   "n": 65
-  },
-  {
-   "key": "ml_ai",
-   "n": 40
-  },
-  {
-   "key": "data_analytics",
-   "n": 28
+   "n": 84
   },
   {
    "key": "other",
-   "n": 16
+   "n": 43
+  },
+  {
+   "key": "ml_ai",
+   "n": 41
+  },
+  {
+   "key": "data_analytics",
+   "n": 35
   },
   {
    "key": "data_science",
-   "n": 4
+   "n": 5
   },
   {
    "key": "data_eng",

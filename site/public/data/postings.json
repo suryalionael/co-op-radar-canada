@@ -4,6 +4,256 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Tangerine",
+  "employer_id": "tangerine",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Velocity - Tangerine Operations Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "0051d3990c2baa8e",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Velocity - Tangerine Operations Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Operations-InternshipCo-op-Summer-2027-ON/608971317/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "0328a311f9df77e4",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Tangerine",
+  "employer_id": "tangerine",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Velocity - Tangerine Client Solutions (Product) Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "0609af1222b22b83",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Velocity - Tangerine Client Solutions (Product) Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Client-Solutions-%28Product%29-InternshipCo-op-Summer-2027-ON/608970317/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Montreal)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "067e4ccb2b6a4859",
+  "last_seen": "2026-12-15",
+  "location_raw": "Montreal, QC, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "QC",
+  "provinces": [
+   "QC"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Montreal)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Montreal-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Montreal%29-QC/608953217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - Strategy & Projects Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "07714fe8387f5f50",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - Strategy & Projects Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Strategy-&-Projects-InternshipCo-op-Summer-2027-ON/608748317/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Lending Services Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Lending Services Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "0ed7e4406f937071",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Lending Services Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Lending-Services-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608918217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -36,6 +286,172 @@
   "title": "Analyst, Ventures - 2027 Co-op/Intern - Toronto",
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst%2C-Ventures-2027-Co-opIntern-Toronto-ON-M5H-0A9/1458591800/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "105026fbfb03d820",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - ScotiaMcLeod Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "11f439dd791b4c0c",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - ScotiaMcLeod Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-ScotiaMcLeod-InternshipCo-op-Summer-2027-ON/608855017/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "ASPIRE Commercial Banking - National Accounts - Summer 2027 Co-op / Internship (Calgary)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "16358a77741ee2ba",
+  "last_seen": "2026-12-15",
+  "location_raw": "Calgary, AB, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "AB",
+  "provinces": [
+   "AB"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - National Accounts - Summer 2027 Co-op / Internship (Calgary)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Calgary-ASPIRE-Commercial-Banking-National-Accounts-Summer-2027-Co-op-Internship-%28Calgary%29-AB/608927117/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer ECCO Process Risk COE Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer ECCO Process Risk COE Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "16c40b1574d2e1bd",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer ECCO Process Risk COE Intern (4 Months)",
+  "track": "other",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194379/2027-Summer-ECCO-Process-Risk-COE-Intern-4-Months",
   "work_auth": null
  },
  {
@@ -81,6 +497,40 @@
   "title": "Analyst, Deloitte Technology Canada - 2027 Co-op/Intern (4- 8 months) - Multiple  Locations",
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst%2C-Deloitte-Technology-Canada-2027-Co-opIntern-%284-8-months%29-Multiple-Locations-ON-M5H-0A9/1458593000/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {},
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "1cea1bfff2b6d4cd",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": null,
+  "term_end": null,
+  "term_start": null,
+  "term_status": "not_stated",
+  "terms": [],
+  "title": "2027 Wealth Management Summer Data Analyst (4-16 months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194759/2027-Wealth-Management-Summer-Data-Analyst-4-16-months",
   "work_auth": null
  },
  {
@@ -221,6 +671,170 @@
  {
   "ai_screening": null,
   "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer ECCO Data Scientist Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer ECCO Data Scientist Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "31d9dba3fccdc9c7",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer ECCO Data Scientist Intern (4 Months)",
+  "track": "data_science",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194133/2027-Summer-ECCO-Data-Scientist-Intern-4-Months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "term": "2027 Summer",
+   "term_context": "2027 Summer Actuarial Analyst (4-16 months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "370eab61fb3fb251",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer Actuarial Analyst (4-16 months)",
+  "track": "business_ops",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000195087/2027-Summer-Actuarial-Analyst-4-16-months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - Operations Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "384cb76141a401a0",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - Operations Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Operations-InternshipCo-op-Summer-2027-ON/608746617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027 - Anjou"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "3ba3876691048d4d",
+  "last_seen": "2026-12-15",
+  "location_raw": "Anjou, QC, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "QC",
+  "provinces": [
+   "QC"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027 - Anjou",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Anjou-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-Anjou-QC/608884117/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Deloitte Canada",
@@ -266,6 +880,130 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Winter 2027",
+   "term_context": "Canadian Banking - Channel Performance Enablement Intern/Co-op - Winter 2027 - Montreal"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "4594f5cad1293233",
+  "last_seen": "2026-12-15",
+  "location_raw": "Montreal, QC, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "QC",
+  "provinces": [
+   "QC"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Winter 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Winter 2027"
+  ],
+  "title": "Canadian Banking - Channel Performance Enablement Intern/Co-op - Winter 2027 - Montreal",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Montreal-Canadian-Banking-Channel-Performance-Enablement-InternCo-op-Winter-2027-Montreal-QC/608925817/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Burlington)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "491a6a37b59b65b5",
+  "last_seen": "2026-12-15",
+  "location_raw": "Burlington, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - Real Estate Banking - Summer 2027 Co-op / Internship (Burlington)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Burlington-ASPIRE-Commercial-Banking-Real-Estate-Banking-Summer-2027-Co-op-Internship-%28Burlington%29-ON/608928517/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Global Wealth Management - Linguistic Services Internship/Co-op - Summer 2027 - Québec Region"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "493df1c63f52846f",
+  "last_seen": "2026-12-15",
+  "location_raw": "Abbotsford, QC, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "BC",
+  "provinces": [
+   "BC",
+   "QC"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Global Wealth Management - Linguistic Services Internship/Co-op - Summer 2027 - Québec Region",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Abbotsford-Global-Wealth-Management-Linguistic-Services-InternshipCo-op-Summer-2027-Qu%C3%A9bec-Region-QC/608976217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -298,6 +1036,218 @@
   "title": "Analyst, Corporate Development - 2027 Co-op/Intern - Toronto",
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst%2C-Corporate-Development-2027-Co-opIntern-Toronto-ON-M5H-0A9/1458011100/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": true,
+  "duration_options_months": [
+   12.0,
+   16.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-16 Months",
+   "duration_context": "…- Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)",
+   "term": "Summer 2027",
+   "term_context": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "4fbe55bdccb2d0dd",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Sustainability & Control Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "…- GWO - Sustainability & Control Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "5a02e72914cc2dba",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Sustainability & Control Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Sustainability-&-Control-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608918817/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Fall 2027",
+   "term_context": "ASPIRE Commercial Banking - Agriculture - Fall 2027 Co-op / Internship (Stratforfd)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "6400f2b7a1c40ead",
+  "last_seen": "2026-12-15",
+  "location_raw": "Stratford, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - Agriculture - Fall 2027 Co-op / Internship (Stratforfd)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Stratford-ASPIRE-Commercial-Banking-Agriculture-Fall-2027-Co-op-Internship-%28Stratforfd%29-ON/608928217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "…Corporate Treasury Summer Risk Initiatives Infrastructure Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "660099c12dbc1bb6",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": null,
+  "term_end": null,
+  "term_start": null,
+  "term_status": "not_stated",
+  "terms": [],
+  "title": "2027 Corporate Treasury Summer Risk Initiatives Infrastructure Intern (4 Months)",
+  "track": "software",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194988/2027-Corporate-Treasury-Summer-Risk-Initiatives-Infrastructure-Intern-4-Months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Tangerine",
+  "employer_id": "tangerine",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Velocity - Tangerine Finance Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "673f2f4905f8065b",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Velocity - Tangerine Finance Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Finance-InternshipCo-op-Summer-2027-ON/608971817/",
   "work_auth": null
  },
  {
@@ -341,6 +1291,223 @@
   "title": "Analyst Intern, Analytic Insights - Summer 2027 - Toronto",
   "track": "data_analytics",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Analyst Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Analyst Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "70e026abc25a728b",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Analyst Internship/Co-op (12-Month) - Fall 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919017/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Metrics Reporting Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Metrics Reporting Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "71d24d9074904d00",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Metrics Reporting Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Metrics-Reporting-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919517/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Client Tax Reporting Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Client Tax Reporting Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "7ae66f158833e5be",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Client Tax Reporting Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Client-Tax-Reporting-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608919617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "term": "2027 Summer",
+   "term_context": "2027 Summer Business Analyst (4 months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "7c52f63c053447e2",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer Business Analyst (4 months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194926/2027-Summer-Business-Analyst-4-months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer HR AI Engineer Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer HR AI Engineer Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "80d88cdc9433a520",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer HR AI Engineer Intern (4 Months)",
+  "track": "ml_ai",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194607/2027-Summer-HR-AI-Engineer-Intern-4-Months",
   "work_auth": null
  },
  {
@@ -393,6 +1560,47 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "ASPIRE Commercial Banking - Roynat Capital - Summer 2027 Co-op / Internship (Toronto)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "8459e4183d321f6e",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - Roynat Capital - Summer 2027 Co-op / Internship (Toronto)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-ASPIRE-Commercial-Banking-Roynat-Capital-Summer-2027-Co-op-Internship-%28Toronto%29-ON/608927517/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -425,6 +1633,168 @@
   "title": "Analyst Intern, Software Engineering, Innovation CoE - 2027 - Toronto",
   "track": "software",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Software-Engineering%2C-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "term": "2027 Summer",
+   "term_context": "2027 Summer Student Opportunities - Technology Operations Data Specialists (4-12…"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "8bd33e9e39df9d52",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer Student Opportunities - Technology Operations Data Specialists (4-12 months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194764/2027-Summer-Student-Opportunities-Technology-Operations-Data-Specialists-4-12-months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - ScotiaMcLeod Internship/Co-op (Victoria, BC) - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "8dc407cfbd5dfe94",
+  "last_seen": "2026-12-15",
+  "location_raw": "Victoria, BC, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "BC",
+  "provinces": [
+   "BC"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - ScotiaMcLeod Internship/Co-op (Victoria, BC) - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Victoria-Wealth-Management-ScotiaMcLeod-InternshipCo-op-%28Victoria%2C-BC%29-Summer-2027-BC/608750117/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - Data Analytics Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "8f967db5147e62f0",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - Data Analytics Internship/Co-op - Summer 2027",
+  "track": "data_analytics",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Cedar Leaf Capital Inc. - Debt Capital Markets Intern/Co-Op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "937a041b72f6c637",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Cedar Leaf Capital Inc. - Debt Capital Markets Intern/Co-Op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Cedar-Leaf-Capital-Inc_-Debt-Capital-Markets-InternCo-Op-Summer-2027-ON/608938917/",
   "work_auth": null
  },
  {
@@ -469,6 +1839,45 @@
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-T&T-ETP-%28Finance-Trans%2C-SCNO%2C-ServiceNow%2C-Tech-Strategy%29-Co-opIntern-2027-ON-M5H-0A9/1457750000/",
   "work_auth": "clearance"
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 CFO Summer HQLA Portfolio Management Intern Co-op (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "94ab8a8cc7fc781b",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": null,
+  "term_end": null,
+  "term_start": null,
+  "term_status": "not_stated",
+  "terms": [],
+  "title": "2027 CFO Summer HQLA Portfolio Management Intern Co-op (4 Months)",
+  "track": "other",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194573/2027-CFO-Summer-HQLA-Portfolio-Management-Intern-Co-op-4-Months",
+  "work_auth": null
  },
  {
   "ai_screening": null,
@@ -605,6 +2014,51 @@
  {
   "ai_screening": null,
   "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Operations Control Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Operations Control Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "9b340648d5e40c2a",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Operations Control Internship/Co-op (12-Month) - Fall 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Operations-Control-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608914917/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
   "employer": "Deloitte Canada",
@@ -650,6 +2104,90 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "…- Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "a70461cfb0b01088",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027",
+  "track": "software",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer ECCO Resilience COE Business Analyst Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer ECCO Resilience COE Business Analyst Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "ab6d95ded257cf4c",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer ECCO Resilience COE Business Analyst Intern (4 Months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194918/2027-Summer-ECCO-Resilience-COE-Business-Analyst-Intern-4-Months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -687,6 +2225,217 @@
   "title": "Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations",
   "track": "data_analytics",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Tech-&-Transformation-Human-Capital-Summer-Co-opIntern-2027-Multiple-Locations-ON-M5H-0A9/1457209600/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "ASPIRE Commercial Banking - National Office - Summer 2027 Co-op / Internship (Toronto)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "ac0ccdca196940df",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "ASPIRE Commercial Banking - National Office - Summer 2027 Co-op / Internship (Toronto)",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-ASPIRE-Commercial-Banking-National-Office-Summer-2027-Co-op-Internship-%28Toronto%29-ON/608927417/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Global Collateral Management Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "…- GWO - Global Collateral Management Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "b275ef4a076b0efd",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Global Collateral Management Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Global-Collateral-Management-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608914017/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Finance Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "b35dc95eec546d0d",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Finance Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Finance-InternshipCo-op-Summer-2027-ON/608954717/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "GBM - Regulatory Business Initiatives Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "b56821e5c0697ef4",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "GBM - Regulatory Business Initiatives Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Regulatory-Business-Initiatives-InternshipCo-op-Summer-2027-ON/608938417/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer ECCO Data Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer ECCO Data Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "b7b8657d490463e1",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer ECCO Data Intern (4 Months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194150/2027-Summer-ECCO-Data-Intern-4-Months",
   "work_auth": null
  },
  {
@@ -783,6 +2532,88 @@
   "work_auth": null
  },
  {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "…Management - ScotiaMcLeod National Supervision Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "bcb8684a13c7b686",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - ScotiaMcLeod National Supervision Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-ScotiaMcLeod-National-Supervision-InternshipCo-op-Summer-2027-ON/608855417/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - Financial Planner Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "bea70604a5f4303f",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - Financial Planner Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Financial-Planner-InternshipCo-op-Summer-2027-ON/608859817/",
+  "work_auth": null
+ },
+ {
   "ai_screening": true,
   "duration_is_range": false,
   "duration_options_months": [
@@ -875,6 +2706,299 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "c65d456751d8cbfd",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Automotive Finance Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Automotive-Finance-InternshipCo-op-Summer-2027-ON/608942617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "ce5efb4c53f723cf",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-ON/605897917/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Administration & Support Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "d27c8c7f1ee4cf89",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Administration & Support Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Administration-&-Support-InternshipCo-op-Summer-2027-ON/608946617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - Middle Office Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - Middle Office Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "d5c23c52c47c4a34",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - Middle Office Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Middle-Office-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608907617/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "GBM - GCM Banking Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "d7b62833b02f0c41",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "GBM - GCM Banking Internship/Co-op - Summer 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-GBM-GCM-Banking-InternshipCo-op-Summer-2027-ON/608938217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer CLAO Functions Supplier Management Office Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer CLAO Functions Supplier Management Office Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "dba8a395dce57be0",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer CLAO Functions Supplier Management Office Intern (4 Months)",
+  "track": "other",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000193768/2027-Summer-CLAO-Functions-Supplier-Management-Office-Intern-4-Months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "dfa524aed0da84fb",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Marketing & Communications Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Marketing-&-Communications-InternshipCo-op-Summer-2027-ON/608956217/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -913,6 +3037,47 @@
   "title": "Analyst Intern, Early Talent & Campus Programs - 2027 - Multiple Locations",
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Montreal%2C-QC-Analyst-Intern%2C-Early-Talent-&-Campus-Programs-2027-Multiple-Locations-QC-H3B-4T9/1458595400/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Canadian Banking - Strategy and Projects Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "ea7ba150574101ff",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Canadian Banking - Strategy and Projects Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Strategy-and-Projects-InternshipCo-op-Summer-2027-ON/608954117/",
   "work_auth": null
  },
  {
@@ -964,6 +3129,90 @@
   "duration_is_range": false,
   "duration_options_months": [],
   "duration_status": "not_stated",
+  "employer": "Tangerine",
+  "employer_id": "tangerine",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Velocity - Tangerine Marketing Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "eb43eac8c4d62d7c",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Velocity - Tangerine Marketing Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Marketing-InternshipCo-op-Summer-2027-ON/608970917/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "RBC",
+  "employer_id": "rbc",
+  "evidence": {
+   "duration": "4 Months",
+   "duration_context": "2027 Summer CDO Business Intelligence Developer Engineer Intern (4 Months)",
+   "term": "2027 Summer",
+   "term_context": "2027 Summer CDO Business Intelligence Developer Engineer Intern (4 Months)"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "ed7d6e2221f9e0da",
+  "last_seen": "2026-12-15",
+  "location_raw": "Canada",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "UNKNOWN",
+  "provinces": [],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "2027 Summer CDO Business Intelligence Developer Engineer Intern (4 Months)",
+  "track": "data_analytics",
+  "url": "https://jobs.rbc.com/ca/en/job/R-0000194089/2027-Summer-CDO-Business-Intelligence-Developer-Engineer-Intern-4-Months",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
   "employer": "Deloitte Canada",
   "employer_id": "deloitte_canada",
   "evidence": {
@@ -1001,6 +3250,47 @@
   "title": "Analyst Intern, Infrastructure & Project Finance - Summer 2027 - Multiple Locations",
   "track": "software",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Infrastructure-&-Project-Finance-Summer-2027-Multiple-Locations-ON-M5H-0A9/1457768900/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "Wealth Management - Finance Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "f3b35d4842d5eb8d",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "Wealth Management - Finance Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Finance-InternshipCo-op-Summer-2027-ON/608660017/",
   "work_auth": null
  },
  {
@@ -1046,6 +3336,92 @@
   "title": "Analyst Intern, Capital Projects -  Summer 2027 - Multiple Locations",
   "track": "business_ops",
   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Capital-Projects-Summer-2027-Multiple-Locations-ON-M5H-0A9/1457572300/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [
+   12.0
+  ],
+  "duration_status": "stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "duration": "12-Month",
+   "duration_context": "Velocity - GWO - GBM Onboarding Internship/Co-op (12-Month) - Fall 2027",
+   "term": "Fall 2027",
+   "term_context": "Velocity - GWO - GBM Onboarding Internship/Co-op (12-Month) - Fall 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "fa63ac65ad5d1abe",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Fall 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Fall 2027"
+  ],
+  "title": "Velocity - GWO - GBM Onboarding Internship/Co-op (12-Month) - Fall 2027",
+  "track": "other",
+  "url": "https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-GBM-Onboarding-InternshipCo-op-%2812-Month%29-Fall-2027-ON/608916417/",
+  "work_auth": null
+ },
+ {
+  "ai_screening": null,
+  "duration_is_range": false,
+  "duration_options_months": [],
+  "duration_status": "not_stated",
+  "employer": "Scotiabank",
+  "employer_id": "scotiabank",
+  "evidence": {
+   "term": "Summer 2027",
+   "term_context": "GBM - Business Risk Management - Internship/Co-op - Summer 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-15",
+  "flag_term_in_past": false,
+  "id": "fa8a0ec12489c9a3",
+  "last_seen": "2026-12-15",
+  "location_raw": "Toronto, ON, CA",
+  "pay_currency": null,
+  "pay_max": null,
+  "pay_min": null,
+  "pay_period": null,
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": null,
+  "source": "submission",
+  "term": "Summer 2027",
+  "term_end": null,
+  "term_start": null,
+  "term_status": "stated",
+  "terms": [
+   "Summer 2027"
+  ],
+  "title": "GBM - Business Risk Management - Internship/Co-op - Summer 2027",
+  "track": "business_ops",
+  "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Business-Risk-Management-InternshipCo-op-Summer-2027-ON/608938517/",
   "work_auth": null
  },
  {
