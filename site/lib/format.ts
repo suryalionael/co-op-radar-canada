@@ -39,6 +39,7 @@ export const SOURCES: Record<string, string> = {
   lever: "Lever",
   ashby: "Ashby",
   workday: "Workday",
+  deloitte: "Deloitte",
   submission: "Submission",
 };
 
