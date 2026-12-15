@@ -158,7 +158,7 @@
    "expected_open_src": null,
    "last_changed": "2026-12-04",
    "last_checked": "2026-12-15",
-   "last_fetch_ok": true,
+   "last_fetch_ok": false,
    "name": "BC Public Service Co-op Employment Program",
    "program_id": "bcps_coop",
    "url": "https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers/internship-co-op-opportunities/co-op"
@@ -288,7 +288,7 @@
    "expected_open_src": null,
    "last_changed": null,
    "last_checked": "2026-12-15",
-   "last_fetch_ok": true,
+   "last_fetch_ok": false,
    "name": "BC Public Service Student Employment Program",
    "program_id": "bcps_students",
    "url": "https://www2.gov.bc.ca/gov/content/careers-myhr/job-seekers/internship-co-op-opportunities/student-employment-program"
@@ -405,7 +405,7 @@
    "expected_open_src": null,
    "last_changed": null,
    "last_checked": "2026-12-15",
-   "last_fetch_ok": false,
+   "last_fetch_ok": true,
    "name": "Department of Justice Canada co-op/internship program",
    "program_id": "justice_coop",
    "url": "https://justice.gc.ca/eng/abt-apd/recru/coop.html"

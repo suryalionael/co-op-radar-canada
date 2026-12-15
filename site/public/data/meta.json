@@ -3,12 +3,12 @@
   "companies": 219,
   "descriptions": 82,
   "duration_from_dates": 2,
-  "duration_stated": 15,
-  "employer_boards_tracked": 176,
-  "employers_with_postings": 33,
-  "new_today": 2,
-  "open_student_postings": 82,
-  "pay_stated": 36,
+  "duration_stated": 17,
+  "employer_boards_tracked": 177,
+  "employers_with_postings": 34,
+  "new_today": 24,
+  "open_student_postings": 104,
+  "pay_stated": 58,
   "programs_watched": 49
  },
  "data_as_of": {
@@ -16,7 +16,7 @@
   "programs": "2026-12-15"
  },
  "last_fetch": {
-  "boards": 176,
+  "boards": 177,
   "day": "2026-12-15",
   "failed": [
    {
