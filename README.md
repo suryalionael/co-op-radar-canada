@@ -88,11 +88,11 @@ Lio's running list of ideas, kept here for reference. "Building" means work has 
 | Job detail pages | Live | Full description, verified term and length, and an Apply button to the employer |
 | Program watch | Live | Daily checks of big employers' student pages (banks, governments) |
 | Recruiting calendar | Live (feeds) | Calendar feeds of company hiring seasons and program openings; fills in as hiring months are researched |
-| Weekly digest, RSS and alerts | Live (alerts) | Email alerts through Azure; RSS still open |
+| Weekly digest, RSS and alerts | Live (alerts, RSS) | Email alerts through Azure; `/feed.xml` lists the 50 newest postings |
 | Student-opportunity news | Planned (v2) | Metadata and links only, labelled as hints |
-| Posting submissions | Planned (v2) | Students add a posting the pipeline missed |
+| Posting submissions | Live | Issue form; an Action checks each one (own-site link, not a duplicate, deadline, required fields) and labels it for review |
 | Employer pages | Planned (v2) | Partly covered by the company pages |
-| LinkedIn link-outs | Idea | Outbound search links only; nothing is fetched from LinkedIn |
+| LinkedIn link-outs | Live | Outbound LinkedIn and Indeed search links on the board; nothing is fetched from either |
 | Indonesian internships | Open question | A separate board, or out of scope? |
 | Cheaper AI help | Idea | Route simple Claude Code tasks to smaller models (subagents) |
 | Market view and season write-up | Live (Season page) | Weekly postings, terms, lengths, pay by field, who can apply; the write-up comes at season end |

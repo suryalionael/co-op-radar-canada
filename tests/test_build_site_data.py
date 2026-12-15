@@ -449,6 +449,7 @@ def test_build_writes_calendar_feeds_next_to_the_data(tmp_path: Path) -> None:
     for name in ("programs", "hiring-windows"):
         text = (tmp_path / "calendar" / f"{name}.ics").read_bytes().decode()
         assert text.startswith("BEGIN:VCALENDAR\r\n") and "DTSTAMP" not in text  # no events, no clock
+    assert (tmp_path / "feed.xml").read_text().startswith('<?xml version="1.0"')
 
 
 def test_season_stats(tmp_path: Path) -> None:

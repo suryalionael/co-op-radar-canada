@@ -91,7 +91,7 @@ jobs:
 
       - name: Commit processed outputs and site data to main
         run: |
-          for path in config/companies.csv data/processed data/run_log.jsonl site/public/data site/public/calendar site/content/descriptions; do
+          for path in config/companies.csv data/processed data/run_log.jsonl site/public/data site/public/calendar site/public/feed.xml site/content/descriptions; do
             if [ -e "$path" ]; then git add -A "$path"; fi
           done
           if git diff --cached --quiet; then
