@@ -44,13 +44,14 @@ from pipeline.evaluate import (
 )
 from pipeline.postings import build_postings, write_postings
 from pipeline.reference_list import fetch_raw, load_rows
-from pipeline.sources import fetch_board
+from pipeline.sources import fetch_board, keep_canadian, submissions
 from pipeline.sources.http import PoliteClient
 from pipeline.storage import iter_programs_days, posting_days, read_postings_day, write_postings_day, write_programs_day
 
 ROOT = Path(__file__).resolve().parent.parent
 COMPANIES = ROOT / "config" / "companies.csv"
 PROGRAMS = ROOT / "config" / "programs.yaml"
+SUBMISSIONS = ROOT / "config" / "submissions.csv"  # postings checked by hand
 PROCESSED = ROOT / "data" / "processed"
 RUN_LOG = ROOT / "data" / "run_log.jsonl"
 LABELS = ROOT / "data" / "labels" / "postings.csv"
@@ -80,21 +81,26 @@ def fetch_postings(data_root: Path, day: dt.date) -> int:
                 )
     finally:
         client.close()
-    sizes = write_postings_day(data_root, day, boards, postings)
     failed = [f"{b.source}/{b.board_token}: {b.error}" for b in boards if not b.ok]
+    crawled = len(boards)
+    # Hand-checked postings are stored like a board's, but are not counted as boards read.
+    hand_boards, hand_postings = submissions.load(SUBMISSIONS, day)
+    hand_kept = keep_canadian(hand_postings)
+    sizes = write_postings_day(data_root, day, boards + hand_boards, postings + hand_kept)
     log_run(
         {
             "command": "fetch-postings",
             "day": day,
-            "boards": len(boards),
+            "boards": crawled,
             "boards_failed": len(failed),
             "failed": failed,
             "postings_kept": len(postings),
+            "submissions_listed": len(hand_kept),
             **sizes,
         }
     )
     # Exit non-zero only if every board failed: that points at the runner, not a source.
-    return 1 if boards and len(failed) == len(boards) else 0
+    return 1 if crawled and len(failed) == crawled else 0
 
 
 def sync_companies(url: str) -> int:
