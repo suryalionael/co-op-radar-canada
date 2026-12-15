@@ -11,6 +11,7 @@ Every source the project reads, its terms, its status, and what is stored. A sou
 | Student-program pages | Program watch (v1) | Public pages listed in `config/programs.yaml`; each URL verified by hand before it is watched | Approved | Main page text (boilerplate removed) daily on the `data` branch; a short excerpt of added lines on change |
 | School co-op pages (work-term rules) | The "My school" filter: allowed lengths and start months | Read by hand; each school's page is linked in `site/lib/schools.ts`. Nothing is fetched by code | Cited research, like the companies' hiring months | The rules themselves, typed into `site/lib/schools.ts` |
 | GitHub issue form | Submissions (v2) | Issues labelled `submission` | Planned | Submitted fields after review |
+| Postings checked by hand (`config/submissions.csv`) | Postings from employers the pipeline cannot read (RBC's site blocks automated requests; Deloitte waits on ADR 0013) | A person copies the facts from the employer's own posting and records `checked_on`. Nothing is fetched by code | Proposed: Lio to approve | Title, URL, location, term, length, pay, deadline as the posting states them; no posting text. A row drops off 21 days after its last check, or at its deadline |
 | GDELT DOC 2.0 API | News (v2) | Public API | Approved | Headline, outlet, date, URL, query, matched terms only |
 | BetaKit RSS | News (v2) | Site RSS feed | Approved | Same as GDELT |
 | Canada.ca news feeds | News (v2) | Open Government Licence | Approved | Same as GDELT |
