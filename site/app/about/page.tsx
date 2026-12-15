@@ -34,10 +34,10 @@ export default function AboutPage() {
         <h2 className="text-2xl font-semibold">How it works</h2>
         <ol className="mt-2 list-decimal space-y-2 pl-6">
           <li>
-            Once a day, we read the public job boards (Greenhouse, Lever and Ashby) and five employers&rsquo; Workday
-            career sites, {c.employer_boards_tracked} employers in all, and keep postings in Canada. For Workday
-            employers we read only the job pages their sites list for search engines, and show the facts with a link
-            to the full posting.
+            Once a day, we read the public job boards (Greenhouse, Lever and Ashby), five employers&rsquo; Workday
+            career sites and Deloitte Canada&rsquo;s job feed, {c.employer_boards_tracked} employers in all, and keep
+            postings in Canada. For Workday employers and Deloitte we read only what their sites publish for search
+            engines, and show the facts with a link to the full posting.
           </li>
           <li>
             Simple, published rules find the term, duration and province in each posting, and keep the exact words
@@ -91,7 +91,8 @@ export default function AboutPage() {
         <p className="mt-2">
           This site does not list every co-op in Canada. Most large Canadian banks, insurers, pension funds and
           governments post jobs on systems with no public posting API, such as Workday. We read five of them (CIBC,
-          Manulife, Ontario Teachers&rsquo;, PSP Investments and TMX Group) after checking their terms. Others,
+          Manulife, Ontario Teachers&rsquo;, PSP Investments and TMX Group) after checking their terms, and Deloitte
+          Canada&rsquo;s own job feed. Others,
           including RBC, TD, Sun Life and Desjardins, have terms that rule it out, so their postings{" "}
           <strong>do not appear here automatically</strong>. We cover them through Program watch and link to their own
           career pages instead.

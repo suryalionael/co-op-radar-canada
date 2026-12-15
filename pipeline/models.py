@@ -20,6 +20,7 @@ class Source(StrEnum):
     lever = "lever"
     ashby = "ashby"
     workday = "workday"  # ADR 0012: approved employers only, read from sitemaps
+    deloitte = "deloitte"  # ADR 0013: Deloitte Canada's published job feed
     submission = "submission"
 
 

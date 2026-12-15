@@ -13,8 +13,9 @@ Columns (extra columns are ignored):
     website, careers_url
                     optional https links
     board_type, board_token
-                    greenhouse, lever, ashby or workday, and the board's token; blank means no postings feed.
-                    A workday token is tenant.wdN.site[+site], for ADR 0012's approved tenants only
+                    greenhouse, lever, ashby, workday or deloitte, and the board's token; blank means no feed.
+                    A workday token is tenant.wdN.site[+site], for ADR 0012's approved tenants only;
+                    the deloitte token is careers.deloitte.ca (ADR 0013)
     hq_province     optional
     hiring_months   researched months, e.g. "Sep-Oct", "9,10", "Nov-Jan" (wraps the year)
     hiring_note, hiring_source
@@ -32,7 +33,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from pipeline.sources import workday
+from pipeline.sources import deloitte, workday
 
 COLUMNS = [
     "id",
@@ -49,7 +50,8 @@ COLUMNS = [
     "hiring_source",
     "notes",
 ]
-BOARD_TYPES = {"greenhouse", "lever", "ashby", "workday"}
+BOARD_TYPES = {"greenhouse", "lever", "ashby", "workday", "deloitte"}
+TOKEN_CHECKS = {"workday": workday.parse_token, "deloitte": deloitte.check_token}  # sources with a fixed token shape
 ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 TOKEN_PATTERN = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")  # goes into board URLs, so no "/", "?" or ".."
 MONTH_NAMES = {
@@ -146,9 +148,9 @@ def parse_companies(csv_text: str) -> list[dict[str, str]]:
             bad("board_type", f"must be one of {', '.join(sorted(BOARD_TYPES))} (got {row['board_type']!r})")
         if row["board_type"] and not row["board_token"]:
             bad("board_token", "is required when board_type is set")
-        elif row["board_type"] == "workday":
+        elif row["board_type"] in TOKEN_CHECKS:
             try:
-                workday.parse_token(row["board_token"])
+                TOKEN_CHECKS[row["board_type"]](row["board_token"])
             except ValueError as err:
                 bad("board_token", str(err))
         elif row["board_token"] and not TOKEN_PATTERN.match(row["board_token"]):
