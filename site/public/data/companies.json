@@ -192,9 +192,8 @@
   "hiring_note": "",
   "hiring_source": "",
   "name": "Lyft",
-  "open_count": 11,
+  "open_count": 10,
   "posting_ids": [
-   "0c33e9d8bc096695",
    "37773045e35aa743",
    "4555ac8e946a1713",
    "518ad23e9671dad9",
@@ -474,27 +473,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Equitable Bank",
-  "open_count": 2,
-  "posting_ids": [
-   "b35c53178c0e1acb",
-   "f077b2ad2d0f7900"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.ashbyhq.com/georgian",
   "careers_url": "",
@@ -734,6 +712,26 @@
   "program_ids": [],
   "sector": "gaming",
   "slug": "epic_games",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Equitable Bank",
+  "open_count": 1,
+  "posting_ids": [
+   "b35c53178c0e1acb"
+  ],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",

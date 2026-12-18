@@ -296,3 +296,9 @@
 {"command": "process-postings", "open_canadian_student": 150, "postings": 15567, "with_stated_duration": 36}
 {"changes": 19, "command": "process-programs", "pages": 49}
 {"command": "build-site-data", "companies": 219, "descriptions": 71, "duration_from_dates": 2, "duration_stated": 36, "employer_boards_tracked": 177, "employers_with_postings": 34, "new_today": 0, "open_student_postings": 150, "pay_stated": 51, "programs_watched": 49}
+{"changed": false, "command": "sync-companies", "ok": true, "reason": null, "rows": 219}
+{"boards": 180, "boards_failed": 5, "command": "fetch-postings", "day": "2026-12-18", "failed": ["workday/cibc.wd3.campus+search: stopped: HTTP 429", "workday/otppb.wd3.OntarioTeachers_Careers: stopped: HTTP 429", "workday/investpsp.wd3.psp_careers: stopped: HTTP 429", "workday/tmx.wd3.TMX_Careers: stopped: HTTP 429", "workday/manulife.wd3.MFCJH_Jobs: stopped: HTTP 429"], "new_description_gz_bytes": 1440503, "postings_gz_bytes": 1350066, "postings_kept": 8208}
+{"command": "fetch-programs", "day": "2026-12-18", "failed": ["canada_life_students: HTTP 403", "bc_hydro_students: no main text found", "manitoba_hydro_students: TooManyRedirects: Exceeded maximum allowed redirects."], "pages": 49}
+{"command": "process-postings", "open_canadian_student": 148, "postings": 15740, "with_stated_duration": 36}
+{"changes": 19, "command": "process-programs", "pages": 49}
+{"command": "build-site-data", "companies": 219, "descriptions": 69, "duration_from_dates": 1, "duration_stated": 36, "employer_boards_tracked": 177, "employers_with_postings": 34, "new_today": 0, "open_student_postings": 148, "pay_stated": 50, "programs_watched": 49}
