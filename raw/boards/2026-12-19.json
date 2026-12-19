@@ -1,0 +1,1802 @@
+[
+ {
+  "board_token": "1password",
+  "employer_id": "1password",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:32.190595Z",
+  "job_count": 62,
+  "kept_count": 62,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "airbyte",
+  "employer_id": "airbyte",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:36.941003Z",
+  "job_count": 10,
+  "kept_count": 3,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "alan",
+  "employer_id": "alan",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:36.978782Z",
+  "job_count": 122,
+  "kept_count": 114,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "ami",
+  "employer_id": "ami",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:38.214147Z",
+  "job_count": 10,
+  "kept_count": 10,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "amplitude",
+  "employer_id": "amplitude",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:38.967771Z",
+  "job_count": 49,
+  "kept_count": 49,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "ashby",
+  "employer_id": "ashby",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:43.626350Z",
+  "job_count": 60,
+  "kept_count": 59,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "benevity",
+  "employer_id": "benevity",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:45.800772Z",
+  "job_count": 20,
+  "kept_count": 20,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "bree",
+  "employer_id": "bree",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:49.845311Z",
+  "job_count": 10,
+  "kept_count": 10,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "cerebras",
+  "employer_id": "cerebras",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:51.005843Z",
+  "job_count": 107,
+  "kept_count": 40,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "clearco",
+  "employer_id": "clearco",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:51.931135Z",
+  "job_count": 3,
+  "kept_count": 3,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "clickup",
+  "employer_id": "clickup",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:52.024497Z",
+  "job_count": 42,
+  "kept_count": 18,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "cohere",
+  "employer_id": "cohere",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:53.196745Z",
+  "job_count": 135,
+  "kept_count": 135,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "cribl",
+  "employer_id": "cribl",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:58.358161Z",
+  "job_count": 66,
+  "kept_count": 66,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "felix",
+  "employer_id": "felix",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:10.198924Z",
+  "job_count": 16,
+  "kept_count": 16,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "float",
+  "employer_id": "float",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:11.578293Z",
+  "job_count": 19,
+  "kept_count": 19,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "georgian",
+  "employer_id": "georgian",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:23.319049Z",
+  "job_count": 3,
+  "kept_count": 3,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "gorgias",
+  "employer_id": "gorgias",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:26.978734Z",
+  "job_count": 14,
+  "kept_count": 7,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "hopper",
+  "employer_id": "hopper",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:32.330333Z",
+  "job_count": 49,
+  "kept_count": 49,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "human-computer-lab",
+  "employer_id": "human_computer_lab",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:33.373060Z",
+  "job_count": 2,
+  "kept_count": 2,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "jane",
+  "employer_id": "jane_app",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:35.327839Z",
+  "job_count": 18,
+  "kept_count": 18,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "jobber",
+  "employer_id": "jobber",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:35.362093Z",
+  "job_count": 42,
+  "kept_count": 42,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "kindred",
+  "employer_id": "kindred",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:38.416583Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "klue",
+  "employer_id": "klue",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:38.436311Z",
+  "job_count": 8,
+  "kept_count": 8,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "kong",
+  "employer_id": "kong",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:39.445886Z",
+  "job_count": 131,
+  "kept_count": 12,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "lightspeedhq",
+  "employer_id": "lightspeed",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:44.683079Z",
+  "job_count": 160,
+  "kept_count": 160,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "loopio",
+  "employer_id": "loopio",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:44.816262Z",
+  "job_count": 10,
+  "kept_count": 10,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "miovision",
+  "employer_id": "miovision",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:47.259570Z",
+  "job_count": 11,
+  "kept_count": 11,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "neofinancial",
+  "employer_id": "neo_financial",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:51.481236Z",
+  "job_count": 51,
+  "kept_count": 51,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "nerdwallet",
+  "employer_id": "nerdwallet",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:51.521637Z",
+  "job_count": 20,
+  "kept_count": 20,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "nubank",
+  "employer_id": "nubank",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:52.659607Z",
+  "job_count": 91,
+  "kept_count": 13,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "openai",
+  "employer_id": "openai",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:54.337215Z",
+  "job_count": 907,
+  "kept_count": 83,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "oyster",
+  "employer_id": "oyster",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:57.175869Z",
+  "job_count": 16,
+  "kept_count": 14,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "pebl",
+  "employer_id": "pebl",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:57.768481Z",
+  "job_count": 31,
+  "kept_count": 12,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "perplexity",
+  "employer_id": "perplexity",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:58.324843Z",
+  "job_count": 152,
+  "kept_count": 20,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "procurify",
+  "employer_id": "procurify",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:04.377250Z",
+  "job_count": 9,
+  "kept_count": 9,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "quora",
+  "employer_id": "quora",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:04.984349Z",
+  "job_count": 7,
+  "kept_count": 7,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "ramp",
+  "employer_id": "ramp",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:05.403067Z",
+  "job_count": 183,
+  "kept_count": 183,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "render",
+  "employer_id": "render",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:06.937590Z",
+  "job_count": 40,
+  "kept_count": 40,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "rewind",
+  "employer_id": "rewind",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:07.473382Z",
+  "job_count": 5,
+  "kept_count": 5,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "sanity",
+  "employer_id": "sanity",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:12.304751Z",
+  "job_count": 35,
+  "kept_count": 27,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "sardine",
+  "employer_id": "sardine",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:12.367703Z",
+  "job_count": 33,
+  "kept_count": 33,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "sentry",
+  "employer_id": "sentry",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:14.726553Z",
+  "job_count": 36,
+  "kept_count": 9,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "snowflake",
+  "employer_id": "snowflake",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:25.974964Z",
+  "job_count": 404,
+  "kept_count": 82,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "snyk",
+  "employer_id": "snyk",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:26.592938Z",
+  "job_count": 37,
+  "kept_count": 13,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "steel",
+  "employer_id": "steel",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:28.291110Z",
+  "job_count": 1,
+  "kept_count": 1,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "telus-digital",
+  "employer_id": "telus_digital",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:36.252692Z",
+  "job_count": 43,
+  "kept_count": 39,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "temporal",
+  "employer_id": "temporal",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:36.326677Z",
+  "job_count": 103,
+  "kept_count": 73,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "thinkific",
+  "employer_id": "thinkific",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:38.464282Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "trulioo",
+  "employer_id": "trulioo",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:40.462923Z",
+  "job_count": 21,
+  "kept_count": 21,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "veeda-ai",
+  "employer_id": "veeda_ai",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:43.630038Z",
+  "job_count": 14,
+  "kept_count": 13,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "visier",
+  "employer_id": "visier",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:43.648543Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "wealthsimple",
+  "employer_id": "wealthsimple",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:53.322205Z",
+  "job_count": 21,
+  "kept_count": 21,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "webflow",
+  "employer_id": "webflow",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:53.368813Z",
+  "job_count": 19,
+  "kept_count": 19,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "yotta",
+  "employer_id": "yotta_labs",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:54.442845Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "zip",
+  "employer_id": "zip",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:55.344034Z",
+  "job_count": 110,
+  "kept_count": 42,
+  "ok": true,
+  "source": "ashby"
+ },
+ {
+  "board_token": "careers.deloitte.ca",
+  "employer_id": "deloitte_canada",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:58.664274Z",
+  "job_count": 653,
+  "kept_count": 22,
+  "ok": true,
+  "source": "deloitte"
+ },
+ {
+  "board_token": "ada18",
+  "employer_id": "ada",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:33.468472Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "adyen",
+  "employer_id": "adyen",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:33.589658Z",
+  "job_count": 206,
+  "kept_count": 165,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "affirm",
+  "employer_id": "affirm",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:34.952154Z",
+  "job_count": 219,
+  "kept_count": 219,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "airbnb",
+  "employer_id": "airbnb",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:35.805391Z",
+  "job_count": 189,
+  "kept_count": 64,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "alayacare",
+  "employer_id": "alayacare",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:38.062537Z",
+  "job_count": 24,
+  "kept_count": 24,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "anthropic",
+  "employer_id": "anthropic",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:40.190525Z",
+  "job_count": 726,
+  "kept_count": 105,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "appdirect",
+  "employer_id": "appdirect",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:42.321856Z",
+  "job_count": 32,
+  "kept_count": 26,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "asana",
+  "employer_id": "asana",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:42.383438Z",
+  "job_count": 116,
+  "kept_count": 115,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "asteraearlycareer2027",
+  "employer_id": "astera_labs",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:43.848354Z",
+  "job_count": 66,
+  "kept_count": 11,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "auviknetworks",
+  "employer_id": "auvik",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:44.465679Z",
+  "job_count": 8,
+  "kept_count": 8,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "block",
+  "employer_id": "block",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:46.453449Z",
+  "job_count": 178,
+  "kept_count": 178,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "brave",
+  "employer_id": "brave",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:47.470406Z",
+  "job_count": 5,
+  "kept_count": 5,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "braze",
+  "employer_id": "braze",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:47.504856Z",
+  "job_count": 377,
+  "kept_count": 54,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "brex",
+  "employer_id": "brex",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:49.868835Z",
+  "job_count": 283,
+  "kept_count": 275,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "carta",
+  "employer_id": "carta",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:50.231041Z",
+  "job_count": 62,
+  "kept_count": 15,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "circleci",
+  "employer_id": "circleci",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:51.189958Z",
+  "job_count": 18,
+  "kept_count": 18,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "clutch",
+  "employer_id": "clutch",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:53.094133Z",
+  "job_count": 78,
+  "kept_count": 78,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "coinbase",
+  "employer_id": "coinbase",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:54.224337Z",
+  "job_count": 221,
+  "kept_count": 221,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "consensys",
+  "employer_id": "consensys",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:54.586386Z",
+  "job_count": 9,
+  "kept_count": 9,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "coreweave",
+  "employer_id": "coreweave",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:55.266747Z",
+  "job_count": 329,
+  "kept_count": 60,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "coursera",
+  "employer_id": "coursera",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:57.171168Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "cresta",
+  "employer_id": "cresta",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:57.255342Z",
+  "job_count": 59,
+  "kept_count": 59,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "d2l",
+  "employer_id": "d2l",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:58.467272Z",
+  "job_count": 29,
+  "kept_count": 29,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "databricks",
+  "employer_id": "databricks",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:59.313376Z",
+  "job_count": 745,
+  "kept_count": 246,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "datadog",
+  "employer_id": "datadog",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:01.690405Z",
+  "job_count": 392,
+  "kept_count": 109,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "dominodatalab",
+  "employer_id": "domino_data_lab",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:02.817449Z",
+  "job_count": 13,
+  "kept_count": 13,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "doordashcanada",
+  "employer_id": "doordash_canada",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:05.030790Z",
+  "job_count": 35,
+  "kept_count": 35,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "doordashusa",
+  "employer_id": "doordash",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:02.875156Z",
+  "job_count": 389,
+  "kept_count": 165,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "dropbox",
+  "employer_id": "dropbox",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:05.114012Z",
+  "job_count": 78,
+  "kept_count": 78,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "drweng",
+  "employer_id": "drw",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:06.164151Z",
+  "job_count": 144,
+  "kept_count": 137,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "elastic",
+  "employer_id": "elastic",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:07.144611Z",
+  "job_count": 324,
+  "kept_count": 61,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "epicgames",
+  "employer_id": "epic_games",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:08.936694Z",
+  "job_count": 105,
+  "kept_count": 29,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "faire",
+  "employer_id": "faire",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:09.994193Z",
+  "job_count": 69,
+  "kept_count": 69,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "fivetran",
+  "employer_id": "fivetran",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:10.242532Z",
+  "job_count": 168,
+  "kept_count": 118,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "gearbox",
+  "employer_id": "gearbox",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:23.258220Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "geotab",
+  "employer_id": "geotab",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:23.352634Z",
+  "job_count": 57,
+  "kept_count": 41,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "gitlab",
+  "employer_id": "gitlab",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:25.290154Z",
+  "job_count": 228,
+  "kept_count": 228,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "grafanalabs",
+  "employer_id": "grafana_labs",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:27.019542Z",
+  "job_count": 110,
+  "kept_count": 110,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "greenhouse",
+  "employer_id": "greenhouse",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:27.524715Z",
+  "job_count": 19,
+  "kept_count": 19,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "gusto",
+  "employer_id": "gusto",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:28.334024Z",
+  "job_count": 82,
+  "kept_count": 82,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "heygen",
+  "employer_id": "heygen",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:29.519590Z",
+  "job_count": 20,
+  "kept_count": 12,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "honeycomb",
+  "employer_id": "honeycomb",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:30.323676Z",
+  "job_count": 13,
+  "kept_count": 13,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "hootsuite",
+  "employer_id": "hootsuite",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:31.317391Z",
+  "job_count": 18,
+  "kept_count": 11,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "hubspotjobs",
+  "employer_id": "hubspot",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:32.405612Z",
+  "job_count": 31,
+  "kept_count": 31,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "instacart",
+  "employer_id": "instacart",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:33.390245Z",
+  "job_count": 82,
+  "kept_count": 82,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "instalilyai",
+  "employer_id": "instalily",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:34.403065Z",
+  "job_count": 20,
+  "kept_count": 20,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "internshiplist2000",
+  "employer_id": "geotab_internships",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:24.469631Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "justworks",
+  "employer_id": "justworks",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:36.380153Z",
+  "job_count": 89,
+  "kept_count": 19,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "kensingtontours",
+  "employer_id": "kensington_tours",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:37.244609Z",
+  "job_count": 20,
+  "kept_count": 20,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "khanacademy",
+  "employer_id": "khan_academy",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:37.789326Z",
+  "job_count": 5,
+  "kept_count": 5,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "konradgroup",
+  "employer_id": "konrad",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:40.611789Z",
+  "job_count": 111,
+  "kept_count": 44,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "later",
+  "employer_id": "later",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:41.652076Z",
+  "job_count": 27,
+  "kept_count": 27,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "lattice",
+  "employer_id": "lattice",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:42.701837Z",
+  "job_count": 9,
+  "kept_count": 8,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "leagueinc",
+  "employer_id": "league",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:43.663799Z",
+  "job_count": 12,
+  "kept_count": 12,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "lyft",
+  "employer_id": "lyft",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:45.733781Z",
+  "job_count": 141,
+  "kept_count": 72,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "mercury",
+  "employer_id": "mercury",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:47.176504Z",
+  "job_count": 61,
+  "kept_count": 61,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "mobsquad",
+  "employer_id": "mobsquad",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:47.288510Z",
+  "job_count": 5,
+  "kept_count": 5,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "momentenergy",
+  "employer_id": "moment_energy",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:48.209920Z",
+  "job_count": 23,
+  "kept_count": 23,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "mongodb",
+  "employer_id": "mongodb",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:49.238836Z",
+  "job_count": 455,
+  "kept_count": 93,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "mozilla",
+  "employer_id": "mozilla",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:51.150421Z",
+  "job_count": 152,
+  "kept_count": 152,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "newrelic",
+  "employer_id": "new_relic",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:52.537283Z",
+  "job_count": 41,
+  "kept_count": 41,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "okta",
+  "employer_id": "okta",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:53.648938Z",
+  "job_count": 331,
+  "kept_count": 129,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "pagerduty",
+  "employer_id": "pagerduty",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:57.222849Z",
+  "job_count": 43,
+  "kept_count": 43,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "peloton",
+  "employer_id": "peloton",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:58.242992Z",
+  "job_count": 50,
+  "kept_count": 50,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "pinterest",
+  "employer_id": "pinterest",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:59.358128Z",
+  "job_count": 129,
+  "kept_count": 80,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "poka",
+  "employer_id": "poka",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:03.170537Z",
+  "job_count": 6,
+  "kept_count": 6,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "questrade",
+  "employer_id": "questrade",
+  "error": null,
+  "fetched_at": "2026-12-19T15:31:00.783245Z",
+  "job_count": 73,
+  "kept_count": 70,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "reddit",
+  "employer_id": "reddit",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:06.521866Z",
+  "job_count": 175,
+  "kept_count": 113,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "ripple",
+  "employer_id": "ripple",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:08.404485Z",
+  "job_count": 99,
+  "kept_count": 9,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "robinhood",
+  "employer_id": "robinhood",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:08.666873Z",
+  "job_count": 214,
+  "kept_count": 47,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "roblox",
+  "employer_id": "roblox",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:09.869557Z",
+  "job_count": 258,
+  "kept_count": 14,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "samsara",
+  "employer_id": "samsara",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:10.896425Z",
+  "job_count": 314,
+  "kept_count": 314,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "scaleai",
+  "employer_id": "scale_ai",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:13.343795Z",
+  "job_count": 152,
+  "kept_count": 14,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "scopely",
+  "employer_id": "scopely",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:13.711761Z",
+  "job_count": 152,
+  "kept_count": 41,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "sproutsocial",
+  "employer_id": "sprout_social",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:27.188688Z",
+  "job_count": 22,
+  "kept_count": 18,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "stackadapt",
+  "employer_id": "stackadapt",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:27.373347Z",
+  "job_count": 65,
+  "kept_count": 65,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "stripe",
+  "employer_id": "stripe",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:28.307486Z",
+  "job_count": 741,
+  "kept_count": 192,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "studiokraftonboard",
+  "employer_id": "krafton_montreal",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:40.778535Z",
+  "job_count": 3,
+  "kept_count": 3,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "tailscale",
+  "employer_id": "tailscale",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:35.885856Z",
+  "job_count": 98,
+  "kept_count": 98,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "tenstorrent",
+  "employer_id": "tenstorrent",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:37.407773Z",
+  "job_count": 141,
+  "kept_count": 94,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "tenstorrentuniversity",
+  "employer_id": "tenstorrent_university",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:37.585093Z",
+  "job_count": 12,
+  "kept_count": 6,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "toast",
+  "employer_id": "toast",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:38.483121Z",
+  "job_count": 306,
+  "kept_count": 111,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "tribalscale",
+  "employer_id": "tribalscale",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:40.095788Z",
+  "job_count": 12,
+  "kept_count": 11,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "twilio",
+  "employer_id": "twilio",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:40.504428Z",
+  "job_count": 103,
+  "kept_count": 103,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "unbounce",
+  "employer_id": "unbounce",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:41.705035Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "varicent",
+  "employer_id": "varicent",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:42.446118Z",
+  "job_count": 19,
+  "kept_count": 19,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "workleap",
+  "employer_id": "workleap",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:54.364764Z",
+  "job_count": 7,
+  "kept_count": 7,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "zscaler",
+  "employer_id": "zscaler",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:56.515028Z",
+  "job_count": 345,
+  "kept_count": 150,
+  "ok": true,
+  "source": "greenhouse"
+ },
+ {
+  "board_token": "acceldata",
+  "employer_id": "acceldata",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:32.354419Z",
+  "job_count": 41,
+  "kept_count": 13,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "achievers",
+  "employer_id": "achievers",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:32.916340Z",
+  "job_count": 16,
+  "kept_count": 13,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "altaml",
+  "employer_id": "altaml",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:38.123307Z",
+  "job_count": 6,
+  "kept_count": 6,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "anchorage",
+  "employer_id": "anchorage",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:40.080901Z",
+  "job_count": 10,
+  "kept_count": 1,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "bhvr",
+  "employer_id": "behaviour_interactive",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:45.366878Z",
+  "job_count": 14,
+  "kept_count": 14,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "blackbirdinteractive",
+  "employer_id": "blackbird_interactive",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:45.827101Z",
+  "job_count": 2,
+  "kept_count": 2,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "bosonai",
+  "employer_id": "boson_ai",
+  "error": null,
+  "fetched_at": "2026-12-19T15:28:46.911049Z",
+  "job_count": 9,
+  "kept_count": 4,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "deepgenomics",
+  "employer_id": "deep_genomics",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:02.489934Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "eqbank",
+  "employer_id": "equitable_bank",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:09.280314Z",
+  "job_count": 57,
+  "kept_count": 57,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "fullscript",
+  "employer_id": "fullscript",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:11.606062Z",
+  "job_count": 12,
+  "kept_count": 12,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "getmaple",
+  "employer_id": "maple",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:46.580409Z",
+  "job_count": 7,
+  "kept_count": 7,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "gomaterials",
+  "employer_id": "gomaterials",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:26.850730Z",
+  "job_count": 6,
+  "kept_count": 6,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "kabam",
+  "employer_id": "kabam",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:36.681128Z",
+  "job_count": 25,
+  "kept_count": 25,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "kepler",
+  "employer_id": "kepler_communications",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:37.434973Z",
+  "job_count": 16,
+  "kept_count": 16,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "magnetforensics",
+  "employer_id": "magnet_forensics",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:46.027876Z",
+  "job_count": 30,
+  "kept_count": 16,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "osedea",
+  "employer_id": "osedea",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:56.282753Z",
+  "job_count": 22,
+  "kept_count": 22,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "paytm",
+  "employer_id": "paytm",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:57.292576Z",
+  "job_count": 188,
+  "kept_count": 1,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "plooto",
+  "employer_id": "plooto",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:59.660995Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "pointclickcare",
+  "employer_id": "pointclickcare",
+  "error": null,
+  "fetched_at": "2026-12-19T15:29:59.827487Z",
+  "job_count": 69,
+  "kept_count": 69,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "policyme",
+  "employer_id": "policyme",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:03.210562Z",
+  "job_count": 10,
+  "kept_count": 10,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "promiserobotics",
+  "employer_id": "promise_robotics",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:04.422304Z",
+  "job_count": 18,
+  "kept_count": 10,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "shyftlabs",
+  "employer_id": "shyftlabs",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:14.798613Z",
+  "job_count": 23,
+  "kept_count": 18,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "spotify",
+  "employer_id": "spotify",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:27.046485Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "syntronic",
+  "employer_id": "syntronic",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:30.253671Z",
+  "job_count": 40,
+  "kept_count": 37,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "telesat",
+  "employer_id": "telesat",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:36.040838Z",
+  "job_count": 42,
+  "kept_count": 42,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "waabi",
+  "employer_id": "waabi",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:44.644059Z",
+  "job_count": 68,
+  "kept_count": 68,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "wattpad",
+  "employer_id": "wattpad",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:52.225174Z",
+  "job_count": 17,
+  "kept_count": 4,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "waveapps",
+  "employer_id": "wave",
+  "error": null,
+  "fetched_at": "2026-12-19T15:30:52.768311Z",
+  "job_count": 10,
+  "kept_count": 10,
+  "ok": true,
+  "source": "lever"
+ },
+ {
+  "board_token": "rbc",
+  "employer_id": "rbc",
+  "error": null,
+  "fetched_at": "2026-12-19T15:31:06.263630Z",
+  "job_count": 13,
+  "kept_count": 13,
+  "ok": true,
+  "source": "submission"
+ },
+ {
+  "board_token": "scotiabank",
+  "employer_id": "scotiabank",
+  "error": null,
+  "fetched_at": "2026-12-19T15:31:06.263630Z",
+  "job_count": 40,
+  "kept_count": 40,
+  "ok": true,
+  "source": "submission"
+ },
+ {
+  "board_token": "tangerine",
+  "employer_id": "tangerine",
+  "error": null,
+  "fetched_at": "2026-12-19T15:31:06.263630Z",
+  "job_count": 4,
+  "kept_count": 4,
+  "ok": true,
+  "source": "submission"
+ },
+ {
+  "board_token": "cibc.wd3.campus+search",
+  "employer_id": "cibc",
+  "error": "stopped: HTTP 429",
+  "fetched_at": "2026-12-19T15:30:57.314147Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": false,
+  "source": "workday"
+ },
+ {
+  "board_token": "investpsp.wd3.psp_careers",
+  "employer_id": "psp_investments",
+  "error": "stopped: HTTP 429",
+  "fetched_at": "2026-12-19T15:31:02.215893Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": false,
+  "source": "workday"
+ },
+ {
+  "board_token": "manulife.wd3.MFCJH_Jobs",
+  "employer_id": "manulife",
+  "error": "stopped: HTTP 429",
+  "fetched_at": "2026-12-19T15:31:04.904340Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": false,
+  "source": "workday"
+ },
+ {
+  "board_token": "otppb.wd3.OntarioTeachers_Careers",
+  "employer_id": "otpp",
+  "error": "stopped: HTTP 429",
+  "fetched_at": "2026-12-19T15:31:00.873300Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": false,
+  "source": "workday"
+ },
+ {
+  "board_token": "tmx.wd3.TMX_Careers",
+  "employer_id": "tmx_group",
+  "error": "stopped: HTTP 429",
+  "fetched_at": "2026-12-19T15:31:03.572435Z",
+  "job_count": 0,
+  "kept_count": 0,
+  "ok": false,
+  "source": "workday"
+ }
+]
