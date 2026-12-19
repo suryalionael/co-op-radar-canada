@@ -780,26 +780,6 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/instalilyai",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "InstaLILY",
-  "open_count": 1,
-  "posting_ids": [
-   "c1ac8a9b13a11759"
-  ],
-  "program_ids": [],
-  "sector": "ml_ai",
-  "slug": "instalily",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/pinterest",
   "careers_url": "",
   "hiring_note": "",
@@ -2434,6 +2414,24 @@
   "sector": "ecommerce",
   "slug": "instacart",
   "tracked_since": "2026-10-29",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/instalilyai",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "InstaLILY",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "ml_ai",
+  "slug": "instalily",
+  "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
   "window": null

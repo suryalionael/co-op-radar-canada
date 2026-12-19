@@ -46,7 +46,7 @@
    "n": 1
   }
  ],
- "open": 148,
+ "open": 147,
  "pay_by_track": [
   {
    "key": "software",
@@ -133,10 +133,6 @@
   {
    "key": "Fall 2027",
    "n": 13
-  },
-  {
-   "key": "Fall 2026",
-   "n": 2
   },
   {
    "key": "Summer 2024",

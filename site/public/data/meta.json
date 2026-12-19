@@ -1,23 +1,23 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 69,
+  "descriptions": 68,
   "duration_from_dates": 1,
   "duration_stated": 36,
   "employer_boards_tracked": 177,
-  "employers_with_postings": 34,
+  "employers_with_postings": 33,
   "new_today": 0,
-  "open_student_postings": 148,
-  "pay_stated": 50,
+  "open_student_postings": 147,
+  "pay_stated": 49,
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-18",
-  "programs": "2026-12-18"
+  "postings": "2026-12-19",
+  "programs": "2026-12-19"
  },
  "last_fetch": {
   "boards": 180,
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "failed": [
    {
     "employer": "CIBC",
