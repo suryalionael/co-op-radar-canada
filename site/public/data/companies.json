@@ -315,52 +315,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kensington Tours",
-  "open_count": 4,
-  "posting_ids": [
-   "c17269d13e9123d3",
-   "984596a920fa3d99",
-   "51fd719153657a95",
-   "6a2aaa09ca3f180b"
-  ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    1
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "open",
   "basis": "",
   "board_url": null,
   "careers_url": "https://www.tangerine.ca/en/careers",
@@ -405,6 +359,51 @@
   "typical_open": null,
   "website": "",
   "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kensington Tours",
+  "open_count": 3,
+  "posting_ids": [
+   "c17269d13e9123d3",
+   "984596a920fa3d99",
+   "51fd719153657a95"
+  ],
+  "program_ids": [],
+  "sector": "travel",
+  "slug": "kensington_tours",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
