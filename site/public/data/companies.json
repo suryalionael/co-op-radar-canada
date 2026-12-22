@@ -85,14 +85,17 @@
  },
  {
   "badge": "open",
-  "basis": "",
+  "basis": "from 3 postings, 2026",
   "board_url": "https://careers.deloitte.ca/",
   "careers_url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html",
   "hiring_note": "",
   "hiring_source": "",
   "name": "Deloitte Canada",
-  "open_count": 22,
+  "open_count": 25,
   "posting_ids": [
+   "35e587a07ef46d98",
+   "99349acf02a4fdb2",
+   "d49e78c02106969f",
    "0ed968869a8bc8ac",
    "17147918937fea44",
    "1d9b619e361b336d",
@@ -124,7 +127,30 @@
   "tracked_since": "2026-12-15",
   "typical_open": null,
   "website": "",
-  "window": null
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3
+   ],
+   "n_dates": 3,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -242,19 +268,42 @@
  },
  {
   "badge": "open",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Tenstorrent",
+  "open_count": 6,
+  "posting_ids": [
+   "053caea8f3fc1f13",
+   "22897e327e16feaf",
+   "45949c51e86b1b4d",
+   "a91f67903167b2ab",
+   "bca5aedeac980293",
+   "cc27e70d3f364e9e"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "tenstorrent_university",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "from 3 postings, 2026",
   "board_url": "https://job-boards.greenhouse.io/stripe",
   "careers_url": "",
   "hiring_note": "",
   "hiring_source": "",
   "name": "Stripe",
-  "open_count": 6,
+  "open_count": 4,
   "posting_ids": [
    "ad8c9ef8544d2187",
    "36ae68470273a9e5",
    "552a49e8ca55e48b",
-   "14765a714e7f8c52",
-   "b9c52250b631b583",
    "e7189473b4506a27"
   ],
   "program_ids": [],
@@ -287,31 +336,6 @@
     2026
    ]
   }
- },
- {
-  "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Tenstorrent",
-  "open_count": 6,
-  "posting_ids": [
-   "053caea8f3fc1f13",
-   "22897e327e16feaf",
-   "45949c51e86b1b4d",
-   "a91f67903167b2ab",
-   "bca5aedeac980293",
-   "cc27e70d3f364e9e"
-  ],
-  "program_ids": [],
-  "sector": "hardware",
-  "slug": "tenstorrent_university",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
  },
  {
   "badge": "open",
@@ -508,6 +532,50 @@
   "sector": "software",
   "slug": "geotab_internships",
   "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Human Computer Lab",
+  "open_count": 2,
+  "posting_ids": [
+   "99818f1d4c42e611",
+   "b3fd0d193980ceb6"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "human_computer_lab",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
+  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "TMX Group",
+  "open_count": 2,
+  "posting_ids": [
+   "24d995df394ddaaa",
+   "54a7137e23c98c09"
+  ],
+  "program_ids": [
+   "tmx_campus"
+  ],
+  "sector": null,
+  "slug": "tmx_group",
+  "tracked_since": "2026-12-22",
   "typical_open": null,
   "website": "",
   "window": null
@@ -718,26 +786,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Equitable Bank",
-  "open_count": 1,
-  "posting_ids": [
-   "b35c53178c0e1acb"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.lever.co/gomaterials",
   "careers_url": "",
@@ -751,26 +799,6 @@
   "program_ids": [],
   "sector": "ecommerce",
   "slug": "gomaterials",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Human Computer Lab",
-  "open_count": 1,
-  "posting_ids": [
-   "b3fd0d193980ceb6"
-  ],
-  "program_ids": [],
-  "sector": "hardware",
-  "slug": "human_computer_lab",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
@@ -1947,6 +1975,24 @@
   "sector": null,
   "slug": "evr",
   "tracked_since": null,
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Equitable Bank",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
+  "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
   "window": null
@@ -4065,26 +4111,6 @@
   "sector": "edtech",
   "slug": "thinkific",
   "tracked_since": "2026-10-29",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
-  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "TMX Group",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "tmx_campus"
-  ],
-  "sector": null,
-  "slug": "tmx_group",
-  "tracked_since": null,
   "typical_open": null,
   "website": "",
   "window": null

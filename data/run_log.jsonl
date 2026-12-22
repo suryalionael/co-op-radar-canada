@@ -320,3 +320,9 @@
 {"command": "process-postings", "open_canadian_student": 146, "postings": 16011, "with_stated_duration": 36}
 {"changes": 20, "command": "process-programs", "pages": 49}
 {"command": "build-site-data", "companies": 219, "descriptions": 67, "duration_from_dates": 1, "duration_stated": 36, "employer_boards_tracked": 177, "employers_with_postings": 33, "new_today": 0, "open_student_postings": 146, "pay_stated": 48, "programs_watched": 49}
+{"changed": false, "command": "sync-companies", "ok": true, "reason": null, "rows": 219}
+{"boards": 180, "boards_failed": 4, "command": "fetch-postings", "day": "2026-12-22", "failed": ["workday/cibc.wd3.campus+search: stopped: HTTP 429", "workday/otppb.wd3.OntarioTeachers_Careers: stopped: HTTP 429", "workday/investpsp.wd3.psp_careers: stopped: HTTP 429", "workday/manulife.wd3.MFCJH_Jobs: stopped: HTTP 429"], "new_description_gz_bytes": 904492, "postings_gz_bytes": 1353126, "postings_kept": 8199}
+{"command": "fetch-programs", "day": "2026-12-22", "failed": [], "pages": 49}
+{"command": "process-postings", "open_canadian_student": 149, "postings": 16159, "with_stated_duration": 39}
+{"changes": 20, "command": "process-programs", "pages": 49}
+{"command": "build-site-data", "companies": 219, "descriptions": 65, "duration_from_dates": 1, "duration_stated": 39, "employer_boards_tracked": 177, "employers_with_postings": 33, "new_today": 5, "open_student_postings": 149, "pay_stated": 52, "programs_watched": 49}

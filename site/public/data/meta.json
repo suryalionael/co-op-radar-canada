@@ -1,23 +1,23 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 67,
+  "descriptions": 65,
   "duration_from_dates": 1,
-  "duration_stated": 36,
+  "duration_stated": 39,
   "employer_boards_tracked": 177,
   "employers_with_postings": 33,
-  "new_today": 0,
-  "open_student_postings": 146,
-  "pay_stated": 48,
+  "new_today": 5,
+  "open_student_postings": 149,
+  "pay_stated": 52,
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-21",
-  "programs": "2026-12-21"
+  "postings": "2026-12-22",
+  "programs": "2026-12-22"
  },
  "last_fetch": {
   "boards": 180,
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "failed": [
    {
     "employer": "CIBC",
@@ -29,10 +29,6 @@
    },
    {
     "employer": "PSP Investments",
-    "error": "HTTP 429"
-   },
-   {
-    "employer": "TMX Group",
     "error": "HTTP 429"
    },
    {

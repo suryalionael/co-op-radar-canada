@@ -11,15 +11,15 @@
    "n": 30
   }
  ],
- "length_stated": 117,
+ "length_stated": 121,
  "lengths": [
   {
    "key": 4.0,
-   "n": 76
+   "n": 78
   },
   {
    "key": 12.0,
-   "n": 24
+   "n": 25
   },
   {
    "key": 8.0,
@@ -27,7 +27,7 @@
   },
   {
    "key": 16.0,
-   "n": 5
+   "n": 6
   },
   {
    "key": 3.0,
@@ -46,7 +46,7 @@
    "n": 1
   }
  ],
- "open": 146,
+ "open": 149,
  "pay_by_track": [
   {
    "key": "software",
@@ -65,8 +65,8 @@
   },
   {
    "key": "ml_ai",
-   "median": 46.25,
-   "n": 10
+   "median": 41.5,
+   "n": 12
   },
   {
    "key": "other",
@@ -74,14 +74,14 @@
    "n": 4
   }
  ],
- "pay_hourly_median": 34.38,
- "pay_hourly_n": 78,
- "pay_stated": 112,
- "postings": 294,
+ "pay_hourly_median": 32.19,
+ "pay_hourly_n": 80,
+ "pay_stated": 116,
+ "postings": 299,
  "provinces": [
   {
    "key": "ON",
-   "n": 199
+   "n": 202
   },
   {
    "key": "BC",
@@ -89,15 +89,15 @@
   },
   {
    "key": "QC",
-   "n": 41
+   "n": 42
+  },
+  {
+   "key": "AB",
+   "n": 15
   },
   {
    "key": "REMOTE_CA",
    "n": 14
-  },
-  {
-   "key": "AB",
-   "n": 12
   },
   {
    "key": "NS",
@@ -124,11 +124,11 @@
  "terms": [
   {
    "key": "Winter 2027",
-   "n": 100
+   "n": 101
   },
   {
    "key": "Summer 2027",
-   "n": 89
+   "n": 91
   },
   {
    "key": "Fall 2027",
@@ -147,7 +147,7 @@
   },
   {
    "key": "deloitte_canada",
-   "n": 22,
+   "n": 25,
    "name": "Deloitte Canada"
   },
   {
@@ -193,20 +193,20 @@
  ],
  "tracks": [
   {
-   "key": "software",
-   "n": 85
+   "key": "business_ops",
+   "n": 86
   },
   {
-   "key": "business_ops",
-   "n": 84
+   "key": "software",
+   "n": 86
+  },
+  {
+   "key": "ml_ai",
+   "n": 43
   },
   {
    "key": "other",
    "n": 43
-  },
-  {
-   "key": "ml_ai",
-   "n": 41
   },
   {
    "key": "data_analytics",
@@ -253,6 +253,10 @@
   {
    "n": 2,
    "week": "2026-12-14"
+  },
+  {
+   "n": 3,
+   "week": "2026-12-21"
   }
  ],
  "work_auth": [
