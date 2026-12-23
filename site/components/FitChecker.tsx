@@ -59,6 +59,10 @@ function ResumeInput({ mine }: { mine: string[] }) {
     } finally {
       input.value = ""; // the file isn't kept, and the same one can be picked again
       setReading(false);
+      // Disabling the picker dropped its focus; give it back unless the student has moved on.
+      requestAnimationFrame(() => {
+        if (document.activeElement === document.body) input.focus();
+      });
     }
   }
 
@@ -81,6 +85,7 @@ function ResumeInput({ mine }: { mine: string[] }) {
         className="mt-5"
         onSubmit={(e) => {
           e.preventDefault();
+          if (!pasted.trim()) return;
           setError("");
           addFrom(pasted);
           setPasted("");
@@ -99,7 +104,7 @@ function ResumeInput({ mine }: { mine: string[] }) {
             className={`${field} mt-1 px-3 py-2 caret-go`}
           />
         </label>
-        <button type="submit" disabled={reading || !pasted.trim()} className={`${button} mt-3`}>
+        <button type="submit" disabled={reading} className={`${button} mt-3`}>
           Find my skills
         </button>
       </form>
@@ -174,6 +179,7 @@ function SkillList({ mine }: { mine: string[] }) {
           e.preventDefault();
           if (choice) setMySkills([...mine, choice]);
           setChoice("");
+          select.current?.focus();
         }}
       >
         <label className="block min-w-0 flex-1 text-sm font-bold">
@@ -187,7 +193,7 @@ function SkillList({ mine }: { mine: string[] }) {
               ))}
           </select>
         </label>
-        <button type="submit" disabled={!choice} className={button}>
+        <button type="submit" className={button}>
           Add
         </button>
       </form>
