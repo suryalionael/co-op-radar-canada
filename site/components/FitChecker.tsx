@@ -17,11 +17,12 @@ const plural = (n: number, one: string, many = `${one}s`) => (n === 1 ? one : ma
 
 export function FitChecker({ postings }: { postings: FitPosting[] }) {
   const mine = useMySkills();
+  const [status, setStatus] = useState(""); // what the last resume gave us
   return (
     <>
       <div className="grid items-start gap-8 lg:grid-cols-2">
-        <ResumeInput />
-        <SkillList mine={mine} />
+        <ResumeInput status={status} setStatus={setStatus} />
+        <SkillList mine={mine} onClear={() => setStatus("")} />
       </div>
       {mine.length > 0 && <Results postings={postings} mine={mine} />}
       <Limits postings={postings} />
@@ -29,10 +30,9 @@ export function FitChecker({ postings }: { postings: FitPosting[] }) {
   );
 }
 
-function ResumeInput() {
+function ResumeInput({ status, setStatus }: { status: string; setStatus: (status: string) => void }) {
   const [pasted, setPasted] = useState("");
   const [reading, setReading] = useState(false);
-  const [status, setStatus] = useState("");
   const [error, setError] = useState("");
 
   function addFrom(text: string, add = skillAdder()) {
@@ -121,7 +121,7 @@ function ResumeInput() {
   );
 }
 
-function SkillList({ mine }: { mine: string[] }) {
+function SkillList({ mine, onClear }: { mine: string[]; onClear: () => void }) {
   const [choice, setChoice] = useState("");
   const list = useRef<HTMLUListElement>(null);
   const select = useRef<HTMLSelectElement>(null);
@@ -145,6 +145,7 @@ function SkillList({ mine }: { mine: string[] }) {
             type="button"
             onClick={() => {
               clearMySkills();
+              onClear();
               select.current?.focus();
             }}
             className="min-h-11 text-sm font-bold text-link underline"
