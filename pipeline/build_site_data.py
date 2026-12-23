@@ -30,11 +30,13 @@ import duckdb
 
 from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
+from pipeline.extract.skills import extract_skills
 from pipeline.hiring_window import badge, hiring_window, researched_window
 from pipeline.rss_feed import postings_rss
 from pipeline.sanitize import sanitize_description
 from pipeline.sources import deloitte, workday
 from pipeline.storage import read_description
+from pipeline.text import html_to_text
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
@@ -214,6 +216,17 @@ def write_descriptions(rows: list[dict[str, Any]], data_root: Path, out_dir: Pat
         if stale.name not in keep:
             stale.unlink()
     return len(keep)
+
+
+def add_skills(postings: list[dict[str, Any]], descriptions_dir: Path) -> None:
+    """Set each posting's `skills`: the ones its published description names, or None when we show no text."""
+    for p in postings:
+        path = descriptions_dir / f"{p['id']}.html"
+        p["skills"] = (
+            extract_skills(p["title"], html_to_text(path.read_text(encoding="utf-8")), p["employer"])
+            if path.exists()
+            else None
+        )
 
 
 def build_programs(con: duckdb.DuckDBPyConnection, processed: Path) -> dict[str, list[Any]]:
@@ -519,6 +532,7 @@ def build(
             data_root,
             descriptions_dir,
         )
+    add_skills(postings, descriptions_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     stats = build_stats(con, processed, {c["id"]: c["name"] for c in rows})
     for name, data in (

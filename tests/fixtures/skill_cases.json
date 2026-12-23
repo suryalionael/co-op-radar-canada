@@ -1,0 +1,17 @@
+[
+  {"text": "Experience with Python, R, SQL and Tableau.", "skills": ["SQL", "Tableau", "R", "Python"]},
+  {"text": "Familiarity with C/C++ and embedded firmware.", "skills": ["C++", "C"]},
+  {"text": "Services written in Go and Rust.", "skills": ["Go", "Rust"]},
+  {"text": "Golang microservices on Kubernetes (k8s) and Docker.", "skills": ["Go", "Docker", "Kubernetes"]},
+  {"text": "Dashboards in PowerBI; models in scikit-learn and PyTorch.", "skills": ["Power BI", "scikit-learn", "PyTorch"]},
+  {"text": "Build RAG pipelines with large language models.", "skills": ["LLM", "RAG"]},
+  {"text": "Run A/B tests and use statistical methods.", "skills": ["statistics", "A/B testing"]},
+  {"text": "Use MySQL and PostgreSQL daily.", "skills": ["SQL"]},
+  {"text": "Strong JavaScript; some Java.", "skills": ["Java", "JavaScript"]},
+  {"text": "You will excel in a fast team and excel at communication.", "skills": []},
+  {"text": "Teams react quickly; a spark of curiosity helps.", "skills": []},
+  {"text": "Go to market with our sales team.", "skills": []},
+  {"text": "R&D team, Grade C or better.", "skills": []},
+  {"text": "Python\u00a0, R", "skills": ["R", "Python"]},
+  {"text": "Éxcel and Excel", "skills": ["Excel"]}
+]

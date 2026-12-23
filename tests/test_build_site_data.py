@@ -507,3 +507,22 @@ def test_tracked_since_and_last_fetch(tmp_path: Path) -> None:
     assert rows["bank"]["tracked_since"] is None
     assert meta["last_fetch"] == {"day": "2026-11-03", "boards": 2,
                                   "failed": [{"employer": "Big Bank", "error": "HTTP 429"}]}  # fmt: skip
+
+
+def test_skills_come_from_published_descriptions_only(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    data_root, descriptions = tmp_path / "data-branch", tmp_path / "descriptions"
+    write_postings(
+        [
+            posting("read", description_hash="h1"),
+            posting("none", description_hash="h2"),
+            posting("notext", description_hash="missing"),
+            posting("feed", description_hash="h1", source=Source.deloitte),
+        ],
+        processed / "postings.parquet",
+    )
+    put_description(data_root, "h1", "<ul><li>Python</li><li>SQL</li></ul>")
+    put_description(data_root, "h2", "<p>Join our team.</p>")
+    build(processed, out, employers, tmp_path / "none.jsonl", data_root=data_root, descriptions_dir=descriptions)
+    skills = {p["id"]: p["skills"] for p in json.loads((out / "postings.json").read_text())}
+    assert skills == {"read": ["SQL", "Python"], "none": [], "notext": None, "feed": None}
