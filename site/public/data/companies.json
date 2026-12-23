@@ -85,14 +85,16 @@
  },
  {
   "badge": "open",
-  "basis": "from 3 postings, 2026",
+  "basis": "from 5 postings, 2026",
   "board_url": "https://careers.deloitte.ca/",
   "careers_url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html",
   "hiring_note": "",
   "hiring_source": "",
   "name": "Deloitte Canada",
-  "open_count": 25,
+  "open_count": 27,
   "posting_ids": [
+   "1df9cc81f4ecfef2",
+   "98d4553705b86868",
    "35e587a07ef46d98",
    "99349acf02a4fdb2",
    "d49e78c02106969f",
@@ -141,9 +143,9 @@
     0,
     0,
     0,
-    3
+    5
    ],
-   "n_dates": 3,
+   "n_dates": 5,
    "source": "postings",
    "start": 12,
    "years": [
@@ -559,6 +561,53 @@
  },
  {
   "badge": "open",
+  "basis": "from 7 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 2,
+  "posting_ids": [
+   "9eb7a870d9ebb160",
+   "af0952d17f2f8c7e"
+  ],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "tracked_since": "2026-10-29",
+  "typical_open": {
+   "closed": 5,
+   "days": 3
+  },
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    6
+   ],
+   "n_dates": 7,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
   "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
@@ -800,6 +849,26 @@
   "sector": "ecommerce",
   "slug": "gomaterials",
   "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/mongodb",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "MongoDB",
+  "open_count": 1,
+  "posting_ids": [
+   "5b7623b5b110a7f0"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "mongodb",
+  "tracked_since": "2026-10-29",
   "typical_open": null,
   "website": "",
   "window": null
@@ -2641,50 +2710,6 @@
  },
  {
   "badge": "quiet",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
-  "tracked_since": "2026-10-29",
-  "typical_open": {
-   "closed": 5,
-   "days": 3
-  },
-  "website": "",
-  "window": {
-   "end": 12,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 12,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "quiet",
   "basis": "",
   "board_url": "https://job-boards.greenhouse.io/khanacademy",
   "careers_url": "",
@@ -3081,24 +3106,6 @@
   "sector": null,
   "slug": "moneris",
   "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/mongodb",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "MongoDB",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "mongodb",
-  "tracked_since": "2026-10-29",
   "typical_open": null,
   "website": "",
   "window": null
