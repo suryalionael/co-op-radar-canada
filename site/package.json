@@ -7,7 +7,8 @@
     "dev:sample": "SITE_DATA_DIR=sample-data next dev",
     "build": "next build",
     "build:sample": "SITE_DATA_DIR=sample-data next build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"tests/*.test.ts\""
   },
   "dependencies": {
     "@fontsource-variable/overpass": "5.3.0",
