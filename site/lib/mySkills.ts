@@ -3,8 +3,8 @@
 // The skills a student lists, kept in this browser only (localStorage). Only the names are stored, never
 // the resume they came from, and nothing is sent anywhere.
 import { useSyncExternalStore } from "react";
-import { createMatcher, parseSaved, type SkillDef } from "./skills";
-import dictionary from "./skills.json";
+import { createMatcher, parseSaved, type SkillDef } from "./skills.ts";
+import dictionary from "./skills.json" with { type: "json" };
 
 export const SKILL_NAMES: string[] = dictionary.map((s) => s.name);
 export const matchSkills = createMatcher(dictionary as SkillDef[]);
@@ -35,10 +35,32 @@ export function setMySkills(names: string[]) {
   listeners.forEach((l) => l());
 }
 
+let clears = 0;
+
+/** Forget the list, and drop the result of any resume still being read. */
+export function clearMySkills() {
+  clears += 1;
+  setMySkills([]);
+}
+
+/**
+ * Call when a resume starts being read; call the result with the skills found. They join the list as it is
+ * by then, so edits made during the read are kept. Returns false, adding nothing, if the list was cleared.
+ */
+export function skillAdder(): (names: string[]) => boolean {
+  const startedAt = clears;
+  return (names) => {
+    if (clears !== startedAt) return false;
+    setMySkills([...read(), ...names]);
+    return true;
+  };
+}
+
 function subscribe(listener: () => void) {
   listeners.add(listener);
   const onStorage = (e: StorageEvent) => {
     if (e.key === KEY || e.key === null) {
+      if (cache?.length && !e.newValue) clears += 1; // cleared in another tab
       cache = null;
       listener();
     }

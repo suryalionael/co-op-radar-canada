@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { bestMatches, trackGaps, type FitPosting } from "@/lib/fit";
 import { TRACKS } from "@/lib/format";
-import { matchSkills, setMySkills, SKILL_NAMES, useMySkills } from "@/lib/mySkills";
+import { clearMySkills, matchSkills, setMySkills, skillAdder, SKILL_NAMES, useMySkills } from "@/lib/mySkills";
 import { readPdf, RESUME_MESSAGES, ResumeError } from "@/lib/resume";
 import { resumeSkills } from "@/lib/skills";
 import { Cross } from "./Icons";
@@ -20,7 +20,7 @@ export function FitChecker({ postings }: { postings: FitPosting[] }) {
   return (
     <>
       <div className="grid items-start gap-8 lg:grid-cols-2">
-        <ResumeInput mine={mine} />
+        <ResumeInput />
         <SkillList mine={mine} />
       </div>
       {mine.length > 0 && <Results postings={postings} mine={mine} />}
@@ -29,15 +29,15 @@ export function FitChecker({ postings }: { postings: FitPosting[] }) {
   );
 }
 
-function ResumeInput({ mine }: { mine: string[] }) {
+function ResumeInput() {
   const [pasted, setPasted] = useState("");
   const [reading, setReading] = useState(false);
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
 
-  function addFrom(text: string) {
+  function addFrom(text: string, add = skillAdder()) {
     const found = resumeSkills(text, matchSkills, SKILL_NAMES);
-    setMySkills([...mine, ...found]);
+    if (!add(found)) return setStatus(""); // cleared while we were reading
     setStatus(
       found.length
         ? `We found ${found.length} ${plural(found.length, "skill")} in your resume. Check the list and fix anything we got wrong.`
@@ -51,8 +51,9 @@ function ResumeInput({ mine }: { mine: string[] }) {
     setError("");
     setStatus("Reading your resume…");
     setReading(true);
+    const add = skillAdder();
     try {
-      addFrom(await readPdf(file));
+      addFrom(await readPdf(file), add);
     } catch (e) {
       setStatus("");
       setError(e instanceof ResumeError ? e.message : RESUME_MESSAGES.unreadable);
@@ -143,7 +144,7 @@ function SkillList({ mine }: { mine: string[] }) {
           <button
             type="button"
             onClick={() => {
-              setMySkills([]);
+              clearMySkills();
               select.current?.focus();
             }}
             className="min-h-11 text-sm font-bold text-link underline"
