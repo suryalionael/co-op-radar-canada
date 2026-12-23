@@ -11,6 +11,7 @@ const LINKS = [
   { href: "/programs/", label: "Programs" },
   { href: "/season/", label: "Season" },
   { href: "/saved/", label: "Saved" },
+  { href: "/fit/", label: "My fit" },
   ...(alertsEnabled ? [{ href: "/alerts/", label: "Alerts" }] : []),
   { href: "/about/", label: "About" },
 ];

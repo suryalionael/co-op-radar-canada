@@ -32,6 +32,12 @@
   ],
   "remote": "hybrid",
   "sector": "software",
+  "skills": [
+   "SQL",
+   "dbt",
+   "Python",
+   "machine learning"
+  ],
   "source": "greenhouse",
   "term": "Summer 2027",
   "term_end": null,
@@ -70,6 +76,9 @@
   ],
   "remote": "onsite",
   "sector": "software",
+  "skills": [
+   "Git"
+  ],
   "source": "greenhouse",
   "term": "Summer 2027",
   "term_end": null,
@@ -105,6 +114,7 @@
   ],
   "remote": "unknown",
   "sector": "software",
+  "skills": [],
   "source": "greenhouse",
   "term": "Summer 2027",
   "term_end": null,
@@ -135,6 +145,7 @@
   ],
   "remote": "remote",
   "sector": "software",
+  "skills": null,
   "source": "greenhouse",
   "term": "Winter 2027",
   "term_end": null,
@@ -167,6 +178,12 @@
   ],
   "remote": "hybrid",
   "sector": "software",
+  "skills": [
+   "SQL",
+   "Spark",
+   "Airflow",
+   "Python"
+  ],
   "source": "greenhouse",
   "term": null,
   "term_end": null,
@@ -192,6 +209,7 @@
   ],
   "remote": "onsite",
   "sector": "software",
+  "skills": null,
   "source": "greenhouse",
   "term": null,
   "term_end": null,
@@ -220,6 +238,11 @@
   ],
   "remote": "hybrid",
   "sector": "software",
+  "skills": [
+   "C++",
+   "C",
+   "Git"
+  ],
   "source": "greenhouse",
   "term": null,
   "term_end": null,
@@ -250,6 +273,9 @@
   ],
   "remote": "hybrid",
   "sector": "software",
+  "skills": [
+   "Excel"
+  ],
   "source": "greenhouse",
   "term": "Winter 2026",
   "term_end": null,
