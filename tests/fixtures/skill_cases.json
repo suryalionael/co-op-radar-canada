@@ -13,5 +13,9 @@
   {"text": "Go to market with our sales team.", "skills": []},
   {"text": "R&D team, Grade C or better.", "skills": []},
   {"text": "Python\u00a0, R", "skills": ["R", "Python"]},
-  {"text": "Éxcel and Excel", "skills": ["Excel"]}
+  {"text": "Éxcel and Excel", "skills": ["Excel"]},
+  {"text": "Python | R | C | Go | Java", "skills": ["R", "Python", "Java", "C", "Go"]},
+  {"text": "Proficient in Python and R. Uses Rust, Go.", "skills": ["R", "Python", "Go", "Rust"]},
+  {"text": "Proficiency in C (preferred) or C++", "skills": ["C++", "C"]},
+  {"text": "Published as Lee, R. (2024) and Smith, C. and others", "skills": []}
 ]
