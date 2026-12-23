@@ -17,11 +17,12 @@ months, Ontario") and apply before the window closes.
 ## Product Purpose
 
 It is a free, public tracker for Canadian tech co-op and internship postings.
-It answers three questions:
+It answers four questions:
 
 - What is open right now?
 - When does each company usually hire?
 - When do the big student programs open?
+- How do my skills compare?
 
 Success means students actually use it during the Summer 2027 cycle, from a
 launch before winter break.

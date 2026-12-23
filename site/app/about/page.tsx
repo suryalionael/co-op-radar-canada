@@ -71,6 +71,10 @@ export default function AboutPage() {
             only. No account, and nothing is sent to us.
           </li>
           <li>
+            <strong>My fit</strong> compares the skills on your resume with the ones open postings name. Your resume is
+            read on your device and never uploaded; only the list of skills is kept, in your browser.
+          </li>
+          <li>
             <strong>Calendar feeds</strong> on the Companies and Programs pages put hiring seasons and program
             openings in Google, Apple or Outlook Calendar.
           </li>
