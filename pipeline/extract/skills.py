@@ -2,7 +2,8 @@
 
 Each skill has a name and an `exact` pattern, an `any_case` pattern, or both:
 
-- everyday words match only as written, so "excel in a team" and "react quickly" don't count;
+- everyday words match only as written, so "excel in a team" and "react quickly" don't count, and other
+  names match in any capitals ("Github", "javascript");
 - R, C and Go match only inside a list ("Python, R, SQL", "C/C++") or with their own words;
 - a skill that is also the employer's name ("Snowflake" at Snowflake) is not counted.
 

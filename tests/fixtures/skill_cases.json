@@ -17,5 +17,13 @@
   {"text": "Python | R | C | Go | Java", "skills": ["R", "Python", "Java", "C", "Go"]},
   {"text": "Proficient in Python and R. Uses Rust, Go.", "skills": ["R", "Python", "Go", "Rust"]},
   {"text": "Proficiency in C (preferred) or C++", "skills": ["C++", "C"]},
-  {"text": "Published as Lee, R. (2024) and Smith, C. and others", "skills": []}
+  {"text": "Published as Lee, R. (2024) and Smith, C. and others", "skills": []},
+  {"text": "sql, javascript, typescript, c++, html, docker, git, linux", "skills": ["SQL", "JavaScript", "TypeScript", "C++", "HTML/CSS", "Docker", "Linux", "Git"]},
+  {"text": "Github, Gitlab, NextJS, VueJS, NodeJS, reactjs", "skills": ["React", "Vue", "Node.js", "Next.js", "Git"]},
+  {"text": "Java, Spring, Hibernate", "skills": ["Java", "Spring"]},
+  {"text": "Java, Spring 2027 co-op; Fall, Spring, Summer terms", "skills": ["Java"]},
+  {"text": "See github.com/acme or git@example.com for details", "skills": []},
+  {"text": "React quickly to incidents. React to feedback. Swift response to customers.", "skills": []},
+  {"text": "Built screens in React and Swift.", "skills": ["Swift", "React"]},
+  {"text": "The airflow in a duct, a tableau, an azure sky, a flask", "skills": []}
 ]

@@ -23,6 +23,9 @@ test("R and Go at the start of a line or bullet are found", () => {
   assert.deepEqual(read("• Go\n• Rust"), ["Go", "Rust"]);
   assert.deepEqual(read("- Go\n* C"), ["C", "Go"]);
   assert.deepEqual(read("R\r\nSQL"), ["SQL", "R"]);
+  for (const bullet of ["–", "—", "‣", "⁃", "■", "➢", "\uF0B7", "\uF0A7"]) {
+    assert.deepEqual(read(`${bullet} Go\n${bullet} R`), ["R", "Go"], `bullet ${bullet}`);
+  }
 });
 
 test("everyday words at the start of a line are not skills", () => {

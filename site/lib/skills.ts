@@ -23,8 +23,9 @@ export function createMatcher(defs: SkillDef[]): Matcher {
   };
 }
 
-const LINE_START_BULLET = /^[ \t]*[-*][ \t]+/gm;
-const BREAK_OR_BULLET = /\r?\n|[•·▪◦●]/g;
+const LINE_START_BULLET = /^[ \t]*[-*–—][ \t]+/gm;
+// \uF0B7 and \uF0A7 are Word's bullets, which its symbol fonts store as private characters.
+const BREAK_OR_BULLET = /\r?\n|[•·▪◦●‣⁃■□➢➤\uF0B7\uF0A7]/g;
 
 /**
  * Skills in a resume. The patterns were written for sentences, so a resume is read twice: as it is, for
