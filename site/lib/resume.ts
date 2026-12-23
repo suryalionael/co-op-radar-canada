@@ -27,7 +27,7 @@ export class ResumeError extends Error {
 }
 
 /** What went wrong inside pdf.js. */
-export function problemOf(error: unknown): ResumeProblem {
+function problemOf(error: unknown): ResumeProblem {
   return (error as { name?: unknown } | null)?.name === "PasswordException" ? "locked" : "unreadable";
 }
 

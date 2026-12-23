@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { problemOf, readPdf, readPdfBytes, ResumeError, type ResumeProblem } from "../lib/resume.ts";
+import { readPdf, readPdfBytes, ResumeError, type ResumeProblem } from "../lib/resume.ts";
 import { makePdf } from "./makePdf.ts";
 
 const problem = (p: ResumeProblem) => (e: unknown) => e instanceof ResumeError && e.problem === p;
@@ -34,7 +34,4 @@ test("10 pages are fine, 11 are too long", async () => {
 test("a damaged PDF is unreadable", () =>
   assert.rejects(readPdfBytes(bytes("%PDF-1.7\nbroken")), problem("unreadable")));
 
-test("a locked PDF is named", () => {
-  assert.equal(problemOf({ name: "PasswordException" }), "locked");
-  assert.equal(problemOf(new Error("anything else")), "unreadable");
-});
+test("a locked PDF is named", () => assert.rejects(readPdfBytes(makePdf([[long]], { locked: true })), problem("locked")));
