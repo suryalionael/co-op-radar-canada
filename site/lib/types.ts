@@ -82,6 +82,8 @@ export interface Posting {
   ai_screening?: boolean | null;
   /** Earlier postings at the same company with the same title (without term, year, length). */
   reposts?: { count: number; since: string } | null;
+  /** Skills named in the published description; null when we have no text. Absent in older data. */
+  skills?: string[] | null;
 }
 
 export interface ProgramStatus {
