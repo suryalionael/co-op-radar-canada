@@ -1,5 +1,61 @@
 [
  {
+  "ai_screening": true,
+  "duration_is_range": false,
+  "duration_options_months": [
+   4.0
+  ],
+  "duration_status": "stated",
+  "employer": "Kensington Tours",
+  "employer_id": "kensington_tours",
+  "evidence": {
+   "ai_screening": "The Range Group may use artificial intelligence throughout the recruitment process to screen, assess or select applicants for this position.",
+   "duration": "four-month",
+   "duration_context": "…and troubleshooting for our member user base at Go Live. This four-month internship runs from January to April 2027. You will use Claude as…",
+   "pay": "$20 per hour",
+   "pay_context": "…Details: This is a full-time, hybrid internship offering $20 per hour for 40 hours per week. We are committed to providing employment…",
+   "term": "January to April 2027",
+   "term_context": "…member user base at Go Live. This four-month internship runs from January to April 2027. You will use Claude as your primary AI platform to accelerate…",
+   "term_dates": "January to April 2027"
+  },
+  "existing_vacancy": null,
+  "first_seen": "2026-12-24",
+  "flag_term_in_past": false,
+  "id": "9f6e58a75a585da9",
+  "last_seen": "2026-12-24",
+  "location_raw": "Toronto, ON, Canada / Ensemble",
+  "pay_currency": null,
+  "pay_max": 20.0,
+  "pay_min": 20.0,
+  "pay_period": "hour",
+  "province": "ON",
+  "provinces": [
+   "ON"
+  ],
+  "remote": "unknown",
+  "reposts": null,
+  "sector": "travel",
+  "skills": [
+   "SQL",
+   "Excel",
+   "Python",
+   "JavaScript",
+   "HubSpot"
+  ],
+  "source": "greenhouse",
+  "term": "Winter 2027",
+  "term_end": "2027-04-30",
+  "term_start": "2027-01-01",
+  "term_status": "stated",
+  "terms": [
+   "Winter 2027"
+  ],
+  "title": "Intern - QA & Support",
+  "track": "software",
+  "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
+  "work_auth": null
+ },
+ {
   "ai_screening": null,
   "duration_is_range": false,
   "duration_options_months": [],

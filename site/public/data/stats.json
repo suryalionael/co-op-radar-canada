@@ -2,7 +2,7 @@
  "ai_screening": [
   {
    "key": true,
-   "n": 62
+   "n": 63
   }
  ],
  "existing_vacancy": [
@@ -15,11 +15,11 @@
    "n": 1
   }
  ],
- "length_stated": 126,
+ "length_stated": 127,
  "lengths": [
   {
    "key": 4.0,
-   "n": 79
+   "n": 80
   },
   {
    "key": 12.0,
@@ -50,12 +50,12 @@
    "n": 1
   }
  ],
- "open": 156,
+ "open": 157,
  "pay_by_track": [
   {
    "key": "software",
    "median": 35.0,
-   "n": 31
+   "n": 32
   },
   {
    "key": "business_ops",
@@ -79,13 +79,13 @@
   }
  ],
  "pay_hourly_median": 34.38,
- "pay_hourly_n": 84,
- "pay_stated": 122,
- "postings": 306,
+ "pay_hourly_n": 85,
+ "pay_stated": 123,
+ "postings": 307,
  "provinces": [
   {
    "key": "ON",
-   "n": 209
+   "n": 210
   },
   {
    "key": "BC",
@@ -128,7 +128,7 @@
  "terms": [
   {
    "key": "Winter 2027",
-   "n": 101
+   "n": 102
   },
   {
    "key": "Summer 2027",
@@ -161,7 +161,7 @@
   },
   {
    "key": "kensington_tours",
-   "n": 19,
+   "n": 20,
    "name": "Kensington Tours"
   },
   {
@@ -198,7 +198,7 @@
  "tracks": [
   {
    "key": "software",
-   "n": 90
+   "n": 91
   },
   {
    "key": "business_ops",
@@ -259,7 +259,7 @@
    "week": "2026-12-14"
   },
   {
-   "n": 9,
+   "n": 10,
    "week": "2026-12-21"
   }
  ],

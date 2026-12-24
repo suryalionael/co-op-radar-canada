@@ -1,14 +1,14 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 70,
+  "descriptions": 71,
   "duration_from_dates": 1,
-  "duration_stated": 44,
+  "duration_stated": 45,
   "employer_boards_tracked": 177,
   "employers_with_postings": 36,
-  "new_today": 0,
-  "open_student_postings": 156,
-  "pay_stated": 58,
+  "new_today": 1,
+  "open_student_postings": 157,
+  "pay_stated": 59,
   "programs_watched": 49
  },
  "data_as_of": {
