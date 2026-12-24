@@ -1,6 +1,6 @@
 # 0012: Workday, employer by employer
 
-- **Status:** Accepted 2026-12-07
+- **Status:** Accepted 2026-12-07; fetching stopped 2026-12-23 (see [Outcome](#outcome-stopped-december-23-2026))
 - **Date:** 2026-12-07
 - **Deciders:** Lionael Surya
 - **Amends:** [0003](0003-workday-out-of-scope.md), which stays in force for every employer not approved here
@@ -110,3 +110,21 @@ We publish less for Workday postings than for Greenhouse, Lever and Ashby. Their
 - Adds five large Canadian employers, among them CIBC (one of the big five banks), without touching any employer whose terms object.
 - TD, RBC, Sun Life and Desjardins stay out of automatic postings. The About page has to say so by name.
 - `robots.txt` and the terms are rechecked whenever the employer list changes, and at least once per hiring season.
+
+## Outcome: stopped (December 23, 2026)
+
+**The sites refused us.** On the 17 days with a saved run from December 7 to 24 (UTC), CIBC, Manulife, OTPP and PSP Investments answered HTTP 429 every day, from the first run on. TMX Group answered once, on December 22, and gave two student postings. We were refused after a few requests per employer, a second or more apart.
+
+**Likely cause, not proven:** Workday limits requests from GitHub's shared runners. All five employers refuse within seconds of each other, while the other job boards answer the same run. We store only the status code, not the response, so the logs can't confirm it.
+
+**Decision:** Rule 5 above says to stop on a 429 and review. After review, we stop fetching all five. We don't move the job to another server or use a proxy, because that would be working around a refusal.
+
+What changes:
+
+- `workday` is in `STOPPED_SOURCES` (`pipeline/models.py`). The daily run skips those boards and doesn't count them as read.
+- The boards stay in the company sheet, so each company page still links to the employer's own job board.
+- Postings already collected from Workday are marked closed, since no later fetch could close them.
+- CIBC, OTPP, PSP Investments and TMX Group stay on program watch. Manulife has no page we can read (its careers site returns 403), so students only get the link.
+- The About page says these five are not read.
+
+**To start again:** get permission or an approved access route from an employer or Workday, record it here, then remove `workday` from `STOPPED_SOURCES`.

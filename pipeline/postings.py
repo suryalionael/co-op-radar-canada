@@ -8,6 +8,7 @@ Processing always starts from scratch, so re-running a day never double-counts
 - A failed fetch changes nothing for that board's postings.
 - After a successful fetch, a posting that was not in it gets one more
   `missed_fetches`; at 2 it is `closed`. A posting that comes back reopens.
+- Postings from a source we stopped fetching are `closed`: no later fetch could close them.
 """
 
 from __future__ import annotations
@@ -22,7 +23,7 @@ import pyarrow.parquet as pq
 
 from pipeline.extract import extract_posting
 from pipeline.extract.term import term_in_past
-from pipeline.models import BoardFetch, Posting, RawPosting, Status
+from pipeline.models import STOPPED_SOURCES, BoardFetch, Posting, RawPosting, Status
 from pipeline.storage import posting_days, read_description, read_postings_day
 
 CLOSE_AFTER_MISSES = 2
@@ -104,7 +105,7 @@ def build_postings(data_root: Path) -> list[Posting]:
                 first_seen=t.first_seen,
                 last_seen=t.last_seen,
                 missed_fetches=t.missed_fetches,
-                status=t.status,
+                status=Status.closed if p.source in STOPPED_SOURCES else t.status,
                 **fields,
             )
         )
