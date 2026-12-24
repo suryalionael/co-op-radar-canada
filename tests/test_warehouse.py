@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import datetime as dt
+import re
 from pathlib import Path
 from typing import Any
 
@@ -127,6 +128,22 @@ def test_schema_splits_into_batches_on_go() -> None:
     assert len(batches) >= 7 and not any(b.upper() == "GO" for b in batches)
     assert all("CREATE OR ALTER VIEW" not in b or b.lstrip("- \n").count("CREATE") == 1 for b in batches)
     assert schema_batches("SELECT 1\nGO\n\ngo  \nSELECT 2") == ["SELECT 1", "SELECT 2"]
+
+
+def test_a_very_long_location_fits_new_and_existing_tables(tmp_path: Path) -> None:
+    location = " / ".join(f"Office {n}, Toronto, Ontario, Canada" for n in range(100))  # some employers list every site
+    processed = tmp_path / "processed"
+    write_postings([posting("a", location_raw=location)], processed / "postings.parquet")
+    tables = warehouse_tables(processed, write_companies_csv(tmp_path / "companies.csv"))
+    assert tables["postings"][0][TABLE_COLUMNS["postings"].index("location_raw")] == location  # nothing is cut off
+
+    cur = FakeCursor()
+    load(tables, FakeConnection(cur))
+    create = next(i for i, s in enumerate(cur.statements) if "CREATE TABLE radar.postings" in s)
+    assert re.search(r"location_raw\s+NVARCHAR\(MAX\)\s+NULL", cur.statements[create])
+    # Tables made before December 2026 have NVARCHAR(1000): widened in place, before any row is touched.
+    widen = next((i for i, s in enumerate(cur.statements) if "ALTER COLUMN location_raw NVARCHAR(MAX) NULL" in s), None)
+    assert widen is not None and create < widen < cur.statements.index("DELETE FROM radar.companies")
 
 
 def test_a_missing_postings_file_refuses_to_load(tmp_path: Path) -> None:
