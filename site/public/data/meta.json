@@ -6,18 +6,18 @@
   "duration_stated": 45,
   "employer_boards_tracked": 177,
   "employers_with_postings": 36,
-  "new_today": 1,
+  "new_today": 0,
   "open_student_postings": 157,
   "pay_stated": 59,
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-24",
-  "programs": "2026-12-24"
+  "postings": "2026-12-25",
+  "programs": "2026-12-25"
  },
  "last_fetch": {
   "boards": 180,
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "failed": [
    {
     "employer": "Coursera",
