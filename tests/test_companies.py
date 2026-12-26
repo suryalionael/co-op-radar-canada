@@ -139,6 +139,19 @@ def test_load_employers_shapes_rows_and_hides(tmp_path: Path) -> None:
     assert [c["id"] for c in load_companies(path)] == ["a", "b", "c"]
 
 
+def test_a_stopped_source_stays_in_the_sheet_but_is_not_fetched(tmp_path: Path) -> None:
+    path = tmp_path / "companies.csv"
+    path.write_text(
+        sheet(
+            row(id="a", name="A", board_type="lever", board_token="a-co"),
+            row(id="cibc", name="CIBC", board_type="workday", board_token="cibc.wd3.campus+search"),
+        ),
+        encoding="utf-8",
+    )
+    assert [c["id"] for c in load_companies(path)] == ["a", "cibc"]
+    assert [e["id"] for e in load_employers(path, include_hidden=True)] == ["a"]
+
+
 # --- sync from the sheet -------------------------------------------------------------------
 
 from pipeline.companies import sync_sheet  # noqa: E402
