@@ -12,12 +12,12 @@
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-25",
-  "programs": "2026-12-25"
+  "postings": "2026-12-26",
+  "programs": "2026-12-26"
  },
  "last_fetch": {
   "boards": 180,
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "failed": [
    {
     "employer": "Coursera",
@@ -25,10 +25,6 @@
    },
    {
     "employer": "CIBC",
-    "error": "HTTP 429"
-   },
-   {
-    "employer": "Ontario Teachers' Pension Plan",
     "error": "HTTP 429"
    },
    {
