@@ -32,6 +32,7 @@ from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
 from pipeline.extract.skills import extract_skills
 from pipeline.hiring_window import badge, hiring_window, researched_window
+from pipeline.models import STOPPED_SOURCES
 from pipeline.rss_feed import postings_rss
 from pipeline.sanitize import sanitize_description
 from pipeline.sources import deloitte, workday
@@ -518,7 +519,9 @@ def build(
             "duration_stated": sum(p["duration_status"] == "stated" for p in postings),
             "duration_from_dates": sum(p["duration_status"] == "inferred_from_dates" for p in postings),
             "employers_with_postings": len({p["employer_id"] for p in postings}),
-            "employer_boards_tracked": sum(1 for c in rows if c["board_type"]),
+            "employer_boards_tracked": sum(
+                1 for c in rows if c["board_type"] and c["board_type"] not in STOPPED_SOURCES
+            ),
             "programs_watched": len(programs["programs"]),
             "companies": len(companies),
             "new_today": sum(p["first_seen"] == days["postings"] for p in postings),

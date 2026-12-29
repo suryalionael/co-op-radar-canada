@@ -34,10 +34,9 @@ export default function AboutPage() {
         <h2 className="text-2xl font-semibold">How it works</h2>
         <ol className="mt-2 list-decimal space-y-2 pl-6">
           <li>
-            Once a day, we read the public job boards (Greenhouse, Lever and Ashby), five employers&rsquo; Workday
-            career sites and Deloitte Canada&rsquo;s job feed, {c.employer_boards_tracked} employers in all, and keep
-            postings in Canada. For Workday employers and Deloitte we read only what their sites publish for search
-            engines, and show the facts with a link to the full posting.
+            Once a day, we read the public job boards (Greenhouse, Lever and Ashby) and Deloitte Canada&rsquo;s job
+            feed, {c.employer_boards_tracked} employers in all, and keep postings in Canada. For Deloitte we read only
+            what its site publishes for search engines, and show the facts with a link to the full posting.
           </li>
           <li>
             Simple, published rules find the term, duration and province in each posting, and keep the exact words
@@ -94,12 +93,11 @@ export default function AboutPage() {
         <h2 className="text-2xl font-semibold">What it does not cover</h2>
         <p className="mt-2">
           This site does not list every co-op in Canada. Most large Canadian banks, insurers, pension funds and
-          governments post jobs on systems with no public posting API, such as Workday. We read five of them (CIBC,
-          Manulife, Ontario Teachers&rsquo;, PSP Investments and TMX Group) after checking their terms, and Deloitte
-          Canada&rsquo;s own job feed. Others,
-          including RBC, TD, Sun Life and Desjardins, have terms that rule it out, so their postings{" "}
-          <strong>do not appear here automatically</strong>. We cover them through Program watch and link to their own
-          career pages instead.
+          governments post jobs on systems with no public posting API, such as Workday, so their postings{" "}
+          <strong>do not appear here automatically</strong>. RBC, TD, Sun Life and Desjardins have terms that rule it
+          out. CIBC, Manulife, Ontario Teachers&rsquo;, PSP Investments and TMX Group don&rsquo;t, but their Workday
+          sites turned our daily check away, so we stopped asking in December 2026. Where we can read an
+          employer&rsquo;s student page, Program watch follows it instead.
         </p>
         <p className="mt-2">
           How big the gap is: in a hand-curated list of Canadian tech internships checked on October 30, 2026, about a

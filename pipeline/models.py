@@ -19,9 +19,14 @@ class Source(StrEnum):
     greenhouse = "greenhouse"
     lever = "lever"
     ashby = "ashby"
-    workday = "workday"  # ADR 0012: approved employers only, read from sitemaps
+    workday = "workday"  # ADR 0012: stopped, see STOPPED_SOURCES
     deloitte = "deloitte"  # ADR 0013: Deloitte Canada's published job feed
     submission = "submission"
+
+
+# Sources we no longer fetch. Their boards stay in the company sheet, for the link to the employer's own
+# job board, but are not read or counted, and postings already collected from them are closed.
+STOPPED_SOURCES = frozenset({Source.workday})  # ADR 0012: every employer refused us with HTTP 429
 
 
 class Province(StrEnum):

@@ -15,7 +15,8 @@ Columns (extra columns are ignored):
     board_type, board_token
                     greenhouse, lever, ashby, workday or deloitte, and the board's token; blank means no feed.
                     A workday token is tenant.wdN.site[+site], for ADR 0012's approved tenants only;
-                    the deloitte token is careers.deloitte.ca (ADR 0013)
+                    the deloitte token is careers.deloitte.ca (ADR 0013). Workday boards are linked
+                    to but not fetched (STOPPED_SOURCES in pipeline/models.py)
     hq_province     optional
     hiring_months   researched months, e.g. "Sep-Oct", "9,10", "Nov-Jan" (wraps the year)
     hiring_note, hiring_source
@@ -33,6 +34,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from pipeline.models import STOPPED_SOURCES
 from pipeline.sources import deloitte, workday
 
 COLUMNS = [
@@ -176,7 +178,7 @@ def load_companies(path: Path) -> list[dict[str, str]]:
 
 
 def load_employers(path: Path, include_hidden: bool = False) -> list[dict[str, Any]]:
-    """Companies that have a job board, shaped like the old employers.yaml entries."""
+    """Companies whose job board we read, shaped like the old employers.yaml entries."""
     return [
         {
             "id": r["id"],
@@ -187,7 +189,7 @@ def load_employers(path: Path, include_hidden: bool = False) -> list[dict[str, A
             "hq_province": r["hq_province"] or None,
         }
         for r in load_companies(path)
-        if r["board_type"] and (include_hidden or r["show"] == "yes")
+        if r["board_type"] and r["board_type"] not in STOPPED_SOURCES and (include_hidden or r["show"] == "yes")
     ]
 
 

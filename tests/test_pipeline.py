@@ -314,6 +314,18 @@ def test_processed_postings_have_provenance_and_extraction(tmp_path: Path) -> No
         assert json.loads(row["evidence"])
 
 
+def test_postings_from_a_stopped_source_are_closed(tmp_path: Path) -> None:
+    """Nothing re-reads them, so no later fetch could ever close them (ADR 0012)."""
+    token = "tmx.wd3.TMX_Careers"
+    stopped = raw("R-1").model_copy(update={"source": Source.workday, "board_token": token, "employer_id": "tmx"})
+    boards = [board(), board().model_copy(update={"source": Source.workday, "board_token": token})]
+    write_postings_day(tmp_path, DAY[0], boards, [raw("1"), stopped])
+    assert {p.source: p.status for p in build_postings(tmp_path)} == {
+        Source.greenhouse: Status.open,
+        Source.workday: Status.closed,
+    }
+
+
 def test_term_in_past_is_flagged_not_corrected(tmp_path: Path) -> None:
     job = {
         **GREENHOUSE_PAYLOAD["jobs"][0],
