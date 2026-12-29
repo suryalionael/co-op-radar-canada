@@ -220,7 +220,7 @@
   "hiring_note": "",
   "hiring_source": "",
   "name": "Lyft",
-  "open_count": 10,
+  "open_count": 9,
   "posting_ids": [
    "37773045e35aa743",
    "4555ac8e946a1713",
@@ -228,7 +228,6 @@
    "6a9ab99b66109f15",
    "72a0c71680e9e969",
    "7369006c3d80c2c1",
-   "78930bbe3223db3c",
    "9a3c60880c35810b",
    "9f81a5d75e504e25",
    "ba80139f0da63d34"
@@ -604,29 +603,6 @@
   "sector": "hardware",
   "slug": "human_computer_lab",
   "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
-  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "TMX Group",
-  "open_count": 2,
-  "posting_ids": [
-   "24d995df394ddaaa",
-   "54a7137e23c98c09"
-  ],
-  "program_ids": [
-   "tmx_campus"
-  ],
-  "sector": null,
-  "slug": "tmx_group",
-  "tracked_since": "2026-12-22",
   "typical_open": null,
   "website": "",
   "window": null
@@ -4122,6 +4098,26 @@
   "sector": "edtech",
   "slug": "thinkific",
   "tracked_since": "2026-10-29",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
+  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
+  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "TMX Group",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [
+   "tmx_campus"
+  ],
+  "sector": null,
+  "slug": "tmx_group",
+  "tracked_since": "2026-12-22",
   "typical_open": null,
   "website": "",
   "window": null
