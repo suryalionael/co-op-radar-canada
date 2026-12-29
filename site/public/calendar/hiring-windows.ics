@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Co-op Radar: company hiring seasons
 X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 UID:window-brave@co-op-radar-canada
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
@@ -18,7 +18,19 @@ TRANSP:TRANSPARENT
 RRULE:FREQ=YEARLY
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
+UID:window-deloitte_canada@co-op-radar-canada
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deloitte Canada usually hires students (Dec)
+URL:https://co-op-radar-canada.vercel.app/companies/deloitte_canada/
+DESCRIPTION:Built from 5 postings\, 2026.\nOpen roles and the hiring calend
+ ar: https://co-op-radar-canada.vercel.app/companies/deloitte_canada/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
 UID:window-kabam@co-op-radar-canada
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
@@ -30,7 +42,7 @@ TRANSP:TRANSPARENT
 RRULE:FREQ=YEARLY
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 UID:window-kensington_tours@co-op-radar-canada
 DTSTART;VALUE=DATE:20271101
 DTEND;VALUE=DATE:20271102
@@ -42,19 +54,43 @@ TRANSP:TRANSPARENT
 RRULE:FREQ=YEARLY
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 UID:window-kepler_communications@co-op-radar-canada
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Kepler Communications usually hires students (Dec)
 URL:https://co-op-radar-canada.vercel.app/companies/kepler_communications/
-DESCRIPTION:Built from 5 postings\, 2026.\nOpen roles and the hiring calend
+DESCRIPTION:Built from 9 postings\, 2026.\nOpen roles and the hiring calend
  ar: https://co-op-radar-canada.vercel.app/companies/kepler_communications/
 TRANSP:TRANSPARENT
 RRULE:FREQ=YEARLY
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
+UID:window-rbc@co-op-radar-canada
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:RBC usually hires students (Dec)
+URL:https://co-op-radar-canada.vercel.app/companies/rbc/
+DESCRIPTION:Researched by the Co-op Radar team.\nOpen roles and the hiring 
+ calendar: https://co-op-radar-canada.vercel.app/companies/rbc/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
+UID:window-scotiabank@co-op-radar-canada
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Scotiabank usually hires students (Dec)
+URL:https://co-op-radar-canada.vercel.app/companies/scotiabank/
+DESCRIPTION:Researched by the Co-op Radar team.\nOpen roles and the hiring 
+ calendar: https://co-op-radar-canada.vercel.app/companies/scotiabank/
+TRANSP:TRANSPARENT
+RRULE:FREQ=YEARLY
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261228T000000Z
 UID:window-stripe@co-op-radar-canada
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271002

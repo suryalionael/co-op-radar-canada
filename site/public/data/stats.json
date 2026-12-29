@@ -8,26 +8,30 @@
  "existing_vacancy": [
   {
    "key": true,
-   "n": 30
+   "n": 33
+  },
+  {
+   "key": false,
+   "n": 1
   }
  ],
- "length_stated": 96,
+ "length_stated": 127,
  "lengths": [
   {
    "key": 4.0,
-   "n": 65
-  },
-  {
-   "key": 8.0,
-   "n": 22
+   "n": 80
   },
   {
    "key": 12.0,
-   "n": 14
+   "n": 27
+  },
+  {
+   "key": 8.0,
+   "n": 26
   },
   {
    "key": 16.0,
-   "n": 4
+   "n": 8
   },
   {
    "key": 3.0,
@@ -46,12 +50,12 @@
    "n": 1
   }
  ],
- "open": 82,
+ "open": 157,
  "pay_by_track": [
   {
    "key": "software",
-   "median": 36.0,
-   "n": 27
+   "median": 35.0,
+   "n": 32
   },
   {
    "key": "business_ops",
@@ -65,8 +69,8 @@
   },
   {
    "key": "ml_ai",
-   "median": 46.25,
-   "n": 10
+   "median": 41.5,
+   "n": 12
   },
   {
    "key": "other",
@@ -75,29 +79,45 @@
   }
  ],
  "pay_hourly_median": 34.38,
- "pay_hourly_n": 78,
- "pay_stated": 90,
- "postings": 215,
+ "pay_hourly_n": 85,
+ "pay_stated": 123,
+ "postings": 307,
  "provinces": [
   {
    "key": "ON",
-   "n": 140
+   "n": 210
   },
   {
    "key": "BC",
-   "n": 37
+   "n": 53
   },
   {
    "key": "QC",
-   "n": 26
+   "n": 42
+  },
+  {
+   "key": "AB",
+   "n": 15
   },
   {
    "key": "REMOTE_CA",
    "n": 14
   },
   {
-   "key": "AB",
+   "key": "NS",
+   "n": 4
+  },
+  {
+   "key": "MB",
    "n": 2
+  },
+  {
+   "key": "NB",
+   "n": 1
+  },
+  {
+   "key": "NL",
+   "n": 1
   },
   {
    "key": "SK",
@@ -108,19 +128,15 @@
  "terms": [
   {
    "key": "Winter 2027",
-   "n": 99
+   "n": 102
   },
   {
    "key": "Summer 2027",
-   "n": 34
-  },
-  {
-   "key": "Fall 2026",
-   "n": 2
+   "n": 97
   },
   {
    "key": "Fall 2027",
-   "n": 1
+   "n": 13
   },
   {
    "key": "Summer 2024",
@@ -128,6 +144,16 @@
   }
  ],
  "top_companies": [
+  {
+   "key": "scotiabank",
+   "n": 40,
+   "name": "Scotiabank"
+  },
+  {
+   "key": "deloitte_canada",
+   "n": 27,
+   "name": "Deloitte Canada"
+  },
   {
    "key": "equitable_bank",
    "n": 21,
@@ -149,60 +175,50 @@
    "name": "Geotab"
   },
   {
+   "key": "rbc",
+   "n": 13,
+   "name": "RBC"
+  },
+  {
    "key": "astera_labs",
    "n": 12,
    "name": "Astera Labs"
   },
   {
-   "key": "1password",
-   "n": 11,
-   "name": "1Password"
-  },
-  {
-   "key": "kabam",
-   "n": 9,
-   "name": "Kabam"
-  },
-  {
    "key": "kepler_communications",
-   "n": 8,
+   "n": 12,
    "name": "Kepler Communications"
   },
   {
-   "key": "moment_energy",
-   "n": 8,
-   "name": "Moment Energy"
-  },
-  {
-   "key": "tenstorrent_university",
-   "n": 8,
-   "name": "Tenstorrent"
+   "key": "1password",
+   "n": 11,
+   "name": "1Password"
   }
  ],
  "tracks": [
   {
    "key": "software",
-   "n": 80
+   "n": 91
   },
   {
    "key": "business_ops",
-   "n": 50
+   "n": 87
   },
   {
    "key": "ml_ai",
-   "n": 40
-  },
-  {
-   "key": "data_analytics",
-   "n": 24
+   "n": 44
   },
   {
    "key": "other",
-   "n": 16
+   "n": 43
+  },
+  {
+   "key": "data_analytics",
+   "n": 36
   },
   {
    "key": "data_science",
-   "n": 4
+   "n": 5
   },
   {
    "key": "data_eng",
@@ -231,7 +247,7 @@
    "week": "2026-11-23"
   },
   {
-   "n": 3,
+   "n": 2,
    "week": "2026-11-30"
   },
   {
@@ -241,6 +257,10 @@
   {
    "n": 2,
    "week": "2026-12-14"
+  },
+  {
+   "n": 10,
+   "week": "2026-12-21"
   }
  ],
  "work_auth": [
@@ -250,7 +270,7 @@
   },
   {
    "key": "clearance",
-   "n": 2
+   "n": 5
   },
   {
    "key": "no_sponsorship",

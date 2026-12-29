@@ -1,24 +1,28 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 82,
-  "duration_from_dates": 2,
-  "duration_stated": 15,
-  "employer_boards_tracked": 176,
-  "employers_with_postings": 33,
-  "new_today": 2,
-  "open_student_postings": 82,
-  "pay_stated": 36,
+  "descriptions": 71,
+  "duration_from_dates": 1,
+  "duration_stated": 45,
+  "employer_boards_tracked": 177,
+  "employers_with_postings": 36,
+  "new_today": 0,
+  "open_student_postings": 157,
+  "pay_stated": 59,
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-15",
-  "programs": "2026-12-15"
+  "postings": "2026-12-28",
+  "programs": "2026-12-28"
  },
  "last_fetch": {
-  "boards": 176,
-  "day": "2026-12-15",
+  "boards": 180,
+  "day": "2026-12-28",
   "failed": [
+   {
+    "employer": "Coursera",
+    "error": "HTTP 404"
+   },
    {
     "employer": "CIBC",
     "error": "HTTP 429"

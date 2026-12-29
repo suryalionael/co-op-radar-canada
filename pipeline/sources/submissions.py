@@ -1,126 +1,86 @@
-"""Postings a person checked by hand, from config/submissions.csv.
+"""Postings added by hand after review: links a person checked and entered in config/submissions.csv.
 
-These are employers Co-op Radar cannot read on its own (RBC's career site blocks automated requests;
-Deloitte's feed waits on ADR 0013). Each row was copied from the employer's own posting by a person, who
-records the day they checked it. No page is fetched here: the file is the source.
+This is for employers whose boards the pipeline may not read (RBC's terms forbid automated
+access, ADR 0012) or does not read yet. Nothing is fetched: every field comes from the row,
+so a row says only what the person entering it saw.
 
-A row is listed on a day when all of these hold:
-
-- the day is on or after `checked_on` (nothing is listed before someone saw it),
-- `closed_on` is empty or later than the day,
-- `deadline` is empty or not yet passed,
-- the row was checked in the last STALE_AFTER_DAYS days, so a row nobody re-checks drops off
-  instead of staying open forever.
-
-A row that stops being listed closes through the normal two-miss rule in pipeline/postings.py.
+Every daily fetch lists each row whose `until` date has not passed (blank means no end date),
+so a submission stays open until its closing date or until its row is removed. Rows of one
+employer form one board, so an expired row is missed like any posting that leaves a board.
 """
 
 from __future__ import annotations
 
 import csv
 import datetime as dt
-import html
-import re
 from pathlib import Path
 from typing import Any
 
 from pipeline.models import BoardFetch, RawPosting, Source
-from pipeline.sources.common import JobFields, iso_date, text_or_none
+from pipeline.sources.common import JobFields, text_or_none
 
-STALE_AFTER_DAYS = 21
-COLUMNS = (
-    "employer_id",
-    "title",
-    "url",
-    "location",
-    "posted_on",
-    "deadline",
-    "term",
-    "pay",
-    "employment_type",
-    "checked_on",
-    "closed_on",
-)
-
-
-def _date(value: str) -> dt.date | None:
-    return iso_date(value.strip()) if value and value.strip() else None
-
-
-def job_id(url: str) -> str:
-    """The employer's own job id from the URL's last path part: R-0000194713, or 136151 from 136151-en_US."""
-    last = url.rstrip("/").rsplit("/", 1)[-1]
-    return re.sub(r"-[a-z]{2}_[A-Z]{2}$", "", last)
+COLUMNS = ("employer_id", "url", "title", "location", "posted", "until", "added", "note")
 
 
 def read_rows(path: Path) -> list[dict[str, str]]:
+    """The file's rows with every column present and stripped. Raises ValueError on a bad header."""
     if not path.exists():
         return []
-    with path.open(encoding="utf-8", newline="") as f:
-        rows = [{k: (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
-    for i, r in enumerate(rows, start=2):
-        missing = [c for c in ("employer_id", "title", "url", "location", "checked_on") if not r.get(c)]
-        if missing:
-            raise ValueError(f"{path.name} line {i}: empty {', '.join(missing)}")
-        if not r["url"].startswith("https://"):
-            raise ValueError(f"{path.name} line {i}: url must start with https://")
-        if _date(r["checked_on"]) is None:
-            raise ValueError(f"{path.name} line {i}: checked_on is not a YYYY-MM-DD date")
-    return rows
+    with path.open(newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        if tuple(reader.fieldnames or ()) != COLUMNS:
+            raise ValueError(f"{path.name}: columns must be {', '.join(COLUMNS)}")
+        return [{k: (row.get(k) or "").strip() for k in COLUMNS} for row in reader]
 
 
-def listed(row: dict[str, str], day: dt.date) -> bool:
-    checked = _date(row["checked_on"])
-    closed = _date(row.get("closed_on", ""))
-    deadline = _date(row.get("deadline", ""))
-    if checked is None or day < checked or (day - checked).days > STALE_AFTER_DAYS:
-        return False
-    if closed is not None and closed <= day:
-        return False
-    return deadline is None or deadline >= day
+def check(rows: list[dict[str, str]]) -> list[str]:
+    """Problems that make a row unusable: missing fields, bad dates, a URL seen twice."""
+    problems, urls = [], set()
+    for n, row in enumerate(rows, start=2):  # line 1 is the header
+        for key in ("employer_id", "url", "title", "location", "added"):
+            if not row[key]:
+                problems.append(f"line {n}: {key} is empty")
+        if row["url"] and not row["url"].startswith("https://"):
+            problems.append(f"line {n}: url must start with https://")
+        if row["url"] in urls:
+            problems.append(f"line {n}: {row['url']} is listed twice")
+        urls.add(row["url"])
+        for key in ("posted", "until", "added"):
+            if row[key]:
+                try:
+                    dt.date.fromisoformat(row[key])
+                except ValueError:
+                    problems.append(f"line {n}: {key} is not a YYYY-MM-DD date")
+    return problems
 
 
-def description(row: dict[str, str]) -> str:
-    """The checked facts as short text, so the usual extractors read term, length and pay from them.
-
-    Only for extraction: the site never shows it as the posting's description (build_site_data skips submissions).
-    """
-    lines = [
-        ("Term", row.get("term", "")),
-        ("Pay", row.get("pay", "")),
-        ("Apply by", row.get("deadline", "")),
-    ]
-    return "".join(f"<p>{label}: {html.escape(value)}</p>" for label, value in lines if value)
-
-
-def to_raw(row: dict[str, str]) -> RawPosting:
+def posting(row: dict[str, str]) -> RawPosting:
     return RawPosting(
         source=Source.submission,
         board_token=row["employer_id"],
         employer_id=row["employer_id"],
-        source_job_id=job_id(row["url"]),
+        source_job_id=row["url"],
         title=row["title"],
         url=row["url"],
         location_raw=row["location"],
-        description_html=description(row),
-        raw={k: row.get(k, "") for k in ("posted_on", "deadline", "employment_type", "checked_on")},
+        raw={"posted": row["posted"], "added": row["added"], "note": row["note"]},
     )
 
 
-def load(path: Path, day: dt.date, now: dt.datetime | None = None) -> tuple[list[BoardFetch], list[RawPosting]]:
-    """One board per employer in the file, and the rows listed on `day`.
-
-    job_count is every row the employer has in the file, listed or not, so an employer whose rows have all
-    closed still reads as a successful fetch with zero listed (the ledger then closes them), never as a failure.
-    """
+def load(path: Path, today: dt.date, now: dt.datetime | None = None) -> tuple[list[BoardFetch], list[RawPosting]]:
+    """One board per employer, with the rows still listed on `today`. Raises ValueError on a bad file."""
     rows = read_rows(path)
-    fetched_at = now or dt.datetime.combine(day, dt.time(12), tzinfo=dt.UTC)
+    problems = check(rows)
+    if problems:
+        raise ValueError("; ".join(problems))
+    fetched_at = now or dt.datetime.now(dt.UTC)
     by_employer: dict[str, list[dict[str, str]]] = {}
-    for r in rows:
-        by_employer.setdefault(r["employer_id"], []).append(r)
+    for row in rows:
+        by_employer.setdefault(row["employer_id"], []).append(row)
     boards, postings = [], []
-    for employer_id, employer_rows in sorted(by_employer.items()):
-        kept = [to_raw(r) for r in employer_rows if listed(r, day)]
+    for employer_id, group in sorted(by_employer.items()):
+        listed = [posting(r) for r in group if not r["until"] or dt.date.fromisoformat(r["until"]) >= today]
+        # job_count counts every row, so a board whose rows have all expired still closes them.
         boards.append(
             BoardFetch(
                 source=Source.submission,
@@ -128,16 +88,17 @@ def load(path: Path, day: dt.date, now: dt.datetime | None = None) -> tuple[list
                 employer_id=employer_id,
                 fetched_at=fetched_at,
                 ok=True,
-                job_count=len(employer_rows),
-                kept_count=len(kept),
+                job_count=len(group),
+                kept_count=len(listed),
             )
         )
-        postings.extend(kept)
+        postings.extend(listed)
     return boards, postings
 
 
-def job_fields(raw: dict[str, Any]) -> JobFields:
-    return JobFields(
-        employment_type_raw=text_or_none(raw.get("employment_type")),
-        posted_on=iso_date(raw.get("posted_on")),
-    )
+REVIEWED_TYPE = "Student (reviewed submission)"  # a row goes in only after a person checked it is a student posting
+
+
+def job_fields(j: dict[str, Any]) -> JobFields:
+    posted = text_or_none(j.get("posted"))
+    return JobFields(employment_type_raw=REVIEWED_TYPE, posted_on=dt.date.fromisoformat(posted) if posted else None)

@@ -1,6 +1,6 @@
 # 0013: Deloitte Canada from its published job feed
 
-- **Status:** Proposed 2026-12-11. Lio needs to approve or reject it.
+- **Status:** Accepted 2026-12-15 (proposed by Ei Htoo Khaing 2026-12-11)
 - **Date:** 2026-12-11
 - **Deciders:** Lionael Surya
 - **Related:** [0004](0004-forbidden-sites-link-outs-only.md), [0010](0010-company-sheet-and-published-descriptions.md), [0012](0012-workday-employer-by-employer.md)
@@ -81,3 +81,18 @@ Same rules as Workday (ADR 0012), because the terms allow copying only without c
 - Deloitte's 2027 intern and co-op roles would show as postings, with term, province and dates, not only as a program-watch note.
 - It adds one request a day plus a few job pages when new student roles appear.
 - It sets a pattern of feed readers for single employers, so each new one still needs its own ADR and its own terms check.
+
+## As built (2026-12-15)
+
+`pipeline/sources/deloitte.py`, board type `deloitte`, token `careers.deloitte.ca` (fixed). Differences from the proposal:
+
+- **No job pages are fetched.** Each item's description opens with a header that already gives the job type, the
+  reference code and every location (English: "Job Type", "Reference code", "All Available Locations"; French: "Type de
+  poste", "Numéro de demande", "Emplacements additionnels"). The feed is the only request: one a day.
+- **One posting per reference code.** Multi-location roles are already one item, with all locations in the header. The
+  English and French copies of a role share the reference code, so they become one posting with the English title and
+  link. A role posted only in French is kept in French.
+- **Deloitte's job type decides what counts.** "Co-op/Intern" and "Stagiaire en alternance/stagiaire" are kept; "New
+  Graduate", secondments and the "Student talent community" item are not. On 2026-12-15 the feed had 647 items and 22
+  co-op or intern roles.
+- No posting date is read, so the site dates each posting by the day it was first seen, as for every other source.

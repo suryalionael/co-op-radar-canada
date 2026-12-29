@@ -30,11 +30,14 @@ import duckdb
 
 from pipeline.calendar_feed import programs_ics, windows_ics
 from pipeline.companies import load_companies, parse_hiring_months
+from pipeline.extract.skills import extract_skills
 from pipeline.hiring_window import badge, hiring_window, researched_window
+from pipeline.models import STOPPED_SOURCES
 from pipeline.rss_feed import postings_rss
 from pipeline.sanitize import sanitize_description
-from pipeline.sources import workday
+from pipeline.sources import deloitte, workday
 from pipeline.storage import read_description
+from pipeline.text import html_to_text
 
 ROOT = Path(__file__).resolve().parent.parent
 PROCESSED = ROOT / "data" / "processed"
@@ -187,7 +190,7 @@ def open_posting_hashes(con: duckdb.DuckDBPyConnection, processed: Path) -> list
         SELECT id, description_hash
         FROM read_parquet('{path.as_posix()}')
         WHERE in_canada AND is_student_role AND status = 'open'
-          AND source NOT IN ('workday', 'submission')  -- ADR 0012: facts only; submissions have no posting text
+          AND source NOT IN ('workday', 'deloitte', 'submission')  -- ADR 0012/0013; submissions carry no text
         ORDER BY id
         """,
     )
@@ -214,6 +217,17 @@ def write_descriptions(rows: list[dict[str, Any]], data_root: Path, out_dir: Pat
         if stale.name not in keep:
             stale.unlink()
     return len(keep)
+
+
+def add_skills(postings: list[dict[str, Any]], descriptions_dir: Path) -> None:
+    """Set each posting's `skills`: the ones its published description names, or None when we show no text."""
+    for p in postings:
+        path = descriptions_dir / f"{p['id']}.html"
+        p["skills"] = (
+            extract_skills(p["title"], html_to_text(path.read_text(encoding="utf-8")), p["employer"])
+            if path.exists()
+            else None
+        )
 
 
 def build_programs(con: duckdb.DuckDBPyConnection, processed: Path) -> dict[str, list[Any]]:
@@ -442,6 +456,8 @@ def build_companies(
                 "sector": c["sector"] or None,
                 "board_url": workday.board_url(c["board_token"])
                 if c["board_type"] == "workday"
+                else deloitte.board_url(c["board_token"])
+                if c["board_type"] == "deloitte"
                 else BOARD_URLS[c["board_type"]].format(c["board_token"])
                 if c["board_type"] in BOARD_URLS
                 else None,
@@ -503,7 +519,9 @@ def build(
             "duration_stated": sum(p["duration_status"] == "stated" for p in postings),
             "duration_from_dates": sum(p["duration_status"] == "inferred_from_dates" for p in postings),
             "employers_with_postings": len({p["employer_id"] for p in postings}),
-            "employer_boards_tracked": sum(1 for c in rows if c["board_type"]),
+            "employer_boards_tracked": sum(
+                1 for c in rows if c["board_type"] and c["board_type"] not in STOPPED_SOURCES
+            ),
             "programs_watched": len(programs["programs"]),
             "companies": len(companies),
             "new_today": sum(p["first_seen"] == days["postings"] for p in postings),
@@ -517,6 +535,7 @@ def build(
             data_root,
             descriptions_dir,
         )
+    add_skills(postings, descriptions_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     stats = build_stats(con, processed, {c["id"]: c["name"] for c in rows})
     for name, data in (

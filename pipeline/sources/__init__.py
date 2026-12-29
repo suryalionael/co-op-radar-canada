@@ -8,7 +8,7 @@ from typing import Any
 
 from pipeline.geo import passes_loose_filter
 from pipeline.models import BoardFetch, RawPosting, Source
-from pipeline.sources import ashby, greenhouse, lever, submissions, workday
+from pipeline.sources import ashby, deloitte, greenhouse, lever, submissions, workday
 from pipeline.sources.common import JobFields
 from pipeline.sources.http import FetchError, PoliteClient
 from pipeline.text import content_hash, html_to_text
@@ -26,12 +26,13 @@ JOB_FIELDS: dict[Source, Callable[[dict[str, Any]], JobFields]] = {
     Source.lever: lever.job_fields,
     Source.ashby: ashby.job_fields,
     Source.workday: workday.job_fields,
+    Source.deloitte: deloitte.job_fields,
     Source.submission: submissions.job_fields,
 }
 
 
 def job_fields(raw: RawPosting) -> JobFields:
-    """Structured job-type fields from the API record kept in `raw.raw`."""
+    """Structured job-type fields from the record kept in `raw.raw` (a submission has only its posted date)."""
     reader = JOB_FIELDS.get(raw.source)
     return reader(raw.raw) if reader else JobFields()
 
@@ -55,6 +56,8 @@ def fetch_board(
     try:
         if source is Source.workday:
             job_count, postings = workday.fetch(client, employer_id, token)
+        elif source is Source.deloitte:
+            job_count, postings = deloitte.fetch(client, employer_id, token)
         else:
             board_url, parse = PLATFORMS[source]
             postings = parse(client.get_json(board_url(token)), employer_id, token)

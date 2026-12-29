@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { EvidenceQuote } from "@/components/EvidenceQuote";
 import { ArrowLeft, ArrowUpRight } from "@/components/Icons";
+import { JobFit } from "@/components/JobFit";
 import { SaveButton } from "@/components/SaveButton";
 import { getCompany, getDescription, getPosting, getPostings } from "@/lib/data";
 import { durationNote, formatDay, formatPay, formatPlate, REMOTE_LABELS, SOURCES, WORK_AUTH_LABELS } from "@/lib/format";
@@ -200,6 +201,8 @@ export default async function JobPage({ params }: { params: Promise<{ id: string
           )}
         </dl>
       </section>
+
+      <JobFit skills={p.skills ?? null} />
 
       <section aria-labelledby="about-role" className="mt-10">
         <h2 id="about-role" className="sr-only">

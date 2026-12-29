@@ -1,15 +1,227 @@
 [
  {
   "badge": "open",
+  "basis": "Researched",
+  "board_url": null,
+  "careers_url": "https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html",
+  "hiring_note": "Summer 2027 student postings opened in December 2026.",
+  "hiring_source": "Site owner, from the December 2026 postings",
+  "name": "Scotiabank",
+  "open_count": 40,
+  "posting_ids": [
+   "0328a311f9df77e4",
+   "067e4ccb2b6a4859",
+   "07714fe8387f5f50",
+   "0ed7e4406f937071",
+   "105026fbfb03d820",
+   "11f439dd791b4c0c",
+   "16358a77741ee2ba",
+   "384cb76141a401a0",
+   "3ba3876691048d4d",
+   "4594f5cad1293233",
+   "491a6a37b59b65b5",
+   "493df1c63f52846f",
+   "4fbe55bdccb2d0dd",
+   "5a02e72914cc2dba",
+   "6400f2b7a1c40ead",
+   "70e026abc25a728b",
+   "71d24d9074904d00",
+   "7ae66f158833e5be",
+   "8459e4183d321f6e",
+   "8dc407cfbd5dfe94",
+   "8f967db5147e62f0",
+   "937a041b72f6c637",
+   "9b340648d5e40c2a",
+   "a70461cfb0b01088",
+   "ac0ccdca196940df",
+   "b275ef4a076b0efd",
+   "b35dc95eec546d0d",
+   "b56821e5c0697ef4",
+   "bcb8684a13c7b686",
+   "bea70604a5f4303f",
+   "c65d456751d8cbfd",
+   "ce5efb4c53f723cf",
+   "d27c8c7f1ee4cf89",
+   "d5c23c52c47c4a34",
+   "d7b62833b02f0c41",
+   "dfa524aed0da84fb",
+   "ea7ba150574101ff",
+   "f3b35d4842d5eb8d",
+   "fa63ac65ad5d1abe",
+   "fa8a0ec12489c9a3"
+  ],
+  "program_ids": [
+   "scotiabank_students"
+  ],
+  "sector": null,
+  "slug": "scotiabank",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n_dates": 0,
+   "source": "researched",
+   "start": 12,
+   "years": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://careers.deloitte.ca/",
+  "careers_url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Deloitte Canada",
+  "open_count": 27,
+  "posting_ids": [
+   "1df9cc81f4ecfef2",
+   "98d4553705b86868",
+   "35e587a07ef46d98",
+   "99349acf02a4fdb2",
+   "d49e78c02106969f",
+   "0ed968869a8bc8ac",
+   "17147918937fea44",
+   "1d9b619e361b336d",
+   "28915c18468a2a83",
+   "2a6aa205fc274cd8",
+   "438a7019292f6b74",
+   "49a5a58c395c332c",
+   "6843aaaadd3aab8c",
+   "83538c7d58d6711a",
+   "88d3dc56746c9416",
+   "93a6453147cc4089",
+   "94dbc67225e76aa4",
+   "9635acfd57f1b846",
+   "9c1e6d5b698811e3",
+   "abe4aa65b6762f40",
+   "b883ac635ba3b538",
+   "bb7c6bd69331e85e",
+   "c396db2d6ea87fec",
+   "e55bf1589a8dc54e",
+   "eac5bba00873b570",
+   "f294126196ced7f0",
+   "f6ca23a98056252f"
+  ],
+  "program_ids": [
+   "deloitte_ca_students"
+  ],
+  "sector": null,
+  "slug": "deloitte_canada",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "Researched",
+  "board_url": null,
+  "careers_url": "https://jobs.rbc.com/ca/en/students-graduates",
+  "hiring_note": "Summer 2027 student postings opened in December 2026.",
+  "hiring_source": "Site owner, from the December 2026 postings",
+  "name": "RBC",
+  "open_count": 13,
+  "posting_ids": [
+   "16c40b1574d2e1bd",
+   "1cea1bfff2b6d4cd",
+   "31d9dba3fccdc9c7",
+   "370eab61fb3fb251",
+   "660099c12dbc1bb6",
+   "7c52f63c053447e2",
+   "80d88cdc9433a520",
+   "8bd33e9e39df9d52",
+   "94ab8a8cc7fc781b",
+   "ab6d95ded257cf4c",
+   "b7b8657d490463e1",
+   "dba8a395dce57be0",
+   "ed7d6e2221f9e0da"
+  ],
+  "program_ids": [
+   "rbc_borealis_coops",
+   "rbc_students"
+  ],
+  "sector": null,
+  "slug": "rbc",
+  "tracked_since": "2026-12-15",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1
+   ],
+   "n_dates": 0,
+   "source": "researched",
+   "start": 12,
+   "years": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://job-boards.greenhouse.io/lyft",
   "careers_url": "",
   "hiring_note": "",
   "hiring_source": "",
   "name": "Lyft",
-  "open_count": 12,
+  "open_count": 10,
   "posting_ids": [
-   "0c33e9d8bc096695",
    "37773045e35aa743",
    "4555ac8e946a1713",
    "518ad23e9671dad9",
@@ -19,7 +231,6 @@
    "78930bbe3223db3c",
    "9a3c60880c35810b",
    "9f81a5d75e504e25",
-   "ae3fc07c3ad011b1",
    "ba80139f0da63d34"
   ],
   "program_ids": [],
@@ -59,19 +270,91 @@
  },
  {
   "badge": "open",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Tenstorrent",
+  "open_count": 6,
+  "posting_ids": [
+   "053caea8f3fc1f13",
+   "22897e327e16feaf",
+   "45949c51e86b1b4d",
+   "a91f67903167b2ab",
+   "bca5aedeac980293",
+   "cc27e70d3f364e9e"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "tenstorrent_university",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "from 9 postings, 2026",
+  "board_url": "https://jobs.lever.co/kepler",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Kepler Communications",
+  "open_count": 4,
+  "posting_ids": [
+   "9eb7a870d9ebb160",
+   "af0952d17f2f8c7e",
+   "ccd20f7e7a97fb29",
+   "f3938df84dc589a6"
+  ],
+  "program_ids": [],
+  "sector": "aerospace",
+  "slug": "kepler_communications",
+  "tracked_since": "2026-10-29",
+  "typical_open": {
+   "closed": 5,
+   "days": 3
+  },
+  "website": "",
+  "window": {
+   "end": 12,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    8
+   ],
+   "n_dates": 9,
+   "source": "postings",
+   "start": 12,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
   "basis": "from 3 postings, 2026",
   "board_url": "https://job-boards.greenhouse.io/stripe",
   "careers_url": "",
   "hiring_note": "",
   "hiring_source": "",
   "name": "Stripe",
-  "open_count": 6,
+  "open_count": 4,
   "posting_ids": [
    "ad8c9ef8544d2187",
    "36ae68470273a9e5",
    "552a49e8ca55e48b",
-   "14765a714e7f8c52",
-   "b9c52250b631b583",
    "e7189473b4506a27"
   ],
   "program_ids": [],
@@ -107,98 +390,28 @@
  },
  {
   "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://job-boards.greenhouse.io/tenstorrentuniversity",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Tenstorrent",
-  "open_count": 6,
-  "posting_ids": [
-   "053caea8f3fc1f13",
-   "22897e327e16feaf",
-   "45949c51e86b1b4d",
-   "a91f67903167b2ab",
-   "bca5aedeac980293",
-   "cc27e70d3f364e9e"
-  ],
-  "program_ids": [],
-  "sector": "hardware",
-  "slug": "tenstorrent_university",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/cresta",
-  "careers_url": "",
+  "board_url": null,
+  "careers_url": "https://www.tangerine.ca/en/careers",
   "hiring_note": "",
   "hiring_source": "",
-  "name": "Cresta",
-  "open_count": 5,
-  "posting_ids": [
-   "1ce824468c334008",
-   "50abc28bc7d803d4",
-   "a867a65904068ed4",
-   "b80f83425ff7bae6",
-   "fb92bf0fa7ab65d8"
-  ],
-  "program_ids": [],
-  "sector": "ml_ai",
-  "slug": "cresta",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kensington Tours",
+  "name": "Tangerine",
   "open_count": 4,
   "posting_ids": [
-   "c17269d13e9123d3",
-   "984596a920fa3d99",
-   "51fd719153657a95",
-   "6a2aaa09ca3f180b"
+   "0051d3990c2baa8e",
+   "0609af1222b22b83",
+   "673f2f4905f8065b",
+   "eb43eac8c4d62d7c"
   ],
-  "program_ids": [],
-  "sector": "travel",
-  "slug": "kensington_tours",
-  "tracked_since": "2026-10-31",
+  "program_ids": [
+   "tangerine_careers"
+  ],
+  "sector": null,
+  "slug": "tangerine",
+  "tracked_since": "2026-12-15",
   "typical_open": null,
   "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    1
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
+  "window": null
  },
  {
   "badge": "open",
@@ -224,25 +437,48 @@
  },
  {
   "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/momentenergy",
+  "basis": "from 5 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/kensingtontours",
   "careers_url": "",
   "hiring_note": "",
   "hiring_source": "",
-  "name": "Moment Energy",
+  "name": "Kensington Tours",
   "open_count": 3,
   "posting_ids": [
-   "c16d14b8128cf751",
-   "47f2c902bff5202e",
-   "af681646938ed56b"
+   "9f6e58a75a585da9",
+   "c17269d13e9123d3",
+   "51fd719153657a95"
   ],
   "program_ids": [],
-  "sector": "energy",
-  "slug": "moment_energy",
+  "sector": "travel",
+  "slug": "kensington_tours",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
-  "window": null
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    2
+   ],
+   "n_dates": 5,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
  },
  {
   "badge": "open",
@@ -311,71 +547,6 @@
  },
  {
   "badge": "open",
-  "basis": "from 3 postings, 2026",
-  "board_url": "https://job-boards.greenhouse.io/brave",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Brave",
-  "open_count": 2,
-  "posting_ids": [
-   "1e281f7cc752cf22",
-   "429a113b7331a298"
-  ],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "brave",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": {
-   "end": 11,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    3,
-    0
-   ],
-   "n_dates": 3,
-   "source": "postings",
-   "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "open",
-  "basis": "from 2 postings, 2026",
-  "board_url": "https://jobs.lever.co/eqbank",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Equitable Bank",
-  "open_count": 2,
-  "posting_ids": [
-   "b35c53178c0e1acb",
-   "f077b2ad2d0f7900"
-  ],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "equitable_bank",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.ashbyhq.com/georgian",
   "careers_url": "",
@@ -412,6 +583,50 @@
   "sector": "software",
   "slug": "geotab_internships",
   "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Human Computer Lab",
+  "open_count": 2,
+  "posting_ids": [
+   "99818f1d4c42e611",
+   "b3fd0d193980ceb6"
+  ],
+  "program_ids": [],
+  "sector": "hardware",
+  "slug": "human_computer_lab",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
+  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "TMX Group",
+  "open_count": 2,
+  "posting_ids": [
+   "24d995df394ddaaa",
+   "54a7137e23c98c09"
+  ],
+  "program_ids": [
+   "tmx_campus"
+  ],
+  "sector": null,
+  "slug": "tmx_group",
+  "tracked_since": "2026-12-22",
   "typical_open": null,
   "website": "",
   "window": null
@@ -499,6 +714,69 @@
  },
  {
   "badge": "open",
+  "basis": "from 3 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/brave",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Brave",
+  "open_count": 1,
+  "posting_ids": [
+   "1e281f7cc752cf22"
+  ],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "brave",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": {
+   "end": 11,
+   "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "n_dates": 3,
+   "source": "postings",
+   "start": 11,
+   "years": [
+    2026,
+    2026
+   ]
+  }
+ },
+ {
+  "badge": "open",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/cresta",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Cresta",
+  "open_count": 1,
+  "posting_ids": [
+   "50abc28bc7d803d4"
+  ],
+  "program_ids": [],
+  "sector": "ml_ai",
+  "slug": "cresta",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "",
   "board_url": "https://job-boards.greenhouse.io/databricks",
   "careers_url": "",
@@ -559,6 +837,26 @@
  },
  {
   "badge": "open",
+  "basis": "",
+  "board_url": "https://jobs.ashbyhq.com/float",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Float",
+  "open_count": 1,
+  "posting_ids": [
+   "e3e874062565ffcb"
+  ],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "float",
+  "tracked_since": "2026-10-29",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "open",
   "basis": "from 1 posting, 2026",
   "board_url": "https://jobs.lever.co/gomaterials",
   "careers_url": "",
@@ -580,58 +878,18 @@
  {
   "badge": "open",
   "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/human-computer-lab",
+  "board_url": "https://job-boards.greenhouse.io/mongodb",
   "careers_url": "",
   "hiring_note": "",
   "hiring_source": "",
-  "name": "Human Computer Lab",
+  "name": "MongoDB",
   "open_count": 1,
   "posting_ids": [
-   "b3fd0d193980ceb6"
+   "5b7623b5b110a7f0"
   ],
   "program_ids": [],
-  "sector": "hardware",
-  "slug": "human_computer_lab",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/instalilyai",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "InstaLILY",
-  "open_count": 1,
-  "posting_ids": [
-   "c1ac8a9b13a11759"
-  ],
-  "program_ids": [],
-  "sector": "ml_ai",
-  "slug": "instalily",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "from 1 posting, 2026",
-  "board_url": "https://jobs.lever.co/magnetforensics",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Magnet Forensics",
-  "open_count": 1,
-  "posting_ids": [
-   "ccb9c4f453859d02"
-  ],
-  "program_ids": [],
-  "sector": "security",
-  "slug": "magnet_forensics",
+  "sector": "software",
+  "slug": "mongodb",
   "tracked_since": "2026-10-29",
   "typical_open": null,
   "website": "",
@@ -732,26 +990,6 @@
   "program_ids": [],
   "sector": "software",
   "slug": "telus_digital",
-  "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "open",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/tribalscale",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "TribalScale",
-  "open_count": 1,
-  "posting_ids": [
-   "0d9587679215bcee"
-  ],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "tribalscale",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",
@@ -1706,26 +1944,6 @@
   "badge": "quiet",
   "basis": "",
   "board_url": null,
-  "careers_url": "https://www.deloitte.com/ca/en/careers/explore-your-fit/students.html",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Deloitte Canada",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "deloitte_ca_students"
-  ],
-  "sector": null,
-  "slug": "deloitte_canada",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": null,
   "careers_url": "https://www.desjardins.com/en/careers/student-jobs-internships.html",
   "hiring_note": "",
   "hiring_source": "",
@@ -1854,6 +2072,24 @@
  },
  {
   "badge": "quiet",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://jobs.lever.co/eqbank",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Equitable Bank",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "fintech",
+  "slug": "equitable_bank",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
   "basis": "",
   "board_url": null,
   "careers_url": "https://www.edc.ca/en/about-us/careers/students.html",
@@ -1962,24 +2198,6 @@
   "sector": "software",
   "slug": "fivetran",
   "tracked_since": "2026-10-31",
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://jobs.ashbyhq.com/float",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Float",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "fintech",
-  "slug": "float",
-  "tracked_since": "2026-10-29",
   "typical_open": null,
   "website": "",
   "window": null
@@ -2321,6 +2539,24 @@
  {
   "badge": "quiet",
   "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/instalilyai",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "InstaLILY",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "ml_ai",
+  "slug": "instalily",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
   "board_url": null,
   "careers_url": "https://careers.intactfc.com/internship-co-ops",
   "hiring_note": "",
@@ -2470,50 +2706,6 @@
    "n_dates": 7,
    "source": "postings",
    "start": 11,
-   "years": [
-    2026,
-    2026
-   ]
-  }
- },
- {
-  "badge": "quiet",
-  "basis": "from 5 postings, 2026",
-  "board_url": "https://jobs.lever.co/kepler",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Kepler Communications",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "aerospace",
-  "slug": "kepler_communications",
-  "tracked_since": "2026-10-29",
-  "typical_open": {
-   "closed": 5,
-   "days": 3
-  },
-  "website": "",
-  "window": {
-   "end": 12,
-   "months": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
-    4
-   ],
-   "n_dates": 5,
-   "source": "postings",
-   "start": 12,
    "years": [
     2026,
     2026
@@ -2740,6 +2932,24 @@
  },
  {
   "badge": "quiet",
+  "basis": "from 1 posting, 2026",
+  "board_url": "https://jobs.lever.co/magnetforensics",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Magnet Forensics",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "security",
+  "slug": "magnet_forensics",
+  "tracked_since": "2026-10-29",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
   "basis": "",
   "board_url": null,
   "careers_url": "https://www.hydro.mb.ca/careers/streams/students/",
@@ -2870,6 +3080,24 @@
  },
  {
   "badge": "quiet",
+  "basis": "from 2 postings, 2026",
+  "board_url": "https://job-boards.greenhouse.io/momentenergy",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "Moment Energy",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "energy",
+  "slug": "moment_energy",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
   "basis": "",
   "board_url": null,
   "careers_url": "https://www.moneris.com/en/careers/students",
@@ -2882,24 +3110,6 @@
   "sector": null,
   "slug": "moneris",
   "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
-  "board_url": "https://job-boards.greenhouse.io/mongodb",
-  "careers_url": "",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "MongoDB",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [],
-  "sector": "software",
-  "slug": "mongodb",
-  "tracked_since": "2026-10-29",
   "typical_open": null,
   "website": "",
   "window": null
@@ -3521,27 +3731,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
-  "careers_url": "https://jobs.rbc.com/ca/en/students-graduates",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "RBC",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "rbc_borealis_coops",
-   "rbc_students"
-  ],
-  "sector": null,
-  "slug": "rbc",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/reddit",
   "careers_url": "",
   "hiring_note": "",
@@ -3722,26 +3911,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
-  "careers_url": "https://www.scotiabank.com/careers/en/careers/careers-students-and-new-grads.html",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Scotiabank",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "scotiabank_students"
-  ],
-  "sector": null,
-  "slug": "scotiabank",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://jobs.ashbyhq.com/sentry",
   "careers_url": "",
   "hiring_note": "",
@@ -3888,26 +4057,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": null,
-  "careers_url": "https://www.tangerine.ca/en/careers",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "Tangerine",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "tangerine_careers"
-  ],
-  "sector": null,
-  "slug": "tangerine",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://jobs.lever.co/telesat",
   "careers_url": "",
   "hiring_note": "",
@@ -3980,26 +4129,6 @@
  {
   "badge": "quiet",
   "basis": "",
-  "board_url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers",
-  "careers_url": "https://www.tmx.com/en/careers/campus-recruitment",
-  "hiring_note": "",
-  "hiring_source": "",
-  "name": "TMX Group",
-  "open_count": 0,
-  "posting_ids": [],
-  "program_ids": [
-   "tmx_campus"
-  ],
-  "sector": null,
-  "slug": "tmx_group",
-  "tracked_since": null,
-  "typical_open": null,
-  "website": "",
-  "window": null
- },
- {
-  "badge": "quiet",
-  "basis": "",
   "board_url": "https://job-boards.greenhouse.io/toast",
   "careers_url": "",
   "hiring_note": "",
@@ -4010,6 +4139,24 @@
   "program_ids": [],
   "sector": "software",
   "slug": "toast",
+  "tracked_since": "2026-10-31",
+  "typical_open": null,
+  "website": "",
+  "window": null
+ },
+ {
+  "badge": "quiet",
+  "basis": "",
+  "board_url": "https://job-boards.greenhouse.io/tribalscale",
+  "careers_url": "",
+  "hiring_note": "",
+  "hiring_source": "",
+  "name": "TribalScale",
+  "open_count": 0,
+  "posting_ids": [],
+  "program_ids": [],
+  "sector": "software",
+  "slug": "tribalscale",
   "tracked_since": "2026-10-31",
   "typical_open": null,
   "website": "",

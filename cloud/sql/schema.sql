@@ -26,7 +26,7 @@ CREATE TABLE radar.postings (
     employer_id         NVARCHAR(100)  NOT NULL,
     title               NVARCHAR(500)  NOT NULL,
     url                 NVARCHAR(1000) NOT NULL,
-    location_raw        NVARCHAR(1000) NULL,
+    location_raw        NVARCHAR(MAX)  NULL,  -- some postings list dozens of offices
     in_canada           BIT            NOT NULL,
     province            NVARCHAR(16)   NULL,
     provinces           NVARCHAR(200)  NULL,  -- ";"-separated, posting order
@@ -66,6 +66,11 @@ GO
 IF COL_LENGTH('radar.postings', 'existing_vacancy') IS NULL ALTER TABLE radar.postings ADD existing_vacancy BIT NULL;
 GO
 IF COL_LENGTH('radar.postings', 'ai_screening') IS NULL ALTER TABLE radar.postings ADD ai_screening BIT NULL;
+GO
+
+-- Older tables have location_raw NVARCHAR(1000), too short for postings that list every office (Dec 2026).
+-- COL_LENGTH is -1 once the column is NVARCHAR(MAX), so this runs once.
+IF COL_LENGTH('radar.postings', 'location_raw') <> -1 ALTER TABLE radar.postings ALTER COLUMN location_raw NVARCHAR(MAX) NULL;
 GO
 
 IF OBJECT_ID('radar.program_pages') IS NULL

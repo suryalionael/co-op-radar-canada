@@ -1,5 +1,8 @@
 """Workday career sites, read the way a search engine reads them (ADR 0012).
 
+Not in use: every approved employer refused us with HTTP 429, so workday is in STOPPED_SOURCES
+(pipeline/models.py) and nothing calls this in the daily run. Kept in case an employer gives permission.
+
 Only employers approved in ADR 0012 have a Workday board in the company sheet. For each site:
 
 1. Read the site's published siteMap.xml, the list of job pages the employer gives crawlers.

@@ -507,3 +507,35 @@ def test_tracked_since_and_last_fetch(tmp_path: Path) -> None:
     assert rows["bank"]["tracked_since"] is None
     assert meta["last_fetch"] == {"day": "2026-11-03", "boards": 2,
                                   "failed": [{"employer": "Big Bank", "error": "HTTP 429"}]}  # fmt: skip
+
+
+def test_a_stopped_source_is_not_counted_as_a_board_we_read(tmp_path: Path) -> None:
+    companies = write_companies(
+        tmp_path / "companies.csv",
+        {"id": "acme", "name": "Acme Corp", "board_type": "greenhouse", "board_token": "acme"},
+        {"id": "bank", "name": "Big Bank", "board_type": "workday", "board_token": "tmx.wd3.TMX_Careers"},
+    )
+    out = tmp_path / "out"
+    meta = build(tmp_path / "processed", out, companies, tmp_path / "none.jsonl")
+    assert meta["counts"]["employer_boards_tracked"] == 1
+    rows = {c["slug"]: c for c in json.loads((out / "companies.json").read_text())}
+    assert rows["bank"]["board_url"] == "https://tmx.wd3.myworkdayjobs.com/TMX_Careers"  # still linked for students
+
+
+def test_skills_come_from_published_descriptions_only(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    data_root, descriptions = tmp_path / "data-branch", tmp_path / "descriptions"
+    write_postings(
+        [
+            posting("read", description_hash="h1"),
+            posting("none", description_hash="h2"),
+            posting("notext", description_hash="missing"),
+            posting("feed", description_hash="h1", source=Source.deloitte),
+        ],
+        processed / "postings.parquet",
+    )
+    put_description(data_root, "h1", "<ul><li>Python</li><li>SQL</li></ul>")
+    put_description(data_root, "h2", "<p>Join our team.</p>")
+    build(processed, out, employers, tmp_path / "none.jsonl", data_root=data_root, descriptions_dir=descriptions)
+    skills = {p["id"]: p["skills"] for p in json.loads((out / "postings.json").read_text())}
+    assert skills == {"read": ["SQL", "Python"], "none": [], "notext": None, "feed": None}
