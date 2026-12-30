@@ -12,15 +12,19 @@
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-29",
-  "programs": "2026-12-29"
+  "postings": "2026-12-30",
+  "programs": "2026-12-30"
  },
  "last_fetch": {
   "boards": 175,
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "failed": [
    {
     "employer": "Coursera",
+    "error": "HTTP 404"
+   },
+   {
+    "employer": "TribalScale",
     "error": "HTTP 404"
    }
   ]

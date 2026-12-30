@@ -380,3 +380,9 @@
 {"command": "process-postings", "open_canadian_student": 154, "postings": 16508, "with_stated_duration": 43}
 {"changes": 25, "command": "process-programs", "pages": 49}
 {"command": "build-site-data", "companies": 219, "descriptions": 70, "duration_from_dates": 1, "duration_stated": 43, "employer_boards_tracked": 172, "employers_with_postings": 35, "new_today": 0, "open_student_postings": 154, "pay_stated": 56, "programs_watched": 49}
+{"changed": false, "command": "sync-companies", "ok": true, "reason": null, "rows": 219}
+{"boards": 175, "boards_failed": 2, "command": "fetch-postings", "day": "2026-12-30", "failed": ["greenhouse/coursera: HTTP 404", "greenhouse/tribalscale: HTTP 404"], "new_description_gz_bytes": 212715, "postings_gz_bytes": 1330968, "postings_kept": 8059}
+{"command": "fetch-programs", "day": "2026-12-30", "failed": [], "pages": 49}
+{"command": "process-postings", "open_canadian_student": 154, "postings": 16552, "with_stated_duration": 43}
+{"changes": 25, "command": "process-programs", "pages": 49}
+{"command": "build-site-data", "companies": 219, "descriptions": 70, "duration_from_dates": 1, "duration_stated": 43, "employer_boards_tracked": 172, "employers_with_postings": 35, "new_today": 0, "open_student_postings": 154, "pay_stated": 56, "programs_watched": 49}
