@@ -3,6 +3,7 @@
     python -m pipeline.cli fetch-postings   --data-root data-branch
     python -m pipeline.cli process-postings --data-root data-branch
     python -m pipeline.cli fetch-programs   --data-root data-branch
+    python -m pipeline.cli fetch-adzuna     --data-root data-branch   # ADR 0015; needs ADZUNA_APP_ID/KEY
     python -m pipeline.cli process-programs --data-root data-branch
     python -m pipeline.cli sync-companies   --url <sheet csv link>   # Google Sheet -> config/companies.csv
     python -m pipeline.cli build-site-data  # data/processed -> site/public/data
@@ -31,7 +32,7 @@ from typing import Any
 import httpx
 
 from pipeline import build_site_data, program_watch, reference_recall
-from pipeline.companies import load_employers, sync_sheet
+from pipeline.companies import load_companies, load_employers, sync_sheet
 from pipeline.evaluate import (
     agreement,
     agreement_table,
@@ -44,8 +45,8 @@ from pipeline.evaluate import (
 )
 from pipeline.postings import build_postings, write_postings
 from pipeline.reference_list import fetch_raw, load_rows
-from pipeline.sources import fetch_board, keep_canadian, submissions
-from pipeline.sources.http import PoliteClient
+from pipeline.sources import adzuna, fetch_board, keep_canadian, submissions
+from pipeline.sources.http import FetchError, PoliteClient
 from pipeline.storage import iter_programs_days, posting_days, read_postings_day, write_postings_day, write_programs_day
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -104,6 +105,39 @@ def fetch_postings(data_root: Path, day: dt.date) -> int:
     )
     # Exit non-zero only if every board failed: that points at the runner, not a source.
     return 1 if boards and len(failed) == len(boards) else 0
+
+
+def tracked_company_keys() -> set[str]:
+    """Companies whose postings we already read ourselves: from a board feed or reviewed submissions."""
+    names = {e["name"] for e in load_employers(COMPANIES, include_hidden=True)}
+    try:
+        submitted = {r["employer_id"] for r in submissions.read_rows(SUBMISSIONS)}
+    except (OSError, ValueError):
+        submitted = set()
+    names |= {c["name"] for c in load_companies(COMPANIES) if c["id"] in submitted}
+    return {adzuna.company_key(n) for n in names}
+
+
+def fetch_adzuna(data_root: Path, day: dt.date) -> int:
+    """ADR 0015: today's Adzuna listings replace the last ones. No key, no fetch; a failure keeps the last list."""
+    app_id, app_key = os.environ.get("ADZUNA_APP_ID", ""), os.environ.get("ADZUNA_APP_KEY", "")
+    if not (app_id and app_key):
+        log_run({"command": "fetch-adzuna", "ok": False, "reason": "no ADZUNA_APP_ID / ADZUNA_APP_KEY set"})
+        return 0
+    client = PoliteClient()
+    try:
+        listings = adzuna.fetch(client, app_id, app_key, tracked_company_keys())
+    except FetchError as e:
+        log_run({"command": "fetch-adzuna", "ok": False, "reason": str(e)})
+        return 1
+    finally:
+        client.close()
+    out = data_root / "adzuna" / "latest.json"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    snapshot = {"fetched_on": day.isoformat(), "listings": listings}
+    out.write_text(json.dumps(snapshot, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    log_run({"command": "fetch-adzuna", "ok": True, "day": day})  # no count: ADR 0015
+    return 0
 
 
 def sync_companies(url: str) -> int:
@@ -239,6 +273,7 @@ def main(argv: list[str] | None = None) -> int:
             "fetch-postings",
             "process-postings",
             "fetch-programs",
+            "fetch-adzuna",
             "process-programs",
             "build-site-data",
             "label-sheet",
@@ -262,6 +297,8 @@ def main(argv: list[str] | None = None) -> int:
         return fetch_postings(args.data_root, day)
     if args.command == "process-postings":
         return process_postings(args.data_root)
+    if args.command == "fetch-adzuna":
+        return fetch_adzuna(args.data_root, day)
     if args.command == "fetch-programs":
         return fetch_programs(args.data_root, day)
     if args.command == "load-warehouse":

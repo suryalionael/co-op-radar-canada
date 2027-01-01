@@ -157,3 +157,13 @@ export interface Company {
   /** Median days a closed student posting stayed up, from `closed` postings (3 or more). */
   typical_open?: { days: number; closed: number } | null;
 }
+
+/** A listing from Adzuna's job search (ADR 0015). Shown in its own section, never counted anywhere. */
+export interface AdzunaListing {
+  id: string;
+  title: string;
+  company: string;
+  location: string | null;
+  posted: string | null; // YYYY-MM-DD
+  url: string; // Adzuna's redirect link
+}

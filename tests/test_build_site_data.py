@@ -539,3 +539,16 @@ def test_skills_come_from_published_descriptions_only(tmp_path: Path) -> None:
     build(processed, out, employers, tmp_path / "none.jsonl", data_root=data_root, descriptions_dir=descriptions)
     skills = {p["id"]: p["skills"] for p in json.loads((out / "postings.json").read_text())}
     assert skills == {"read": ["SQL", "Python"], "none": [], "notext": None, "feed": None}
+
+
+def test_adzuna_listings_get_their_own_file_and_no_count(tmp_path: Path) -> None:
+    processed, out, employers = setup(tmp_path)
+    data_root = tmp_path / "data-branch"
+    (data_root / "adzuna").mkdir(parents=True)
+    listing = {"id": "1", "title": "Data Intern", "company": "Maple", "url": "https://www.adzuna.ca/land/ad/1"}
+    (data_root / "adzuna" / "latest.json").write_text(json.dumps({"fetched_on": "2027-01-01", "listings": [listing]}))
+    meta = build(processed, out, employers, tmp_path / "none.jsonl", today=dt.date(2027, 1, 2), data_root=data_root)
+    assert json.loads((out / "adzuna.json").read_text()) == [listing]
+    assert json.loads((out / "postings.json").read_text()) == []
+    assert meta["counts"]["open_student_postings"] == 0  # ADR 0015: never counted
+    assert "adzuna" not in json.dumps(meta)
