@@ -35,7 +35,7 @@ from pipeline.hiring_window import badge, hiring_window, researched_window
 from pipeline.models import STOPPED_SOURCES
 from pipeline.rss_feed import postings_rss
 from pipeline.sanitize import sanitize_description
-from pipeline.sources import deloitte, workday
+from pipeline.sources import adzuna, deloitte, workday
 from pipeline.storage import read_description
 from pipeline.text import html_to_text
 
@@ -537,15 +537,20 @@ def build(
         )
     add_skills(postings, descriptions_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    day = today or dt.date.today()
     stats = build_stats(con, processed, {c["id"]: c["name"] for c in rows})
     for name, data in (
         ("postings", postings), ("programs", programs), ("meta", meta), ("companies", companies), ("stats", stats)
     ):  # fmt: skip
         text = json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
         (out_dir / f"{name}.json").write_text(text, encoding="utf-8")
+    if data_root is not None:  # ADR 0015: a file of its own, so no count above can include it
+        snapshot = data_root / "adzuna" / "latest.json"
+        listings = adzuna.current(json.loads(snapshot.read_text(encoding="utf-8")) if snapshot.is_file() else None, day)
+        text = json.dumps(listings, ensure_ascii=False, indent=1, sort_keys=True) + "\n"
+        (out_dir / "adzuna.json").write_text(text, encoding="utf-8")
     calendar_dir = out_dir.parent / "calendar"
     calendar_dir.mkdir(parents=True, exist_ok=True)
-    day = today or dt.date.today()
     stamp = dt.date.fromisoformat(days["postings"]) if days["postings"] else day
     for name, text in (
         ("programs", programs_ics(programs["programs"], SITE_URL, stamp)),

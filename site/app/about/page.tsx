@@ -55,6 +55,15 @@ export default function AboutPage() {
             Program watch checks {c.programs_watched} student-program pages daily and records the day each one
             changes.
           </li>
+          <li>
+            Under the board, a separate list shows listings from{" "}
+            <a className="text-link underline" href="https://www.adzuna.ca/" target="_blank" rel="noopener noreferrer">
+              Adzuna
+            </a>
+            &rsquo;s job search, through its official API, for employers whose boards we don&rsquo;t read. We
+            don&rsquo;t check their term or length, and we keep them out of every count on this site, as Adzuna&rsquo;s
+            terms ask.
+          </li>
         </ol>
       </section>
 

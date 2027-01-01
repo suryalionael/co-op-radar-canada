@@ -63,6 +63,14 @@ jobs:
         continue-on-error: true
         run: python -m pipeline.cli fetch-programs --data-root data-branch
 
+      - name: Fetch Adzuna listings (ADR 0015; skipped without the key)
+        id: adzuna
+        continue-on-error: true
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+        run: python -m pipeline.cli fetch-adzuna --data-root data-branch
+
       - name: Commit raw snapshots to the data branch
         working-directory: data-branch
         run: |
@@ -105,10 +113,10 @@ jobs:
       - name: Fail the run if any step failed
         if: >-
           steps.companies.outcome == 'failure' || steps.postings.outcome == 'failure' || steps.programs.outcome == 'failure' ||
-          steps.process_postings.outcome == 'failure' || steps.process_programs.outcome == 'failure' ||
+          steps.adzuna.outcome == 'failure' || steps.process_postings.outcome == 'failure' || steps.process_programs.outcome == 'failure' ||
           steps.site_data.outcome == 'failure'
         run: |
-          echo "companies=${{ steps.companies.outcome }} postings=${{ steps.postings.outcome }} programs=${{ steps.programs.outcome }}"
+          echo "companies=${{ steps.companies.outcome }} postings=${{ steps.postings.outcome }} programs=${{ steps.programs.outcome }} adzuna=${{ steps.adzuna.outcome }}"
           echo "process_postings=${{ steps.process_postings.outcome }} process_programs=${{ steps.process_programs.outcome }}"
           echo "site_data=${{ steps.site_data.outcome }}"
           exit 1

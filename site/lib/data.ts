@@ -1,7 +1,7 @@
 // Build-time data loading. Runs only on the server during `next build`.
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import type { Company, Meta, Posting, ProgramsData, SeasonStats } from "./types";
+import type { AdzunaListing, Company, Meta, Posting, ProgramsData, SeasonStats } from "./types";
 
 // SITE_DATA_DIR=sample-data switches to the fictional development data.
 const dataDir = path.join(process.cwd(), process.env.SITE_DATA_DIR ?? "public/data");
@@ -19,6 +19,9 @@ export const getCompanies = (): Company[] => read<Company[]>("companies");
 /** Season stats; an empty season when the file isn't there yet. */
 export const getStats = (): SeasonStats =>
   existsSync(path.join(dataDir, "stats.json")) ? read<SeasonStats>("stats") : { since: null, postings: 0 };
+/** Adzuna listings (ADR 0015); none when the file isn't there yet. */
+export const getAdzuna = (): AdzunaListing[] =>
+  existsSync(path.join(dataDir, "adzuna.json")) ? read<AdzunaListing[]>("adzuna") : [];
 export const getCompany = (slug: string): Company | undefined => getCompanies().find((c) => c.slug === slug);
 
 const descriptionsDir = path.join(process.cwd(), isSampleData ? "sample-data/descriptions" : "content/descriptions");

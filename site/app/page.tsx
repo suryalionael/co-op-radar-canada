@@ -1,9 +1,10 @@
 import Link from "next/link";
+import { AdzunaList } from "@/components/AdzunaList";
 import { ArrowRight } from "@/components/Icons";
 import { JobBoard } from "@/components/JobBoard";
 import { StatusPlate } from "@/components/StatusPlate";
 import { WindowStrip } from "@/components/WindowStrip";
-import { getCompanies, getMeta, getPostings } from "@/lib/data";
+import { getAdzuna, getCompanies, getMeta, getPostings } from "@/lib/data";
 
 export default function Home() {
   const postings = getPostings();
@@ -95,6 +96,7 @@ export default function Home() {
           }
         />
       )}
+      <AdzunaList listings={getAdzuna()} dataDate={dataDate} />
     </>
   );
 }
