@@ -1,23 +1,23 @@
 {
  "counts": {
   "companies": 219,
-  "descriptions": 68,
+  "descriptions": 67,
   "duration_from_dates": 1,
   "duration_stated": 41,
   "employer_boards_tracked": 172,
-  "employers_with_postings": 35,
+  "employers_with_postings": 34,
   "new_today": 0,
-  "open_student_postings": 152,
+  "open_student_postings": 151,
   "pay_stated": 54,
   "programs_watched": 49
  },
  "data_as_of": {
-  "postings": "2026-12-31",
-  "programs": "2026-12-31"
+  "postings": "2027-01-01",
+  "programs": "2027-01-01"
  },
  "last_fetch": {
   "boards": 175,
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "failed": [
    {
     "employer": "Coursera",
